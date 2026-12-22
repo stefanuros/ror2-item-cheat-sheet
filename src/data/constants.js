@@ -1,6 +1,7 @@
 import SotVIcon from "../assets/SotV_Icon.webp";
 import SotSIcon from "../assets/SotS_Icon.webp";
 import ACIcon from "../assets/AC_Icon.webp";
+import HCIcon from "../assets/HC_Icon.webp";
 
 export const StackType = {
   LINEAR: "Linear",
@@ -20,6 +21,11 @@ export const ItemRarity = {
   ELITE_EQUIPMENT: "Elite Equipment",
   LUNAR_EQUIPMENT: "Lunar Equipment",
   VOID: "Void",
+  MEAL: "Meal",
+  HALLOWED: "Hallowed",
+  HEX: "Hex",
+  CURIO: "Curio",
+  NTORMAT_PAGE: "N'tormat Page",
 };
 
 export const EquipmentItemRarities = [
@@ -36,6 +42,11 @@ export const ItemRaritySortValue = {
   [ItemRarity.BOSS]: 3,
   [ItemRarity.VOID]: 4,
   [ItemRarity.LUNAR]: 5,
+  [ItemRarity.MEAL]: 6,
+  [ItemRarity.HALLOWED]: 7,
+  [ItemRarity.HEX]: 8,
+  [ItemRarity.CURIO]: 9,
+  [ItemRarity.NTORMAT_PAGE]: 10,
   [ItemRarity.LUNAR_EQUIPMENT]: 0,
   [ItemRarity.EQUIPMENT]: 1,
   [ItemRarity.ELITE_EQUIPMENT]: 2,
@@ -49,6 +60,11 @@ export const ItemRarityClass = {
   [ItemRarity.LEGENDARY]: "item-colour-legendary",
   [ItemRarity.BOSS]: "item-colour-boss",
   [ItemRarity.LUNAR]: "item-colour-lunar",
+  [ItemRarity.MEAL]: "item-colour-meal",
+  [ItemRarity.HALLOWED]: "item-colour-hallowed",
+  [ItemRarity.HEX]: "item-colour-hex",
+  [ItemRarity.CURIO]: "item-colour-curio",
+  [ItemRarity.NTORMAT_PAGE]: "item-colour-page",
   [ItemRarity.EQUIPMENT]: "equipment-colour-normal",
   [ItemRarity.ELITE_EQUIPMENT]: "equipment-colour-elite",
   [ItemRarity.LUNAR_EQUIPMENT]: "equipment-colour-lunar",
@@ -119,4 +135,5 @@ export const DlcIconUrl = {
   "Survivors of the Void": SotVIcon,
   "Seekers of the Storm": SotSIcon,
   "Alloyed Collective": ACIcon,
+  "Hallowed Concepts": HCIcon,
 };
