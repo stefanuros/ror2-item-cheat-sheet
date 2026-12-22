@@ -6,7 +6,9 @@
     "shortDescription": "Receive flat damage reduction from all attacks.",
     "description": "Reduce all incoming damage by 5 (+5 per stack). Cannot be reduced below 1.",
     "itemRarity": "Common",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "id": "102",
     "stats": [
       {
@@ -25,7 +27,10 @@
     "shortDescription": "Slightly increase attack speed and movement speed.",
     "description": "Increases attack speed by 7.5% (+7.5 per stack) and movement speed by 7% (+7% per stack).",
     "itemRarity": "Common",
-    "category": ["Damage", "Utility"],
+    "category": [
+      "Damage",
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Attack Speed",
@@ -48,7 +53,11 @@
     "shortDescription": "Gain a temporary barrier on kill.",
     "description": "Gain a temporary barrier on kill for 15 health (+15 per stack).",
     "itemRarity": "Common",
-    "category": ["Utility", "Healing", "OnKillEffect"],
+    "category": [
+      "Utility",
+      "Healing",
+      "OnKillEffect"
+    ],
     "id": "84",
     "stats": [
       {
@@ -66,7 +75,10 @@
     "shortDescription": "Chance to block incoming damage.",
     "description": "15% (+15% per stack) chance to block incoming damage. Unaffected by luck.",
     "itemRarity": "Common",
-    "category": ["Utility", "BrotherBlacklist"],
+    "category": [
+      "Utility",
+      "BrotherBlacklist"
+    ],
     "unlock": {
       "name": "Learning Process",
       "link": "https://riskofrain2.fandom.com/wiki/Learning_Process",
@@ -90,7 +102,9 @@
     "shortDescription": "Gain +10% chance to bleed enemies on hit.",
     "description": "10% (+10% per stack) chance to bleed an enemy for 240% base damage.",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "corrupted": "Needletick",
     "id": "20",
     "stats": [
@@ -109,7 +123,10 @@
     "shortDescription": "Deal extra damage to bosses.",
     "description": "Deal an additional 20% damage (+20% per stack) to bosses.",
     "itemRarity": "Common",
-    "category": ["Damage", "AIBlacklist"],
+    "category": [
+      "Damage",
+      "AIBlacklist"
+    ],
     "unlock": {
       "name": "Advancement",
       "link": "https://riskofrain2.fandom.com/wiki/Advancement",
@@ -132,7 +149,9 @@
     "shortDescription": "Gain 10% chance for hits to 'Critically Strike', dealing double damage.",
     "description": "Your attacks have a 10% (+10% per stack) chance to 'Critically Strike', dealing double damage.",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "corrupted": "Lost Seer's Lenses",
     "id": "7",
     "stats": [
@@ -151,7 +170,9 @@
     "shortDescription": "Deal bonus damage to enemies above 90% health.",
     "description": "Deal +75% (+75% per stack) damage to enemies above 90% health.",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "The Basics",
       "link": "https://riskofrain2.fandom.com/wiki/The_Basics",
@@ -168,20 +189,29 @@
     ]
   },
   "Warped Echo": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Warped_Echo",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Warped_Echo",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Warped Echo",
-    "shortDescription": "Splits incoming damage.",
-    "description": "On damage taken 50% of the damage is dealt immediately while the other 50% is delayed for 3 seconds. This effect has a cooldown of 10 seconds. Every additional item increases how many instances of this effect the player has.",
+    "shortDescription": "Incoming damage is reduced and dealt over time.",
+    "description": "The next source of damage is reduced by 10% and spread into 3 (+1 per stack) hits. All echoed damage is non-lethal except for the final hit. Recharges every 15s.",
     "itemRarity": "Common",
-    "category": ["Damage", "Utility"],
+    "category": [
+      "Survivability",
+      "Utility"
+    ],
     "stats": [
       {
-        "stat": "Damage Instances",
-        "value": "2",
+        "stat": "Damage Spread",
+        "value": "3",
         "stackType": "Linear",
         "stackValue": "+1"
+      },
+      {
+        "stat": "Cooldown",
+        "value": "15s",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },
@@ -192,7 +222,11 @@
     "shortDescription": "Activating an interactable launches fireworks at nearby enemies.",
     "description": "Activating an interactable launches 8 (+4 per stack) fireworks that deal 300% base damage.",
     "itemRarity": "Common",
-    "category": ["Damage", "AIBlacklist", "InteractableRelated"],
+    "category": [
+      "Damage",
+      "AIBlacklist",
+      "InteractableRelated"
+    ],
     "unlock": {
       "name": "...Maybe One More.",
       "link": "https://riskofrain2.fandom.com/wiki/...Maybe_One_More.",
@@ -215,7 +249,9 @@
     "shortDescription": "Gain 25 max health.",
     "description": "Increases maximum health by 25 (+25 per stack).",
     "itemRarity": "Common",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "id": "91",
     "stats": [
       {
@@ -234,7 +270,10 @@
     "shortDescription": "Deal bonus damage. Breaks at low health.",
     "description": "Increase damage by 20% (+20% per stack). Taking damage to below 25% health breaks this item.",
     "itemRarity": "Common",
-    "category": ["Damage", "LowHealth"],
+    "category": [
+      "Damage",
+      "LowHealth"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -252,7 +291,10 @@
     "shortDescription": "Gain gold on taking damage.",
     "description": "Gain 3 (+3 per stack) gold on taking damage from an enemy. Scales over time.",
     "itemRarity": "Common",
-    "category": ["Utility", "AIBlacklist"],
+    "category": [
+      "Utility",
+      "AIBlacklist"
+    ],
     "stats": [
       {
         "stat": "Base Gold",
@@ -269,7 +311,9 @@
     "shortDescription": "Rapidly heal outside of danger.",
     "description": "Increases base health regeneration by +3 hp/s (+3 hp/s per stack) while outside of combat.",
     "itemRarity": "Common",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "id": "27",
     "stats": [
       {
@@ -288,7 +332,11 @@
     "shortDescription": "Receive an instant heal at low health. Consumed on use.",
     "description": "Taking damage to below 25% health consumes this item, healing you for 75% of maximum health.",
     "itemRarity": "Common",
-    "category": ["Healing", "LowHealth", "AIBlacklist"]
+    "category": [
+      "Healing",
+      "LowHealth",
+      "AIBlacklist"
+    ]
   },
   "Paul's Goat Hoof": {
     "wikiLink": "https://riskofrain2.fandom.com/wiki/Paul%27s_Goat_Hoof",
@@ -297,7 +345,9 @@
     "shortDescription": "Increase movement speed.",
     "description": "Increases movement speed by 14% (+14% per stack).",
     "itemRarity": "Common",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "unlock": {
       "name": "\"Is This Bugged?\"",
       "link": "https://riskofrain2.fandom.com/wiki/%22Is_This_Bugged%3F%22",
@@ -320,7 +370,10 @@
     "shortDescription": "Killing an enemy ignites other nearby enemies.",
     "description": "Killing an enemy ignites all enemies within 12m (+4m per stack) for 150% base damage. Additionally, enemies burn for 150% (+75% per stack) base damage.",
     "itemRarity": "Common",
-    "category": ["Damage", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "OnKillEffect"
+    ],
     "id": "39",
     "stats": [
       {
@@ -338,57 +391,78 @@
     ]
   },
   "Chronic Expansion": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Chronic_Expansion",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Chronic_Expansion",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Chronic Expansion",
-    "shortDescription": "Gain Damage after killing enemies in quick succession.",
-    "description": "Every 5 enemies slain grants a damage counter bonus increasing the players damage by 10% (+5% per item stack), lasting as long as the player stays in combat.",
+    "shortDescription": "Deal bonus damage for each enemy killed.",
+    "description": "Killing an enemy increases your damage by 3.5% (+1% per stack), up to 10 (+5 per stack), for 7s. Dealing damage refreshes the timer.",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage",
+      "On Kill Effect"
+    ],
     "stats": [
       {
         "stat": "Damage",
-        "value": "10%",
+        "value": "3.5%",
         "stackType": "Linear",
-        "stackValue": "+5%"
+        "stackValue": "+1%"
+      },
+      {
+        "stat": "Max Stacks",
+        "value": "10",
+        "stackType": "Linear",
+        "stackValue": "+5"
       }
     ]
   },
-  "Knockback Fin": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Knockback_Fin",
-    "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+  "Breaching Fin": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Breaching_Fin",
+    "image": "https://riskofrain2.wiki.gg/images/Breaching_Fin.png",
     "dlc": "Seekers of the Storm",
-    "name": "Knockback Fin",
-    "shortDescription": "On hit, enemies are knocked into the air.",
-    "description": "7.5% (+7.5% per stack) chance on hit to knock enemies into the air. (Height increases per stack).",
-    "itemRarity": "Common",
-    "category": ["Utility"],
+    "name": "Breaching Fin",
+    "shortDescription": "Grounded enemies hit by any skill are launched and take bonus damage.",
+    "description": "Grounded enemies hit with any skill are launched and stunned. Enemies hit while airborne are launched again up to 2 times (+1 per stack). Launched enemies take increased damage by 10% from all sources per launch.",
+    "itemRarity": "Uncommon",
+    "category": [
+      "Damage",
+      "Utility"
+    ],
     "stats": [
       {
-        "stat": "Chance",
-        "value": "7.5%",
-        "stackType": "Hyperbolic",
-        "stackValue": "+7.5%"
-      },
-      { "stat": "Height", "value": "?", "stackType": "?", "stackValue": "?" }
+        "stat": "Max Launches",
+        "value": "2",
+        "stackType": "Linear",
+        "stackValue": "+1"
+      }
     ]
   },
   "Bolstering Lantern": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Bolstering_Lantern",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Bolstering_Lantern",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Bolstering Lantern",
-    "shortDescription": "Deal extra damage at lower health.",
-    "description": "When below 50% health, receive a damage increase of 20% (+20% bonus damage per item stack).",
+    "shortDescription": "Increases your attack speed for every nearby enemy and ally.",
+    "description": "Increase your attack speed by 10% (+3.5% per stack) for up to 3 (+1 per stack) enemies and allies within 20 meters.",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Attack Speed",
+      "Damage",
+      "Utility"
+    ],
     "stats": [
       {
-        "stat": "Damage",
-        "value": "20%",
+        "stat": "Attack Speed",
+        "value": "10%",
         "stackType": "Linear",
-        "stackValue": "+8%"
+        "stackValue": "+3.5%"
+      },
+      {
+        "stat": "Max Buff Stacks",
+        "value": "3",
+        "stackType": "Linear",
+        "stackValue": "+1"
       }
     ]
   },
@@ -399,7 +473,9 @@
     "shortDescription": "Receive a delayed heal after taking damage.",
     "description": "2 seconds after getting hurt, heal for 20 plus an additional 5% (+5% per stack) of maximum health.",
     "itemRarity": "Common",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "unlock": {
       "name": "Elite Slayer",
       "link": "https://riskofrain2.fandom.com/wiki/Elite_Slayer",
@@ -422,7 +498,10 @@
     "shortDescription": "Heal all nearby allies after standing still for 1 second.",
     "description": "After standing still for 1 second, create a zone that heals for 4.5% (+2.25% per stack) of your health every second to all allies within 3m (+1.5m per stack).",
     "itemRarity": "Common",
-    "category": ["Healing", "AIBlacklist"],
+    "category": [
+      "Healing",
+      "AIBlacklist"
+    ],
     "corrupted": "Weeping Fungus",
     "id": "16",
     "stats": [
@@ -447,7 +526,9 @@
     "shortDescription": "Deal bonus damage to nearby enemies.",
     "description": "Increase damage to enemies within 13m by 20% (+20% per stack).",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "id": "87",
     "stats": [
       {
@@ -458,27 +539,30 @@
       }
     ]
   },
-  "Antler Shield": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Antler_Shield",
-    "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+  "Elusive Antlers": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Elusive_Antlers",
+    "image": "https://riskofrain2.wiki.gg/images/Elusive_Antlers.png",
     "dlc": "Seekers of the Storm",
-    "name": "Antler Shield",
-    "shortDescription": "Chance to reflect incoming damage.",
-    "description": "55% (+5% per stack) chance on being hit to reflect 10% (+10% per stack) damage back to the attacker.",
+    "name": "Elusive Antlers",
+    "shortDescription": "Spawns orbs of energy that give bonus movement speed.",
+    "description": "Spawns orbs of energy nearby every 10s (-10% per stack), giving +12% movement speed up to 3 (+3 per stack) times for 12s.",
     "itemRarity": "Common",
-    "category": ["Utility"],
+    "category": [
+      "Mobility",
+      "Utility"
+    ],
     "stats": [
       {
-        "stat": "Chance",
-        "value": "+55%",
+        "stat": "Orb Frequency",
+        "value": "10s",
         "stackType": "Hyperbolic",
-        "stackValue": "+5%"
+        "stackValue": "-10%"
       },
       {
-        "stat": "Damage Reflected",
-        "value": "+10%",
+        "stat": "Max Stacks",
+        "value": "3",
         "stackType": "Linear",
-        "stackValue": "+10%"
+        "stackValue": "+3"
       }
     ]
   },
@@ -490,7 +574,9 @@
     "shortDescription": "Reduce damage the first time you are hit.",
     "description": "Increase armor by 100 (+100 per stack) while out of danger.",
     "itemRarity": "Common",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Armor",
@@ -507,7 +593,9 @@
     "shortDescription": "Gain a recharging shield.",
     "description": "Gain a shield equal to 8% (+8% per stack) of your maximum health. Recharges outside of danger.",
     "itemRarity": "Common",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "id": "29",
     "stats": [
       {
@@ -525,7 +613,10 @@
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Common",
-    "category": ["WorldUnique", "Scrap"]
+    "category": [
+      "WorldUnique",
+      "Scrap"
+    ]
   },
   "Backup Magazine": {
     "wikiLink": "https://riskofrain2.fandom.com/wiki/Backup_Magazine",
@@ -534,7 +625,9 @@
     "shortDescription": "Add an extra charge of your Secondary skill.",
     "description": "Add +1 (+1 per stack) charge of your Secondary skill.",
     "itemRarity": "Common",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "unlock": {
       "name": "Flawless",
       "link": "https://riskofrain2.fandom.com/wiki/Flawless",
@@ -557,7 +650,10 @@
     "shortDescription": "Increase sprint speed by +25%.",
     "description": "Sprint speed is improved by 25% (+25% per stack).",
     "itemRarity": "Common",
-    "category": ["Utility", "SprintRelated"],
+    "category": [
+      "Utility",
+      "SprintRelated"
+    ],
     "id": "57",
     "stats": [
       {
@@ -575,7 +671,9 @@
     "shortDescription": "Chance on hit to attach a bomb to enemies.",
     "description": "5% (+5% per stack) chance on hit to attach a bomb to an enemy, detonating for 180% TOTAL damage.",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "id": "59",
     "stats": [
       {
@@ -593,7 +691,10 @@
     "shortDescription": "Chance to stun on hit.",
     "description": "5% (+5% on stack) chance on hit to stun enemies for 2 seconds.",
     "itemRarity": "Common",
-    "category": ["Utility", "AIBlacklist"],
+    "category": [
+      "Utility",
+      "AIBlacklist"
+    ],
     "id": "41",
     "stats": [
       {
@@ -611,7 +712,9 @@
     "shortDescription": "Increase attack speed.",
     "description": "Increases attack speed by 15% (+15% per stack).",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "id": "0",
     "stats": [
       {
@@ -629,7 +732,10 @@
     "shortDescription": "Drop a healing orb on kill.",
     "description": "Killing an enemy spawns a healing orb that heals for 8 plus an additional 2% (+2% per stack) of maximum health.",
     "itemRarity": "Common",
-    "category": ["Healing", "OnKillEffect"],
+    "category": [
+      "Healing",
+      "OnKillEffect"
+    ],
     "id": "6",
     "stats": [
       {
@@ -647,7 +753,11 @@
     "shortDescription": "Gain access to a Rusty Lockbox that contains a powerful item.",
     "description": "A hidden cache containing an item (80%/20%) will appear in a random location on each stage. Opening the cache consumes this item.",
     "itemRarity": "Common",
-    "category": ["Utility", "AIBlacklist", "OnStageBeginEffect"],
+    "category": [
+      "Utility",
+      "AIBlacklist",
+      "OnStageBeginEffect"
+    ],
     "unlock": {
       "name": "Keyed Up",
       "link": "https://riskofrain2.fandom.com/wiki/Keyed_Up",
@@ -663,7 +773,11 @@
     "shortDescription": "Drop a Warbanner on level up or starting the Teleporter event. Grants allies attack and movement speed.",
     "description": "On level up or starting the Teleporter event, drop a banner that strengthens all allies within 16m (+8m per stack). Raise attack and movement speed by 30%.",
     "itemRarity": "Common",
-    "category": ["Utility", "AIBlacklist", "TurretBlacklist"],
+    "category": [
+      "Utility",
+      "AIBlacklist",
+      "TurretBlacklist"
+    ],
     "id": "24",
     "stats": [
       {
@@ -681,7 +795,9 @@
     "shortDescription": "'Critical Strikes' increase attack speed. Stacks 3 times.",
     "description": "Gain 5% critical chance. Critical strikes increase attack speed by 12%. Maximum cap of 36% (+24% per stack) attack speed.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "Rapidfire",
       "link": "https://riskofrain2.fandom.com/wiki/Rapidfire",
@@ -710,7 +826,10 @@
     "shortDescription": "Chance on kill to drop an ammo pack that resets all skill cooldowns.",
     "description": "18% (+10% per stack) chance on kill to drop an ammo pack that resets all skill cooldowns.",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "OnKillEffect"],
+    "category": [
+      "Utility",
+      "OnKillEffect"
+    ],
     "id": "37",
     "stats": [
       {
@@ -728,7 +847,10 @@
     "shortDescription": "Chance on kill to drop a treasure.",
     "description": "4% (+4% on stack) chance on kill to drop a treasure worth $25. Scales over time.",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "OnKillEffect"],
+    "category": [
+      "Utility",
+      "OnKillEffect"
+    ],
     "id": "94",
     "stats": [
       {
@@ -746,7 +868,9 @@
     "shortDescription": "...and his music was electric.",
     "description": "25% chance to fire chain lightning for 80% TOTAL damage on up to 3 (+2 per stack) targets within 20m (+2m per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "corrupted": "Polylute",
     "id": "11",
     "stats": [
@@ -771,7 +895,9 @@
     "shortDescription": "Enemies with 4 or more debuffs are marked for death, taking bonus damage.",
     "description": "Enemies with 4 or more debuffs are marked for death, increasing damage taken by 50% from all sources for 7 (+7 per stack) seconds.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "id": "104",
     "stats": [
       {
@@ -789,7 +915,10 @@
     "shortDescription": "Activating your Equipment gives you a burst of attack speed.",
     "description": "Activating your Equipment gives you +70% attack speed for 8s (+4s per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "EquipmentRelated"],
+    "category": [
+      "Damage",
+      "EquipmentRelated"
+    ],
     "unlock": {
       "name": "Warmonger",
       "link": "https://riskofrain2.fandom.com/wiki/Warmonger",
@@ -812,7 +941,10 @@
     "shortDescription": "Hold an additional equipment charge. Reduce equipment cooldown.",
     "description": "Hold an additional equipment charge (+1 per stack). Reduce equipment cooldown by 15% (+15% per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "EquipmentRelated"],
+    "category": [
+      "Utility",
+      "EquipmentRelated"
+    ],
     "unlock": {
       "name": "Experimenting",
       "link": "https://riskofrain2.fandom.com/wiki/Experimenting",
@@ -842,7 +974,10 @@
     "shortDescription": "Instantly kill low health Elite monsters.",
     "description": "Instantly kill Elite monsters below 13% (+13% per stack) health.",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "AIBlacklist"],
+    "category": [
+      "Damage",
+      "AIBlacklist"
+    ],
     "unlock": {
       "name": "Cut Down",
       "link": "https://riskofrain2.fandom.com/wiki/Cut_Down",
@@ -865,7 +1000,10 @@
     "shortDescription": "Detonate enemies on kill.",
     "description": "On killing an enemy, spawn a lava pillar in a 12m (+2.4m per stack) radius for 350% (+280% per stack) base damage.",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "OnKillEffect"
+    ],
     "corrupted": "Voidsent Flame",
     "id": "4",
     "stats": [
@@ -884,20 +1022,22 @@
     ]
   },
   "Chance Doll": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Chance_Doll",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Chance_Doll",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Chance Doll",
     "shortDescription": "Chance to increase item rarity at Shrines of Chance.",
-    "description": "20% (+8% per stack) chance to get higher rarity items from chance shrines on success.",
+    "description": "40% (+10% per stack) chance to get higher rarity items from chance shrines on success.",
     "itemRarity": "Uncommon",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Chance",
-        "value": "20%",
+        "value": "40%",
         "stackType": "Linear",
-        "stackValue": "+8%"
+        "stackValue": "+10%"
       }
     ]
   },
@@ -909,7 +1049,9 @@
     "shortDescription": "Item stores experience and gives stats on item removal.",
     "description": "Grows in power by absorbing experience, storing 20% (+5% per item stack) of player stats per item level up. On removal, gain all stored stats.",
     "itemRarity": "Uncommon",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Stored Stats",
@@ -926,7 +1068,10 @@
     "shortDescription": "Gain an extra jump.",
     "description": "Gain +1 (+1 per stack) maximum jump count.",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "AIBlacklist"],
+    "category": [
+      "Utility",
+      "AIBlacklist"
+    ],
     "id": "9",
     "stats": [
       {
@@ -944,7 +1089,9 @@
     "shortDescription": "High damage hits also blasts enemies with a runic flame tornado. Recharges over time.",
     "description": "Hits that deal more than 400% damage also blasts enemies with a runic flame tornado, dealing 300% (+300% per stack) TOTAL damage over time. Recharges every 10 seconds.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "Death Do Us Part",
       "link": "https://riskofrain2.fandom.com/wiki/Death_Do_Us_Part",
@@ -969,7 +1116,11 @@
     "shortDescription": "Get a delivery each stage that contains powerful items.",
     "description": "A delivery containing 2 items (79%/20%/1%) will appear in a random location on each stage. (Increases rarity chances of the items per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "AIBlacklist", "OnStageBeginEffect"],
+    "category": [
+      "Utility",
+      "AIBlacklist",
+      "OnStageBeginEffect"
+    ],
     "stats": [
       {
         "stat": "Rarity",
@@ -986,7 +1137,9 @@
     "shortDescription": "'Critical Strikes' heal you.",
     "description": "Gain 5% critical chance. Critical strikes heal for 8 (+4 per stack) health.",
     "itemRarity": "Uncommon",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "unlock": {
       "name": "Prismatically Aligned",
       "link": "https://riskofrain2.fandom.com/wiki/Prismatically_Aligned",
@@ -1015,7 +1168,9 @@
     "shortDescription": "High damage hits also blasts enemies with runic ice. Recharges over time.",
     "description": "Hits that deal more than 400% damage also blasts enemies with a runic ice blast, slowing them by 80% for 3s (+3s per stack) and dealing 250% (+250% per stack) TOTAL damage. Recharges every 10 seconds.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "Death Do Us Part",
       "link": "https://riskofrain2.fandom.com/wiki/Death_Do_Us_Part",
@@ -1039,23 +1194,27 @@
     ]
   },
   "Luminous Shot": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Luminous_Shot",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Luminous_Shot",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Luminous Shot",
     "shortDescription": "Activating your Secondary skill charges your Primary skill with powerful lightning strikes. Requires 3 charges.",
-    "description": "Using the secondary skill charges the next primary attack, dealing +150% damage (+25% per item stack) per charge to 5 times (+1 per item stack)",
+    "description": "Activating Secondary skill stores up to 5 charges (+1 per stack). Requires 3 charges for your Primary skill to fire lightning strikes, dealing 175% TOTAL damage (+50% per stack) each. Reduces Secondary skill cooldown by 20%.",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "Utility"],
+    "category": [
+      "Damage",
+      "Utility",
+      "Cooldown"
+    ],
     "stats": [
       {
         "stat": "Damage",
-        "value": "150%",
+        "value": "175%",
         "stackType": "Linear",
-        "stackValue": "+25%"
+        "stackValue": "+50%"
       },
       {
-        "stat": "Charges",
+        "stat": "Max Charges",
         "value": "5",
         "stackType": "Linear",
         "stackValue": "+1"
@@ -1069,7 +1228,11 @@
     "shortDescription": "Killing an enemy permanently increases your maximum health, up to 100.",
     "description": "Killing an enemy increases your health permanently by 1 (+1 per stack), up to a maximum of 100 (+100 per stack) health.",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "Healing", "OnKillEffect"],
+    "category": [
+      "Utility",
+      "Healing",
+      "OnKillEffect"
+    ],
     "unlock": {
       "name": "Slaughter",
       "link": "https://riskofrain2.fandom.com/wiki/Slaughter",
@@ -1098,7 +1261,10 @@
     "shortDescription": "Jumping while sprinting boosts you forward.",
     "description": "Jumping while sprinting boosts you forward by 10m (+10m per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "SprintRelated"],
+    "category": [
+      "Utility",
+      "SprintRelated"
+    ],
     "unlock": {
       "name": "Going Fast Recommended",
       "link": "https://riskofrain2.fandom.com/wiki/Going_Fast_Recommended",
@@ -1122,7 +1288,9 @@
     "shortDescription": "First chest bought yields more than one reward. Usable once per stage.",
     "description": "Gain an extra item on the first chest opened per stage. Each additional Sale Star increases the chance of getting more items by 5%.",
     "itemRarity": "Uncommon",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Extra Item Count",
@@ -1139,7 +1307,9 @@
     "shortDescription": "Chance to fire a missile.",
     "description": "10% chance to fire a missile that deals 300% (+300% per stack) TOTAL damage.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "corrupted": "Plasma Shrimp",
     "id": "3",
     "stats": [
@@ -1159,7 +1329,10 @@
     "shortDescription": "Killing an enemy gives you a burst of movement speed.",
     "description": "Killing an enemy increases movement speed by 125%, fading over 1 (+0.5 per stack) seconds.",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "OnKillEffect"],
+    "category": [
+      "Utility",
+      "OnKillEffect"
+    ],
     "stats": [
       {
         "stat": "Duration",
@@ -1176,7 +1349,10 @@
     "shortDescription": "Turn invisible at low health.",
     "description": "Falling below 25% health causes you to gain 40% movement speed and invisibility for 5s. Recharges every 30 seconds (-50% per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "LowHealth"],
+    "category": [
+      "Utility",
+      "LowHealth"
+    ],
     "id": "25",
     "stats": [
       {
@@ -1195,7 +1371,9 @@
     "shortDescription": "Activating your Primary skill also throws a shuriken. Recharges over time.",
     "description": "Activating your Primary skill also throws a shuriken that deals 400% (+100% per stack) base damage. You can hold up to 3 (+1 per stack) shurikens which all reload over 10 seconds.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -1219,7 +1397,10 @@
     "shortDescription": "Prioritized when used with Uncommon 3D Printers. Usable once per stage.",
     "description": "Does nothing. Prioritized when used with Uncommon 3D Printers. At the start of each stage, it regenerates.",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "OnStageBeginEffect"]
+    "category": [
+      "Utility",
+      "OnStageBeginEffect"
+    ]
   },
   "Item Scrap, Green": {
     "wikiLink": "https://riskofrain2.fandom.com/wiki/Item_Scrap,_Green",
@@ -1228,7 +1409,10 @@
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Uncommon",
-    "category": ["WorldUnique", "Scrap"]
+    "category": [
+      "WorldUnique",
+      "Scrap"
+    ]
   },
   "Leeching Seed": {
     "wikiLink": "https://riskofrain2.fandom.com/wiki/Leeching_Seed",
@@ -1237,7 +1421,9 @@
     "shortDescription": "Dealing damage heals you.",
     "description": "Dealing damage heals you for 1 (+1 per stack) health.",
     "itemRarity": "Uncommon",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "id": "13",
     "stats": [
       {
@@ -1255,7 +1441,9 @@
     "shortDescription": "Slow enemies on hit.",
     "description": "Slow enemies on hit for -60% movement speed for 2s (+2s per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "corrupted": "Tentabauble",
     "id": "65",
     "stats": [
@@ -1274,7 +1462,10 @@
     "shortDescription": "Reduce incoming damage while sprinting.",
     "description": "Increase armor by 30 (+30 per stack) while sprinting.",
     "itemRarity": "Uncommon",
-    "category": ["Utility", "SprintRelated"],
+    "category": [
+      "Utility",
+      "SprintRelated"
+    ],
     "id": "62",
     "stats": [
       {
@@ -1292,7 +1483,9 @@
     "shortDescription": "Move fast out of combat.",
     "description": "Leaving combat boosts your movement speed by 30% (+30% per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "id": "21",
     "stats": [
       {
@@ -1310,7 +1503,11 @@
     "shortDescription": "Activating an interactable summons a Squid Turret nearby.",
     "description": "Activating an interactable summons a Squid Turret that attacks nearby enemies at 100% (+100% per stack) attack speed. Lasts 30 seconds.",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "AIBlacklist", "InteractableRelated"],
+    "category": [
+      "Damage",
+      "AIBlacklist",
+      "InteractableRelated"
+    ],
     "unlock": {
       "name": "Automation Activation",
       "link": "https://riskofrain2.fandom.com/wiki/Automation_Activation",
@@ -1334,7 +1531,9 @@
     "shortDescription": "Your ignite effects deal quadruple damage.",
     "description": "Ignite effects deal +300% (+300% per stack) more damage over time.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -1368,26 +1567,24 @@
     ]
   },
   "Unstable Transmitter": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Unstable_Transmitter",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Unstable_Transmitter",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Unstable Transmitter",
-    "shortDescription": "On low health, explode and teleport away a short distance.",
-    "description": "When reaching below 25% health the Survivor explodes, dealing 350% (+350% per item stack) damage to nearby enemies and teleporting to a random location. This effect has a cooldown of 2 minutes (-5% per item stack).",
+    "shortDescription": "Gain a temporary barrier and a dimensional aura on low health.",
+    "description": "Falling below 25% health gives you a temporary barrier and a dimensional aura that bleeds and teleports away enemies for 8s. Enemies killed by the aura extend the duration by 1s. At the start of each stage, it regenerates.",
     "itemRarity": "Uncommon",
-    "category": ["LowHealth", "Utility"],
+    "category": [
+      "Utility",
+      "Survivability",
+      "Shield"
+    ],
     "stats": [
       {
-        "stat": "Damage",
-        "value": "350%",
+        "stat": "Uses per Stage",
+        "value": "1",
         "stackType": "Linear",
-        "stackValue": "+350%"
-      },
-      {
-        "stat": "Cooldown",
-        "value": "2",
-        "stackType": "Linear",
-        "stackValue": "-5%"
+        "stackValue": "+1"
       }
     ]
   },
@@ -1398,7 +1595,10 @@
     "shortDescription": "Retaliate in a burst of razors on taking damage.",
     "description": "Getting hit causes you to explode in a burst of razors, dealing 160% damage. Hits up to 5 (+2 per stack) targets in a 25m (+10m per stack) radius",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "AIBlacklist"],
+    "category": [
+      "Damage",
+      "AIBlacklist"
+    ],
     "id": "90",
     "stats": [
       {
@@ -1416,26 +1616,36 @@
     ]
   },
   "Noxious Thorn": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Noxious_Thorn",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Noxious_Thorn",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Noxious Thorn",
-    "shortDescription": "When taking damage chance to trigger active enemy debuffs. Applies bleed.",
-    "description": "25% chance on being hit to inflict nearby enemies with 2 (+1 per stack) Stacks of bleed. If enemies are already inflicted with one or more stackable debuffs, add 1 (+1 per stack) to those debuffs instead",
+    "shortDescription": "Killing an enemy transfers debuffs to a nearby enemy.",
+    "description": "Gain 10% chance to bleed an enemy. On killing an enemy, transfer 33% of every debuff stack to 1 enemy (+1 per stack) within 20m (+5m per stack).",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage",
+      "On Kill Effect",
+      "On Hit Effect"
+    ],
     "stats": [
       {
-        "stat": "Bleed Stacks",
-        "value": "2",
+        "stat": "Bleed Chance",
+        "value": "10%",
+        "stackType": "None",
+        "stackValue": "-"
+      },
+      {
+        "stat": "Targets",
+        "value": "1",
         "stackType": "Linear",
         "stackValue": "+1"
       },
       {
-        "stat": "Debuff Stacks",
-        "value": "1",
+        "stat": "Radius",
+        "value": "20m",
         "stackType": "Linear",
-        "stackValue": "+1"
+        "stackValue": "+5m"
       }
     ]
   },
@@ -1446,7 +1656,10 @@
     "shortDescription": "Enter a frenzy after killing 4 enemies in quick succession.",
     "description": "Killing 4 enemies within 1 second sends you into a frenzy for 6s (+4s per stack). Increases movement speed by 50% and attack speed by 100%.",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "OnKillEffect"
+    ],
     "unlock": {
       "name": "Glorious Battle",
       "link": "https://riskofrain2.fandom.com/wiki/Glorious_Battle",
@@ -1469,7 +1682,9 @@
     "shortDescription": "Reduces cooldowns for your skills.",
     "description": "Reduce skill cooldowns by 25% (+25% per stack).",
     "itemRarity": "Legendary",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "id": "50",
     "stats": [
       {
@@ -1487,7 +1702,9 @@
     "shortDescription": "Reduce the armor of enemies after repeatedly striking them.",
     "description": "After hitting an enemy 5 times, reduce their armor by 60 for 8 (+8 per stack) seconds.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "id": "85",
     "stats": [
       {
@@ -1505,7 +1722,10 @@
     "shortDescription": "Healing past full grants you a temporary barrier.",
     "description": "Healing past full grants you a temporary barrier for 50% (+50% per stack) of the amount you healed.",
     "itemRarity": "Legendary",
-    "category": ["Utility", "Healing"],
+    "category": [
+      "Utility",
+      "Healing"
+    ],
     "id": "80",
     "stats": [
       {
@@ -1523,7 +1743,9 @@
     "shortDescription": "All your attacks explode!",
     "description": "All your attacks explode in a 4m (+2.5m per stack) radius for a bonus 60% TOTAL damage to nearby enemies.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "id": "2",
     "stats": [
       {
@@ -1535,56 +1757,30 @@
     ]
   },
   "Growth Nectar": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Growth_Nectar",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Growth_Nectar",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Growth Nectar",
-    "shortDescription": "Survivors with 5 or more buffs are marked for greatness.",
-    "description": "While benefitting from 5+ unique buffs gain 20% (+20% per stack) bonus stats for 5 seconds.",
+    "shortDescription": "Your buffs grant an increase to ALL of your stats.",
+    "description": "Grants 4% increase to ALL stats for each buff, up to a maximum of 4 (+4 per stack).",
     "itemRarity": "Legendary",
-    "category": ["Utility", "Damage", "Healing"],
+    "category": [
+      "Utility",
+      "Damage",
+      "Healing"
+    ],
     "stats": [
       {
-        "stat": "Health",
-        "value": "20%",
-        "stackType": "Linear",
-        "stackValue": "+20%"
+        "stat": "Stat Increase",
+        "value": "4%",
+        "stackType": "None",
+        "stackValue": "-"
       },
       {
-        "stat": "Health Regen",
-        "value": "+0.2",
+        "stat": "Maximum Buffs",
+        "value": "4",
         "stackType": "Linear",
-        "stackValue": "+0.04"
-      },
-      {
-        "stat": "Movement Speed",
-        "value": "20%",
-        "stackType": "Linear",
-        "stackValue": "+20%"
-      },
-      {
-        "stat": "Damage",
-        "value": "20%",
-        "stackType": "Linear",
-        "stackValue": "+20%"
-      },
-      {
-        "stat": "Attack Speed",
-        "value": "20%",
-        "stackType": "Linear",
-        "stackValue": "+20%"
-      },
-      {
-        "stat": "Crit Chance",
-        "value": "20%",
-        "stackType": "Linear",
-        "stackValue": "+20%"
-      },
-      {
-        "stat": "Armor Multiplier",
-        "value": "20%",
-        "stackType": "Linear",
-        "stackValue": "+20%"
+        "stackValue": "+4"
       }
     ]
   },
@@ -1595,7 +1791,9 @@
     "shortDescription": "Chance to hook all nearby enemies.",
     "description": "20% (+20% per stack) chance on hit to fire homing hooks at up to 10 (+5 per stack) enemies for 100% TOTAL damage.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "Deja Vu?",
       "link": "https://riskofrain2.fandom.com/wiki/Deja_Vu%3F",
@@ -1624,7 +1822,10 @@
     "shortDescription": "Shoot down nearby projectiles. Recharge rate scales with attack speed.",
     "description": "Shoot down 1 (+1 per stack) projectiles within 20m every 0.5 seconds. Recharge rate scales with attack speed.",
     "itemRarity": "Legendary",
-    "category": ["Utility", "WorldUnique"],
+    "category": [
+      "Utility",
+      "WorldUnique"
+    ],
     "stats": [
       {
         "stat": "Projectiles Shot",
@@ -1641,7 +1842,9 @@
     "shortDescription": "Luck is on your side.",
     "description": "All random effects are rolled +1 (+1 per stack) times for a favorable outcome.",
     "itemRarity": "Legendary",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "unlock": {
       "name": "The Long Road",
       "link": "https://riskofrain2.fandom.com/wiki/The_Long_Road",
@@ -1666,7 +1869,9 @@
     "shortDescription": "Your 'Critical Strikes' deal an additional 100% damage.",
     "description": "Critical Strikes deal an additional 100% damage (+100% per stack).",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -1683,7 +1888,11 @@
     "shortDescription": "Killing an enemy releases homing daggers.",
     "description": "Killing an enemy fires out 3 homing daggers that deal 150% (+150% per stack) base damage.",
     "itemRarity": "Legendary",
-    "category": ["Damage", "OnKillEffect", "AIBlacklist"],
+    "category": [
+      "Damage",
+      "OnKillEffect",
+      "AIBlacklist"
+    ],
     "id": "5",
     "stats": [
       {
@@ -1700,7 +1909,7 @@
     "dlc": "Survivors of the Void",
     "name": "Spare Drone Parts",
     "shortDescription": "Your drones fire faster, have less cooldowns, shoot missiles, and gain a bonus chaingun.",
-    "description": "Gain Col. Droneman. Drones gain +50% (+50% per stack) attack speed and cooldown reduction. Drones gain 10% chance to fire a missile on hit, dealing 300% TOTAL damage. Drones gain an automatic chain gun that deals 6x100% damage, bouncing to 2 enemies.",
+    "description": "Gain Col. Droneman. Drones gain +25% (+25% per stack) attack speed and cooldown reduction. Drones gain 10% chance to fire a missile on hit, dealing 150% TOTAL damage. Drones gain an automatic chain gun that deals 6x50% damage, bouncing to 2 enemies.",
     "itemRarity": "Legendary",
     "category": [
       "Damage",
@@ -1711,9 +1920,15 @@
     "stats": [
       {
         "stat": "Attack Speed",
-        "value": "50%",
+        "value": "25%",
         "stackType": "Linear",
-        "stackValue": "+50%"
+        "stackValue": "+25%"
+      },
+      {
+        "stat": "Cooldown Reduction",
+        "value": "25%",
+        "stackType": "Exponential",
+        "stackValue": "+25%"
       }
     ]
   },
@@ -1724,7 +1939,9 @@
     "shortDescription": "Cheat death. Consumed on use.",
     "description": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability.",
     "itemRarity": "Legendary",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "unlock": {
       "name": "The Lone Survivor",
       "link": "https://riskofrain2.fandom.com/wiki/The_Lone_Survivor",
@@ -1748,7 +1965,11 @@
     "shortDescription": "Increase jump height. Hold 'Interact' to slam down to the ground.",
     "description": "Increase jump height. Creates a 5m-100m radius kinetic explosion on hitting the ground, dealing 1000%-10000% base damage that scales up with fall distance. Recharges in 10 (-50% per stack) seconds.",
     "itemRarity": "Legendary",
-    "category": ["Damage", "Utility", "AIBlacklist"],
+    "category": [
+      "Damage",
+      "Utility",
+      "AIBlacklist"
+    ],
     "id": "22",
     "stats": [
       {
@@ -1766,7 +1987,11 @@
     "shortDescription": "Chance on killing an enemy to summon a ghost.",
     "description": "Killing enemies has a 7% chance to spawn a ghost of the killed enemy with 1500% damage. Lasts 30s (+30s per stack).",
     "itemRarity": "Legendary",
-    "category": ["Damage", "Utility", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "Utility",
+      "OnKillEffect"
+    ],
     "id": "15",
     "stats": [
       {
@@ -1778,20 +2003,30 @@
     ]
   },
   "War Bonds": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/War_Bonds",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/War_Bonds",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "War Bonds",
-    "shortDescription": "Gain gold on stage start.",
-    "description": "Yields 75 gold (+25 gold per item stack) based on current difficulty level and the survivor's level at the start of every stage.",
+    "shortDescription": "Bombard boss events with missiles. The more gold earned, the more UES support is granted.",
+    "description": "During boss events, 5 missiles bombard the area, dealing 2.5% (+2.5% per stack) of bosses' Max Health in damage. Before the boss event, gain additional missiles, up to a maximum of 20 (+5 per stack), per 50 gold gained. Gold requirement scales with time.",
     "itemRarity": "Legendary",
-    "category": ["Utility", "OnStageBeginEffect"],
+    "category": [
+      "Damage",
+      "Utility",
+      "AOE"
+    ],
     "stats": [
       {
-        "stat": "Gold",
-        "value": "75",
+        "stat": "Damage",
+        "value": "2.5%",
         "stackType": "Linear",
-        "stackValue": "+25"
+        "stackValue": "+2.5%"
+      },
+      {
+        "stat": "Max Missiles",
+        "value": "20",
+        "stackType": "Linear",
+        "stackValue": "+5"
       }
     ]
   },
@@ -1802,7 +2037,12 @@
     "shortDescription": "Temporarily steal the power of slain elites.",
     "description": "Gain the power of any killed elite monster for 8s (+5s per stack).",
     "itemRarity": "Legendary",
-    "category": ["Damage", "Utility", "AIBlacklist", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "Utility",
+      "AIBlacklist",
+      "OnKillEffect"
+    ],
     "id": "69",
     "stats": [
       {
@@ -1820,7 +2060,10 @@
     "shortDescription": "Killing enemies surrounds you with an ice storm.",
     "description": "Killing an enemy surrounds you with an ice storm that deals 1200% damage per second and slows enemies by 80% for 1.5s. The storm grows with every kill, increasing its radius by 2m. Stacks up to 18m (+12m per stack).",
     "itemRarity": "Legendary",
-    "category": ["Damage", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "OnKillEffect"
+    ],
     "id": "14",
     "stats": [
       {
@@ -1839,7 +2082,10 @@
     "shortDescription": "Prevent debuffs, instead gaining a temporary barrier. Recharges over time.",
     "description": "Prevents 1 (+1 per stack) debuff and instead grants a temporary barrier for 10% of maximum health. Recharges every 5 seconds.",
     "itemRarity": "Legendary",
-    "category": ["Utility", "Healing"],
+    "category": [
+      "Utility",
+      "Healing"
+    ],
     "stats": [
       {
         "stat": "Debuffs Blocked",
@@ -1862,7 +2108,9 @@
     "shortDescription": "Double the strength of healing.",
     "description": "Heal +100% (+100% per stack) more.",
     "itemRarity": "Legendary",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "unlock": {
       "name": "Naturopath",
       "link": "https://riskofrain2.fandom.com/wiki/Naturopath",
@@ -1885,7 +2133,11 @@
     "shortDescription": "Skills have NO cooldowns for a short period after killing an elite.",
     "description": "Upon killing an elite monster, enter a frenzy for 4s (+4s per stack) where skills have 0.5s cooldowns.",
     "itemRarity": "Legendary",
-    "category": ["Utility", "AIBlacklist", "OnKillEffect"],
+    "category": [
+      "Utility",
+      "AIBlacklist",
+      "OnKillEffect"
+    ],
     "unlock": {
       "name": "Deicide",
       "link": "https://riskofrain2.fandom.com/wiki/Deicide",
@@ -1908,7 +2160,10 @@
     "shortDescription": "Obtain a Resonance Disc charged by killing enemies. Fires automatically when fully charged.",
     "description": "Killing 4 enemies in 7 seconds charges the Resonance Disc. The disc launches itself toward a target for 300% base damage (+300% per stack), piercing all enemies it doesn't kill, and then explodes for 1000% base damage (+1000% per stack). Returns to the user, striking all enemies along the way for 300% base damage (+300% per stack).",
     "itemRarity": "Legendary",
-    "category": ["Damage", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "OnKillEffect"
+    ],
     "id": "95",
     "stats": [
       {
@@ -1926,24 +2181,27 @@
     ]
   },
   "Runic Lens": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Runic_Lens",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Runic_Lens",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Runic Lens",
-    "shortDescription": "On high damage dealt increase the chance for a meteor attack.",
-    "description": "Overspill. 5% chance (+1% per 100% done on initial hit plus 1% per item stack) on hit to summon a meteor on the target, dealing 2000% damage (+50% damage per 100% damage done on initial hit plus +50% damage per item stack).",
+    "shortDescription": "Chance to call down a meteor. Damage and chance are increased with higher damage hits.",
+    "description": "3% chance on hit to call down a meteor, dealing 2000% base damage. Every 100% attack damage dealt increases the activation chance by 3% (+3% per stack) and damage by 150% (+50% per stack).",
     "itemRarity": "Legendary",
-    "category": ["Utility", "Damage"],
+    "category": [
+      "Utility",
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Chance",
-        "value": "5%",
+        "value": "3%",
         "stackType": "Linear",
-        "stackValue": "+1%"
+        "stackValue": "+3%"
       },
       {
-        "stat": "Damage",
-        "value": "2000%",
+        "stat": "Bonus Damage",
+        "value": "150%",
         "stackType": "Linear",
         "stackValue": "+50%"
       }
@@ -1957,7 +2215,9 @@
     "shortDescription": "All Missile items deal more damage and fire an additional two missiles.",
     "description": "All missile items and equipment fire an additional 2 missiles. Increase missile damage by 0% (+50% per stack)",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -1980,7 +2240,9 @@
     "shortDescription": "Fire haunting skulls when healed.",
     "description": "Store 100% (+100% per stack) of healing as Soul Energy. After your Soul Energy reaches 10% of your maximum health, fire a skull that deals 250% of your Soul Energy as damage.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "Her Concepts",
       "link": "https://riskofrain2.fandom.com/wiki/Her_Concepts",
@@ -2004,7 +2266,9 @@
     "shortDescription": "Permanently reduce armor on hit.",
     "description": "100% chance on hit to reduce armor by 2 (+2 per stack) permanently.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Armor Reduction",
@@ -2021,7 +2285,10 @@
     "shortDescription": "Plant a healing fruit on kill.",
     "description": "On kill, plant a healing fruit seed that grows into a plant after 5 seconds.The plant heals for 5% of maximum health every 0.5 second to all allies within 10m (+5.0m per stack). Lasts 10 seconds.",
     "itemRarity": "Legendary",
-    "category": ["Healing", "OnKillEffect"],
+    "category": [
+      "Healing",
+      "OnKillEffect"
+    ],
     "id": "105",
     "stats": [
       {
@@ -2040,7 +2307,10 @@
     "shortDescription": "Activating your Equipment triggers an additional, random Equipment effect.",
     "description": "Trigger a random equipment effect 1 (+1 per stack) time(s).",
     "itemRarity": "Legendary",
-    "category": ["Utility", "EquipmentRelated"],
+    "category": [
+      "Utility",
+      "EquipmentRelated"
+    ],
     "stats": [
       {
         "stat": "Effects",
@@ -2051,18 +2321,20 @@
     ]
   },
   "Sonorous Whispers": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Sonorous_Whispers",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Sonorous_Whispers",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Sonorous Whispers",
     "shortDescription": "Upon large or elite monster kill chance to drop items.",
-    "description": "When a large monster is killed it will always drop an item. All elites have a 4% chance of dropping an item (+1% per item stack).",
+    "description": "When a large monster is killed it will always drop an item. All elites have a 5% chance of dropping an item (+1% per stack).",
     "itemRarity": "Legendary",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Chance",
-        "value": "4%",
+        "value": "5%",
         "stackType": "Linear",
         "stackValue": "+1%"
       }
@@ -2075,7 +2347,10 @@
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Legendary",
-    "category": ["WorldUnique", "Scrap"]
+    "category": [
+      "WorldUnique",
+      "Scrap"
+    ]
   },
   "Unstable Tesla Coil": {
     "wikiLink": "https://riskofrain2.fandom.com/wiki/Unstable_Tesla_Coil",
@@ -2084,7 +2359,9 @@
     "shortDescription": "Shock all nearby enemies every 10 seconds.",
     "description": "Fire out lightning that hits 3 (+2 per stack) enemies for 200% base damage every 0.5s. The Tesla Coil switches off every 10 seconds.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "Macho",
       "link": "https://riskofrain2.fandom.com/wiki/Macho",
@@ -2101,20 +2378,23 @@
     ]
   },
   "Electric Boomerang": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Electric_Boomerang",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Electric_Boomerang",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Electric Boomerang",
     "shortDescription": "On hit chance to throw a stunning boomerang.",
-    "description": "15% chance on hit to fire an electric boomerang that travels a short distance before returning, dealing 30% (+30% per stack) damage and stunning all enemies hit.",
+    "description": "15% chance on hit to fire an electric boomerang that slices through enemies dealing 120% base damage and deals an additional 120% (+120% per stack) base damage per second and stuns all enemies hit. Can strike enemies on the way back.",
     "itemRarity": "Legendary",
-    "category": ["Damage", "Utility"],
+    "category": [
+      "Damage",
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Damage",
-        "value": "30%",
+        "value": "120%",
         "stackType": "Linear",
-        "stackValue": "+30%"
+        "stackValue": "+120%"
       }
     ]
   },
@@ -2125,7 +2405,11 @@
     "shortDescription": "Kills reduce equipment cooldown.",
     "description": "Kills reduce equipment cooldown by 4s (+2s per stack).",
     "itemRarity": "Legendary",
-    "category": ["Utility", "OnKillEffect", "EquipmentRelated"],
+    "category": [
+      "Utility",
+      "OnKillEffect",
+      "EquipmentRelated"
+    ],
     "unlock": {
       "name": "Newtist",
       "link": "https://riskofrain2.fandom.com/wiki/Newtist",
@@ -2148,7 +2432,9 @@
     "shortDescription": "Add 2 extra charges of your Utility skill. Reduce Utility skill cooldown.",
     "description": "Add +2 (+2 per stack) charges of your Utility skill. Reduces Utility skill cooldown by 33%.",
     "itemRarity": "Legendary",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "id": "68",
     "stats": [
       {
@@ -2170,7 +2456,9 @@
       "url": "https://riskofrain2.fandom.com/wiki/Bulwark%27s_Ambry"
     },
     "itemRarity": "Boss",
-    "category": ["WorldUnique"],
+    "category": [
+      "WorldUnique"
+    ],
     "id": "101"
   },
   "Queen's Gland": {
@@ -2184,7 +2472,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Beetle_Queen"
     },
     "itemRarity": "Boss",
-    "category": ["Utility", "TurretBlacklist"],
+    "category": [
+      "Utility",
+      "TurretBlacklist"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "id": "53",
     "stats": [
@@ -2207,7 +2498,9 @@
       "url": "https://riskofrain2.fandom.com/wiki/Imp_Overlord"
     },
     "itemRarity": "Boss",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
       {
@@ -2241,7 +2534,9 @@
       "url": "https://riskofrain2.fandom.com/wiki/Magma_Worm"
     },
     "itemRarity": "Boss",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
       {
@@ -2263,7 +2558,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Stone_Titan"
     },
     "itemRarity": "Boss",
-    "category": ["Utility", "Healing"],
+    "category": [
+      "Utility",
+      "Healing"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "id": "52",
     "stats": [
@@ -2292,7 +2590,9 @@
       "url": "https://riskofrain2.fandom.com/wiki/Overloading_Worm"
     },
     "itemRarity": "Boss",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
       {
@@ -2315,7 +2615,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Xi_Construct"
     },
     "itemRarity": "Boss",
-    "category": ["Damage", "OnKillEffect"],
+    "category": [
+      "Damage",
+      "OnKillEffect"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
       {
@@ -2337,7 +2640,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Wandering_Vagrant"
     },
     "itemRarity": "Boss",
-    "category": ["Damage", "LowHealth"],
+    "category": [
+      "Damage",
+      "LowHealth"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "id": "97",
     "stats": [
@@ -2360,7 +2666,9 @@
       "url": "https://riskofrain2.fandom.com/wiki/Grandparent"
     },
     "itemRarity": "Boss",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
       {
@@ -2382,7 +2690,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Cleansing_Pool"
     },
     "itemRarity": "Boss",
-    "category": ["Utility", "WorldUnique"],
+    "category": [
+      "Utility",
+      "WorldUnique"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "id": "92",
     "stats": [
@@ -2405,7 +2716,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Solus_Control_Unit"
     },
     "itemRarity": "Boss",
-    "category": ["Utility", "TurretBlacklist"],
+    "category": [
+      "Utility",
+      "TurretBlacklist"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
       {
@@ -2423,7 +2737,10 @@
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Boss",
-    "category": ["WorldUnique", "Scrap"],
+    "category": [
+      "WorldUnique",
+      "Scrap"
+    ],
     "corrupted": "Newly Hatched Zoea"
   },
   "Irradiant Pearl": {
@@ -2437,7 +2754,12 @@
       "url": "https://riskofrain2.fandom.com/wiki/Cleansing_Pool"
     },
     "itemRarity": "Boss",
-    "category": ["Damage", "Healing", "Utility", "WorldUnique"],
+    "category": [
+      "Damage",
+      "Healing",
+      "Utility",
+      "WorldUnique"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "id": "93",
     "stats": [
@@ -2496,7 +2818,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Clay_Dunestrider"
     },
     "itemRarity": "Boss",
-    "category": ["Healing", "BrotherBlacklist"],
+    "category": [
+      "Healing",
+      "BrotherBlacklist"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
       {
@@ -2518,7 +2843,10 @@
       "url": "https://riskofrain2.fandom.com/wiki/Grovetender"
     },
     "itemRarity": "Boss",
-    "category": ["Damage", "SprintRelated"],
+    "category": [
+      "Damage",
+      "SprintRelated"
+    ],
     "corrupted": "Newly Hatched Zoea",
     "id": "83",
     "stats": [
@@ -2573,7 +2901,10 @@
     "shortDescription": "Block the next source of damage. Corrupts all Tougher Times.",
     "description": "Blocks incoming damage once. Recharges after 15 seconds (-10% per stack) Corrupts all Tougher Times.",
     "itemRarity": "Void",
-    "category": ["Utility", "BrotherBlacklist"],
+    "category": [
+      "Utility",
+      "BrotherBlacklist"
+    ],
     "stats": [
       {
         "stat": "Recharge",
@@ -2591,7 +2922,9 @@
     "shortDescription": "Chance to collapse enemies on hit. Corrupts all Tri-Tip Daggers.",
     "description": "10% (+10% per stack) chance to collapse an enemy for 400% base damage. Corrupts all Tri-Tip Daggers.",
     "itemRarity": "Void",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Chance to Collapse",
@@ -2609,7 +2942,9 @@
     "shortDescription": "Gain a 0.5% chance to instantly kill a non-boss enemy. Corrupts all Lens-Maker's Glasses.",
     "description": "Your attacks have a 0.5% (+0.5% per stack) chance to instantly kill a non-Boss enemy. Corrupts all Lens-Maker's Glasses.",
     "itemRarity": "Void",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Kill chance",
@@ -2627,7 +2962,10 @@
     "shortDescription": "Heal while sprinting. Corrupts all Bustling Fungi.",
     "description": "Heals for 2% (+2% per stack) of your health every second while sprinting. Corrupts all Bustling Fungi.",
     "itemRarity": "Void",
-    "category": ["Healing", "SprintRelated"],
+    "category": [
+      "Healing",
+      "SprintRelated"
+    ],
     "stats": [
       {
         "stat": "HP per second",
@@ -2645,7 +2983,11 @@
     "shortDescription": "Gain access to an Encrusted Cache that contains a void item. Corrupts all Rusted Keys.",
     "description": "A hidden cache containing an item (60%/30%/10%) will appear in a random location on each stage. Opening the cache consumes this item. Corrupts all Rusted Keys.",
     "itemRarity": "Void",
-    "category": ["Utility", "AIBlacklist", "OnStageBeginEffect"]
+    "category": [
+      "Utility",
+      "AIBlacklist",
+      "OnStageBeginEffect"
+    ]
   },
   "Polylute": {
     "wikiLink": "https://riskofrain2.fandom.com/wiki/Polylute",
@@ -2655,7 +2997,9 @@
     "shortDescription": "Chance to repeatedly strike a single enemy with lightning. Corrupts all Ukuleles.",
     "description": "25% chance to fire lightning for 60% TOTAL damage up to 3 (+3 per stack) times. Corrupts all Ukuleles.",
     "itemRarity": "Void",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Hits",
@@ -2673,7 +3017,10 @@
     "shortDescription": "High damage hits also create unstable black holes. Recharges over time. Corrupts all Runald's and Kjaro's Bands.",
     "description": "Hits that deal more than 400% damage also fire a black hole that draws enemies within 15m into its center. Lasts 5 seconds before collapsing, dealing 100% (+100% per stack) TOTAL damage. Recharges every 20 seconds. Corrupts all Runald's and Kjaro's Bands.",
     "itemRarity": "Void",
-    "category": ["Damage", "Utility"],
+    "category": [
+      "Damage",
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -2691,7 +3038,9 @@
     "shortDescription": "Add an extra charge of your Special skill. Corrupts all Fuel Cells.",
     "description": "Add +1 (+1 per stack) charge of your Special skill. Reduces Special skill cooldown by 33%. Corrupts all Fuel Cells.",
     "itemRarity": "Void",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Charges",
@@ -2709,7 +3058,9 @@
     "shortDescription": "Full health enemies also detonate on hit. Corrupts all Will-o'-the-wisps.",
     "description": "Upon hitting an enemy at full health, spawn a lava pillar in a 12m (+2.4m per stack) radius for 260% (+156% per stack) base damage. Corrupts all Will-o'-the-wisps.",
     "itemRarity": "Void",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -2733,7 +3084,9 @@
     "shortDescription": "While you have shield, fire missiles on every hit. Corrupts all AtG Missile Mk. 1s.",
     "description": "Gain a shield equal to 10% of your maximum health. While you have a shield, hitting an enemy fires a missile that deals 40% (+40% per stack) TOTAL damage. Corrupts all AtG Missile Mk. 1s.",
     "itemRarity": "Void",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -2751,7 +3104,9 @@
     "shortDescription": "Chance to root enemies on hit. Corrupts all Chronobaubles.",
     "description": "5% (+5% per stack) chance on hit to root enemies for 1s (+1s per stack). Corrupts all Chronobaubles.",
     "itemRarity": "Void",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Root chance",
@@ -2775,7 +3130,10 @@
     "shortDescription": "Upgrades your items at the start of each stage. Corrupts all 57 Leaf Clovers.",
     "description": "Upgrades 3 (+3 per stack) random items to items of the next higher rarity at the start of each stage. Corrupts all 57 Leaf Clovers.",
     "itemRarity": "Void",
-    "category": ["Utility", "OnStageBeginEffect"],
+    "category": [
+      "Utility",
+      "OnStageBeginEffect"
+    ],
     "stats": [
       {
         "stat": "Items upgraded",
@@ -2793,7 +3151,9 @@
     "shortDescription": "Get a corrupted extra life. Consumed on use. Corrupts all Dio's Best Friends.",
     "description": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability, and all of your items that can be corrupted will be. Corrupts all Dio's Best Friends.",
     "itemRarity": "Void",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Uses",
@@ -2811,7 +3171,10 @@
     "shortDescription": "Periodically recruit allies from the Void. Corrupts all yellow items.",
     "description": "Every 60 (-50% per stack) seconds, gain a random Void ally. Can have up to 1 (+1 per stack) allies at a time. Corrupts all yellow items.",
     "itemRarity": "Void",
-    "category": ["Damage", "TurretBlacklist"],
+    "category": [
+      "Damage",
+      "TurretBlacklist"
+    ],
     "stats": [
       {
         "stat": "Charge time",
@@ -2834,7 +3197,10 @@
     "shortDescription": "Dramatically reduce Equipment cooldown... BUT it automatically activates.",
     "description": "Reduce Equipment cooldown by 50% (+15% per stack). Forces your Equipment to activate whenever it is off cooldown.",
     "itemRarity": "Lunar",
-    "category": ["Utility", "EquipmentRelated"],
+    "category": [
+      "Utility",
+      "EquipmentRelated"
+    ],
     "unlock": {
       "name": "The Demons And The Crabs",
       "link": "https://riskofrain2.fandom.com/wiki/The_Demons_And_The_Crabs",
@@ -2891,7 +3257,9 @@
     "shortDescription": "Gain gold on hit... BUT surrender gold on getting hit.",
     "description": "30% chance on hit to gain 2 (+2 per stack) gold. Scales over time.Lose gold on taking damage equal to 100% (+100% per stack) of the maximum health percentage you lost.",
     "itemRarity": "Lunar",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "id": "44",
     "stats": [
       {
@@ -2916,7 +3284,9 @@
     "shortDescription": "Halve your cooldowns.. BUT halve your attack speed.",
     "description": "Decrease skill cooldowns by 50% (+50% per stack). Decrease attack speed by 50% (+50% per stack).",
     "itemRarity": "Lunar",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Skill Cooldowns",
@@ -2940,7 +3310,9 @@
     "shortDescription": "Double your health... BUT halve your speed.",
     "description": "Increase max health by 100% (+100% per stack). Reduce movement speed by 50% (+50% per stack).",
     "itemRarity": "Lunar",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Max Health",
@@ -2963,7 +3335,9 @@
     "shortDescription": "Reduce your skill cooldowns by 2 seconds. You are unlucky.",
     "description": "All skill cooldowns are reduced by 2 (+1 per stack) seconds. All random effects are rolled +1 (+1 per stack) times for an unfavorable outcome.",
     "itemRarity": "Lunar",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "unlock": {
       "name": "The Calm",
       "link": "https://riskofrain2.fandom.com/wiki/The_Calm",
@@ -2991,7 +3365,9 @@
     "shortDescription": "Double your damage... BUT halve your health.",
     "description": "Increase base damage by 100% (+100% per stack). Reduce maximum health by 50% (+50% per stack).",
     "itemRarity": "Lunar",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "id": "43",
     "stats": [
       {
@@ -3015,7 +3391,11 @@
     "shortDescription": "Replace your Primary Skill with 'Hungering Gaze'.",
     "description": "Replace your Primary Skill with Hungering Gaze.Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).",
     "itemRarity": "Lunar",
-    "category": ["Damage", "AIBlacklist", "CannotSteal"],
+    "category": [
+      "Damage",
+      "AIBlacklist",
+      "CannotSteal"
+    ],
     "unlock": {
       "name": "Blockade Breaker",
       "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
@@ -3044,7 +3424,11 @@
     "shortDescription": "Replace your Secondary Skill with 'Slicing Maelstrom'.",
     "description": "Replace your Secondary Skill  with Slicing Maelstrom.Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.",
     "itemRarity": "Lunar",
-    "category": ["Damage", "AIBlacklist", "CannotSteal"],
+    "category": [
+      "Damage",
+      "AIBlacklist",
+      "CannotSteal"
+    ],
     "unlock": {
       "name": "Blockade Breaker",
       "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
@@ -3072,7 +3456,11 @@
     "shortDescription": "Replace your Special Skill with 'Ruin'.",
     "description": "Replace your Special Skill with Ruin.Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.",
     "itemRarity": "Lunar",
-    "category": ["Damage", "AIBlacklist", "CannotSteal"],
+    "category": [
+      "Damage",
+      "AIBlacklist",
+      "CannotSteal"
+    ],
     "unlock": {
       "name": "Blockade Breaker",
       "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
@@ -3101,7 +3489,10 @@
     "shortDescription": "Gain multiple orbiting bombs. Every minute, assimilate another item into Egocentrism.",
     "description": "Every 3 (-50% per stack) seconds, gain an orbiting bomb that detonates on impact for 360% damage, up to a maximum of 3 bombs (+1 per stack). Every 60 seconds, a random item is converted into this item.",
     "itemRarity": "Lunar",
-    "category": ["Damage", "Utility"],
+    "category": [
+      "Damage",
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Charge time",
@@ -3134,7 +3525,11 @@
     "shortDescription": "Replace your Utility Skill with 'Shadowfade'.",
     "description": "Replace your Utility Skill with Shadowfade.Fade away, becoming intangible and gaining +30% movement speed. Heal for 18.2% (+18.2% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.",
     "itemRarity": "Lunar",
-    "category": ["Utility", "AIBlacklist", "CannotSteal"],
+    "category": [
+      "Utility",
+      "AIBlacklist",
+      "CannotSteal"
+    ],
     "unlock": {
       "name": "Blockade Breaker",
       "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
@@ -3163,7 +3558,10 @@
     "shortDescription": "Using a Shrine summons enemies nearby.",
     "description": "Using a Shrine summons enemies (stronger per stack) nearby. Scales over time.",
     "itemRarity": "Lunar",
-    "category": ["Utility", "AIBlacklist"],
+    "category": [
+      "Utility",
+      "AIBlacklist"
+    ],
     "stats": [
       {
         "stat": "Enemy Difficulty",
@@ -3174,14 +3572,17 @@
     ]
   },
   "Longstanding Solitude": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Longstanding_Solitude",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Longstanding_Solitude",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Longstanding Solitude",
-    "shortDescription": "Free purchases on Level Up. Gold converts to Experience.",
-    "description": "On level up gain a free unlock for the next purchase (+1 free unlock per item stack) but all gold is converted to experience. Anything that costs gold is increased by 100% (+100% per item stack)",
+    "shortDescription": "Free purchases on level up... BUT gold converts to experience.",
+    "description": "On level up gain a free unlock for the next purchase (+1 per stack) but all gold is converted to experience. Anything that costs gold is increased by 50% (+50% per stack).",
     "itemRarity": "Lunar",
-    "category": ["Utility", "Damage"],
+    "category": [
+      "Utility",
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Free Purchases",
@@ -3191,9 +3592,9 @@
       },
       {
         "stat": "Cost Increase",
-        "value": "100%",
+        "value": "50%",
         "stackType": "Linear",
-        "stackValue": "+100%"
+        "stackValue": "+50%"
       }
     ]
   },
@@ -3204,7 +3605,9 @@
     "shortDescription": "Randomly create a Ward of Power. ALL characters deal bonus damage while in the Ward.",
     "description": "Creates a Ward of Power in a random location nearby that buffs both enemies and allies within 16m (+50% per stack), causing them to deal +50% damage.",
     "itemRarity": "Lunar",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Range",
@@ -3222,7 +3625,10 @@
     "shortDescription": "Items and equipment have a small chance to transform into a Lunar item instead.",
     "description": "Items have a 5% (+5% per stack) chance to become a Lunar item instead.",
     "itemRarity": "Lunar",
-    "category": ["Utility", "BrotherBlacklist"],
+    "category": [
+      "Utility",
+      "BrotherBlacklist"
+    ],
     "stats": [
       {
         "stat": "Effect chance",
@@ -3239,7 +3645,9 @@
     "shortDescription": "Double your healing... BUT it's applied over time.",
     "description": "Heal +100% (+100% per stack) more. All healing is applied over time. Can heal for a maximum of 10% (-50% per stack) of your health per second.",
     "itemRarity": "Lunar",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "id": "71",
     "stats": [
       {
@@ -3263,7 +3671,9 @@
     "shortDescription": "Convert all your health into shield. Increase maximum health.",
     "description": "Convert all but 1 health into regenerating shields. Gain 50% (+25% per stack) maximum health.",
     "itemRarity": "Lunar",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "id": "49",
     "stats": [
       {
@@ -3281,7 +3691,9 @@
     "shortDescription": "Burn everything nearby... including you and allies.",
     "description": "Ignite ALL characters within 15m for 12s. Deal 5% of your maximum health/second as burning as damage. The burn is 0.5x stronger on yourself, 0.25x stronger on allies, and 24x stronger on enemies.",
     "itemRarity": "Lunar Equipment",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "cooldown": "45s",
     "unlock": {
       "name": "Multikill!",
@@ -3296,7 +3708,9 @@
     "shortDescription": "Drop a permanent effigy that cripples ALL characters inside. Can place up to 5.",
     "description": "ALL characters within are slowed by 50% and have their armor reduced by 20. Can place up to 5.",
     "itemRarity": "Lunar Equipment",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "cooldown": "15s"
   },
   "Glowing Meteorite": {
@@ -3306,7 +3720,10 @@
     "shortDescription": "Rain meteors from the sky, hurting both enemies and allies.",
     "description": "Rain meteors from the sky, damaging ALL characters for 600% damage per blast. Lasts 20 seconds.",
     "itemRarity": "Lunar Equipment",
-    "category": ["Damage", "AOE"],
+    "category": [
+      "Damage",
+      "AOE"
+    ],
     "cooldown": "140s",
     "unlock": {
       "name": "Moon Worshipper",
@@ -3321,7 +3738,9 @@
     "shortDescription": "Gain a massive boost to ALL stats. Chance to gain an affliction that reduces ALL stats.",
     "description": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%.When the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).",
     "itemRarity": "Lunar Equipment",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "cooldown": "60s",
     "unlock": {
       "name": "Cosmic Explorer",
@@ -3336,7 +3755,9 @@
     "shortDescription": "Fire a ball of energy that electrocutes nearby enemies before detonating.",
     "description": "Fires preon tendrils, zapping enemies within 35m for up to 600% damage/second. On contact, detonate in an enormous 20m explosion for 4000% damage.",
     "itemRarity": "Equipment",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "cooldown": "140s",
     "unlock": {
       "name": "[REDACTED]",
@@ -3351,7 +3772,9 @@
     "shortDescription": "Fire a black hole that draws enemies in.",
     "description": "Fire a black hole that draws enemies within 30m into its center. Lasts 10 seconds",
     "itemRarity": "Equipment",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
     "cooldown": "60s"
   },
   "Trophy Hunter's Tricorn": {
@@ -3362,7 +3785,9 @@
     "shortDescription": "Execute a large monster and claim its trophy. Consumed on use.",
     "description": "Execute any enemy capable of spawning a unique reward, and it will drop that item. Equipment is consumed on use.",
     "itemRarity": "Equipment",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
     "cooldown": "0s"
   },
   "Blast Shower": {
@@ -3372,7 +3797,10 @@
     "shortDescription": "Cleanse all negative effects.",
     "description": "Cleanse all negative effects. Includes debuffs, damage over time, and nearby projectiles.",
     "itemRarity": "Equipment",
-    "category": ["Survivability", "Utility"],
+    "category": [
+      "Survivability",
+      "Utility"
+    ],
     "cooldown": "20s",
     "unlock": {
       "name": "Warm For Life",
@@ -3387,7 +3815,10 @@
     "shortDescription": "Fire a swarm of missiles.",
     "description": "Fire a swarm of 12 missiles that deal 12x300% damage.",
     "itemRarity": "Equipment",
-    "category": ["Damage", "Tracking Projectile"],
+    "category": [
+      "Damage",
+      "Tracking Projectile"
+    ],
     "cooldown": "45s"
   },
   "Ocular HUD": {
@@ -3397,7 +3828,9 @@
     "shortDescription": "Gain 100% Critical Strike Chance for 8 seconds.",
     "description": "Gain +100% Critical Strike Chance for 8 seconds.",
     "itemRarity": "Equipment",
-    "category": ["Attack Speed"],
+    "category": [
+      "Attack Speed"
+    ],
     "cooldown": "60s"
   },
   "Forgive Me Please": {
@@ -3407,7 +3840,9 @@
     "shortDescription": "Throw a cursed doll that repeatedly triggers your 'On Kill' effects.",
     "description": "Throw a cursed doll out that triggers any On-Kill effects you have every 1 second for 8 seconds.",
     "itemRarity": "Equipment",
-    "category": ["On Kill Effect"],
+    "category": [
+      "On Kill Effect"
+    ],
     "cooldown": "45s",
     "unlock": {
       "name": "I Love Dying!",
@@ -3422,7 +3857,9 @@
     "shortDescription": "Call drones for back up. Lasts 25 seconds.",
     "description": "Call 4 Strike Drones to fight for you. Lasts 25 seconds.",
     "itemRarity": "Equipment",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "cooldown": "100s",
     "unlock": {
       "name": "Mechanic",
@@ -3437,7 +3874,10 @@
     "shortDescription": "Transform into a speeding draconic fireball, dealing damage as you pass through enemies.",
     "description": "Turn into a draconic fireball for 5 seconds. Deal 500% damage on impact. Detonates at the end for 800% damage.",
     "itemRarity": "Equipment",
-    "category": ["Damage", "Mobility"],
+    "category": [
+      "Damage",
+      "Mobility"
+    ],
     "cooldown": "30s"
   },
   "Foreign Fruit": {
@@ -3447,7 +3887,10 @@
     "shortDescription": "Heal on use.",
     "description": "Instantly heal for 50% of your maximum health.",
     "itemRarity": "Equipment",
-    "category": ["Healing", "Survivability"],
+    "category": [
+      "Healing",
+      "Survivability"
+    ],
     "cooldown": "45s",
     "id": "2"
   },
@@ -3458,7 +3901,9 @@
     "shortDescription": "Gain massive armor for 5 seconds.",
     "description": "Gain 500 armor for 5 seconds.",
     "itemRarity": "Equipment",
-    "category": ["Survivability"],
+    "category": [
+      "Survivability"
+    ],
     "cooldown": "45s"
   },
   "Eccentric Vase": {
@@ -3468,7 +3913,10 @@
     "shortDescription": "Create a quantum tunnel between two locations.",
     "description": "Create a quantum tunnel of up to 1000m in length. Lasts 30 seconds.",
     "itemRarity": "Equipment",
-    "category": ["Mobility", "Utility"],
+    "category": [
+      "Mobility",
+      "Utility"
+    ],
     "cooldown": "45s",
     "unlock": {
       "name": "Blackout",
@@ -3483,7 +3931,9 @@
     "shortDescription": "Toggle to fire. Costs gold per bullet.",
     "description": "Fires a continuous barrage that deals 100% damage per bullet. Costs $1 per bullet. Cost increases over time.",
     "itemRarity": "Equipment",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "unlock": {
       "name": "Funded!",
       "link": "https://riskofrain2.fandom.com/wiki/Funded!",
@@ -3498,19 +3948,25 @@
     "shortDescription": "Create a clone of you for 30 seconds.",
     "description": "Spawn a gummy clone that has 300% damage and 300% health. Expires in 30 seconds.",
     "itemRarity": "Equipment",
-    "category": ["Damage", "Minion"],
+    "category": [
+      "Damage",
+      "Minion"
+    ],
     "cooldown": "100s"
   },
   "Seed of Life": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Seed_of_Life",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Seed_of_Life",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Seed of Life",
     "shortDescription": "Revives the user when killed or dead allies on activation. Consumed on use.",
-    "description": "Revives the user when killed or dead allies on activation. Consumed on use.",
+    "description": "Revive dead, friendly Survivors upon activation. Dying while holding this Equipment returns only you to life. Reviving gives 3s of invulnerability and consumes the equipment.",
     "itemRarity": "Equipment",
-    "category": ["Utility", "Misc"],
-    "cooldown": "0s"
+    "category": [
+      "Utility",
+      "Misc"
+    ],
+    "cooldown": "60s"
   },
   "Milky Chrysalis": {
     "wikiLink": "https://riskofrain2.fandom.com/wiki/Milky_Chrysalis",
@@ -3519,7 +3975,9 @@
     "shortDescription": "Gain temporary flight.",
     "description": "Sprout wings and fly for 15 seconds. Gain +20% movement speed for the duration.",
     "itemRarity": "Equipment",
-    "category": ["Mobility"],
+    "category": [
+      "Mobility"
+    ],
     "cooldown": "60s"
   },
   "Super Massive Leech": {
@@ -3529,7 +3987,9 @@
     "shortDescription": "Heal for a percentage of the damage you deal for 8 seconds.",
     "description": "Heal for 20% of the damage you deal. Lasts 8 seconds.",
     "itemRarity": "Equipment",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "cooldown": "60s"
   },
   "Royal Capacitor": {
@@ -3539,7 +3999,9 @@
     "shortDescription": "Call down a lightning strike on a targeted monster.",
     "description": "Call down a lightning strike on a targeted monster, dealing 3000% damage and stunning nearby monsters.",
     "itemRarity": "Equipment",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "cooldown": "20s",
     "unlock": {
       "name": "Ascendant",
@@ -3555,7 +4017,10 @@
     "shortDescription": "Throw 6 flaming molotovs that ignite enemies upon shattering.",
     "description": "Throw 6 molotov cocktails that ignites enemies for 500% base damage. Each molotov leaves a burning area for 200% damage per second.",
     "itemRarity": "Equipment",
-    "category": ["Damage", "AOE"],
+    "category": [
+      "Damage",
+      "AOE"
+    ],
     "cooldown": "45s"
   },
   "Executive Card": {
@@ -3566,7 +4031,10 @@
     "shortDescription": "Gain 10% cash back on all purchases. Multishops remain open.",
     "description": "Whenever you make a gold purchase, get 10% of the spent gold back. If the purchase is a multishop terminal, the other terminals will remain open.",
     "itemRarity": "Equipment",
-    "category": ["Utility", "Misc"],
+    "category": [
+      "Utility",
+      "Misc"
+    ],
     "cooldown": "0.1s"
   },
   "Gnarled Woodsprite": {
@@ -3576,7 +4044,9 @@
     "shortDescription": "Heal over time. Activate to send to an ally.",
     "description": "Gain a Woodsprite follower that heals for 1.5% of your maximum health/second. Can be sent to an ally to heal them for 10% of their maximum health.",
     "itemRarity": "Equipment",
-    "category": ["Healing"],
+    "category": [
+      "Healing"
+    ],
     "cooldown": "15s",
     "unlock": {
       "name": "One with the Woods",
@@ -3591,7 +4061,9 @@
     "shortDescription": "Transform an Item or Equipment into a different one. Can only recycle once.",
     "description": "Transform an Item or Equipment into a different one. Can only be converted into the same tier one time.",
     "itemRarity": "Equipment",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
     "cooldown": "45s",
     "unlock": {
       "name": "Cleanup Duty",
@@ -3606,7 +4078,9 @@
     "shortDescription": "Throw a fan of buzzing saws that come back to you.",
     "description": "Throw three large saw blades that slice through enemies for 3x400% damage. Also deals an additional 3x100% damage per second while bleeding enemies. Can strike enemies again on the way back.",
     "itemRarity": "Equipment",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "cooldown": "45s"
   },
   "Radar Scanner": {
@@ -3616,7 +4090,9 @@
     "shortDescription": "Reveal all nearby interactables.",
     "description": "Reveal all interactables within 500m for 10 seconds.",
     "itemRarity": "Equipment",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "cooldown": "45s",
     "unlock": {
       "name": "Bookworm",
@@ -3631,7 +4107,10 @@
     "shortDescription": "You and all your allies enter a frenzy.",
     "description": "All allies enter a frenzy for 7 seconds. Increases movement speed by 50% and attack speed by 100%.",
     "itemRarity": "Equipment",
-    "category": ["Attack Speed", "Mobility"],
+    "category": [
+      "Attack Speed",
+      "Mobility"
+    ],
     "cooldown": "45s"
   },
   "Remote Caffeinator": {
@@ -3642,7 +4121,9 @@
     "shortDescription": "Request a healing soda machine.",
     "description": "Request an Eclipse Zero Vending Machine from the UES Safe Travels. Delivery guaranteed in 5 seconds, dealing 2000% damage. Heal up to 3 targets for 25% of their maximum health.",
     "itemRarity": "Equipment",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
     "cooldown": "60s"
   },
   "Ifrit's Distinction": {
@@ -3727,7 +4208,9 @@
     "shortDescription": "Gain temporary barrier when skills come off cooldown.",
     "description": "When a skill comes off cooldown, gain a temporary barrier for 1% (+0.25% per stack) of your maximum health per second of the skill's base cooldown.",
     "itemRarity": "Common",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Barrier",
@@ -3745,7 +4228,9 @@
     "shortDescription": "Striking from high ground grants crit chance and damage.",
     "description": "Striking enemies from a higher elevation grants +1% (+1% per stack) critical strike chance and critical strike damage, up to 10 times. Lasts 10 seconds.",
     "itemRarity": "Common",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Critical Chance",
@@ -3763,7 +4248,9 @@
     "shortDescription": "Gain a drone that drops dynamite.",
     "description": "Gain Lt. Droneboy. While in combat, your drones drop sticks of dynamite that detonate for 240% (+85% per stack) damage, stunning enemies. Recharges after 10 seconds.",
     "itemRarity": "Uncommon",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -3781,7 +4268,9 @@
     "shortDescription": "Picking up items temporarily increases all stats.",
     "description": "Picking up an item or other collectible increases all stats by +3% for 20 seconds, up to 3 (+2 per stack) times. Barrels grant minor pickups.",
     "itemRarity": "Uncommon",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "All Stats Increase",
@@ -3799,7 +4288,10 @@
     "shortDescription": "Build charge for movement speed and explosive jump.",
     "description": "Moving around builds up charge, granting up to +160% movement speed and +200% jump height at 100%. At 25% charge or higher, jumping triggers an explosive discharge for 400% (+280% per stack) damage in a 5m to 32.3m (+7.5m per stack) area.",
     "itemRarity": "Uncommon",
-    "category": ["Damage", "Utility"],
+    "category": [
+      "Damage",
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -3823,7 +4315,9 @@
     "shortDescription": "Gain armor with shield, pulse when shield breaks.",
     "description": "Increases armor by 30 (+30 per stack) while you have a shield. When shield breaks, release a stunning pulse for 100% damage plus an amount equal to 100% (+10% per stack) of your max shield. Grants a shield for 4% of your max health.",
     "itemRarity": "Uncommon",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Armor",
@@ -3839,9 +4333,11 @@
     "dlc": "Alloyed Collective",
     "name": "Networked Suffering",
     "shortDescription": "Infect enemies with shared damage pool.",
-    "description": "Infect up to 4 (+2 per stack) enemies with a computer virus that duplicates 50% of all damage taken and sends it to a global damage pool. Every 3 seconds, ALL infected enemies suffer 100% pooled damage.",
+    "description": "Infect up to 4 (+2 per stack) enemies with a computer virus that duplicates 45% of all damage taken and sends it to a global damage pool. Every 3 seconds, ALL infected enemies suffer 100% pooled damage.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Infected Enemies",
@@ -3859,7 +4355,9 @@
     "shortDescription": "Gain a friendly Solus unit.",
     "description": "Gain a friendly Solus unit that launches itself at enemies for 400% (+400% per stack) damage. The unit inherits your movement speed items and deals more damage the faster it moves. The unit can be pet to cleanse negative effects. Recharges after 15 seconds.",
     "itemRarity": "Legendary",
-    "category": ["Damage"],
+    "category": [
+      "Damage"
+    ],
     "stats": [
       {
         "stat": "Damage",
@@ -3877,7 +4375,9 @@
     "shortDescription": "Picking up items grants temporary copies.",
     "description": "Picking up an item gives you a temporary copy of itself. Temporary items last an additional 10 (+10 per stack) seconds.",
     "itemRarity": "Legendary",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Duration",
@@ -3895,7 +4395,9 @@
     "shortDescription": "Encrypted remnants of the Collective network.",
     "description": "Contains encrypted remnants of the Collective network. Needs to be decrypted before it can be returned.",
     "itemRarity": "Boss",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
     "stats": []
   },
   "Exposed Cerebellum": {
@@ -3906,7 +4408,9 @@
     "shortDescription": "Collective network data nexus.",
     "description": "A swarming data nexus representing the Collective network. Can be given to a powerful entity.",
     "itemRarity": "Boss",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
     "stats": []
   },
   "Faulty Conductor": {
@@ -3917,7 +4421,9 @@
     "shortDescription": "Periodically energize nearby allies.",
     "description": "Every 15 (-20% per stack) seconds, release a wave of electricity that energizes nearby allies for 7 seconds. Energized allies gain +30% attack and movement speed, and ALWAYS land critical strikes with electric items and attacks.",
     "itemRarity": "Boss",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Cooldown",
@@ -3935,7 +4441,9 @@
     "shortDescription": "Hold additional equipment.",
     "description": "Hold 1 additional equipment (+1 per stack). Press the interact and equipment buttons to cycle through held equipment.",
     "itemRarity": "Boss",
-    "category": ["Equipment Related"],
+    "category": [
+      "Equipment Related"
+    ],
     "stats": [
       {
         "stat": "Additional Equipment",
@@ -3953,7 +4461,9 @@
     "shortDescription": "Gain armor. Can be placed in Matrix Terminal.",
     "description": "Gain +50% armor. Can be placed in a Matrix Terminal.",
     "itemRarity": "Boss",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Armor",
@@ -3971,7 +4481,9 @@
     "shortDescription": "Gain move speed. Can be placed in terminal.",
     "description": "Gain +15% move speed. Can be placed in a Sentry Terminal or used for decryption.",
     "itemRarity": "Boss",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": [
       {
         "stat": "Movement Speed",
@@ -3989,7 +4501,9 @@
     "shortDescription": "Reduces stats but can be sent to enemies.",
     "description": "Reduces your stats while in combat, but send this item to an enemy on hit. On death, this item will be sent to its holder's killer. Reduces damage by 30% (+10% per stack), attack speed by 30% (+10% per stack), movement speed by 30% (+10% per stack), and armor by 35 (+15 per stack).",
     "itemRarity": "Lunar",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
     "stats": [
       {
         "stat": "Damage Reduction",
@@ -4007,7 +4521,9 @@
     "shortDescription": "Parry any damage and gain Blessing.",
     "description": "Briefly enter a countering stance that lets you parry any and ALL damage. A successful parry nullifies incoming damage, reduces your equipment cooldown by 75%, and grants Blessing, causing your next attack to ALWAYS activate your on-hit effects.",
     "itemRarity": "Equipment",
-    "category": ["Utility"],
+    "category": [
+      "Utility"
+    ],
     "stats": []
   },
   "Of One Mind": {
@@ -4018,7 +4534,974 @@
     "shortDescription": "Become an aspect of the Collective.",
     "description": "Become an aspect of the Collective.",
     "itemRarity": "Elite Equipment",
-    "category": ["Misc"],
+    "category": [
+      "Misc"
+    ],
+    "stats": []
+  },
+  "Aurelionite's Blessing": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Aurelionite%27s_Blessing",
+    "image": "https://riskofrain2.wiki.gg/images/Aurelionite%27s_Blessing.png",
+    "dlc": "Seekers of the Storm",
+    "name": "Aurelionite's Blessing",
+    "shortDescription": "Become an aspect of radiance.",
+    "description": "Become an aspect of radiance. On hit, knock out 8 of the enemy's gold, scaling over time, as a collectable gold nugget. Gain a rechargeable grounded spike attack that deals 15% damage in its outer radius and 150% damage in its inner radius.",
+    "itemRarity": "Elite Equipment",
+    "category": [
+      "Utility",
+      "Damage"
+    ],
+    "stats": []
+  },
+  "His Spiteful Boon": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/His_Spiteful_Boon",
+    "image": "https://riskofrain2.wiki.gg/images/His_Spiteful_Boon.png",
+    "dlc": "Seekers of the Storm",
+    "name": "His Spiteful Boon",
+    "shortDescription": "Become an aspect of spite.",
+    "description": "Become an aspect of spite. Tether to up to 5 allies within a 35m radius, granting them 300 armor. If tethered allies are hit 10 times, fire a homing lunar spike ball dealing 100% damage and inflicting Lunar Ruin.",
+    "itemRarity": "Elite Equipment",
+    "category": [
+      "Utility",
+      "Survivability"
+    ],
+    "stats": []
+  },
+  "Seared Steak": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Seared_Steak",
+    "image": "https://riskofrain2.wiki.gg/images/Seared_Steak.png",
+    "dlc": "Alloyed Collective",
+    "name": "Seared Steak",
+    "shortDescription": "Gain 50 max health plus a percentage of your max health. Cooked to perfection.",
+    "description": "Increases maximum health by 50 (+50 per stack), plus an additional 5% (+5% per stack) of your max health.",
+    "itemRarity": "Meal",
+    "category": [
+      "Survivability",
+      "Utility"
+    ],
+    "stats": [
+      {
+        "stat": "Max Health",
+        "value": "50",
+        "stackType": "Linear",
+        "stackValue": "+50"
+      },
+      {
+        "stat": "Max Health %",
+        "value": "5%",
+        "stackType": "Linear",
+        "stackValue": "+5%"
+      }
+    ]
+  },
+  "Quick Fix": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Quick_Fix",
+    "image": "https://riskofrain2.wiki.gg/images/Quick_Fix.png",
+    "dlc": "Alloyed Collective",
+    "name": "Quick Fix",
+    "shortDescription": "Increases bonus health and regen gains. Does not benefit from leveling up bonuses. Full of minerals.",
+    "description": "Increases bonus health and regeneration gains by 50% (+15% per stack). Does not affect bonuses from leveling up.",
+    "itemRarity": "Meal",
+    "category": [
+      "Healing",
+      "Survivability",
+      "Utility"
+    ],
+    "stats": [
+      {
+        "stat": "Bonus Health & Regen",
+        "value": "50%",
+        "stackType": "Linear",
+        "stackValue": "+15%"
+      }
+    ]
+  },
+  "Hearty Stew": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hearty_Stew",
+    "image": "https://riskofrain2.wiki.gg/images/Hearty_Stew.png",
+    "dlc": "Alloyed Collective",
+    "name": "Hearty Stew",
+    "shortDescription": "Increases health regeneration and converts it into damage at full health. A single sip leaves you feeling warm and fuzzy inside.",
+    "description": "Increases regeneration by +2.5 (+2.5 per stack) HP/s. At full health, your regeneration is added to your base damage.",
+    "itemRarity": "Meal",
+    "category": [
+      "Healing",
+      "Damage"
+    ],
+    "stats": [
+      {
+        "stat": "Health Regen",
+        "value": "+2.5",
+        "stackType": "Linear",
+        "stackValue": "+2.5"
+      }
+    ]
+  },
+  "Sautéed Worms": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Saut%C3%A9ed_Worms",
+    "image": "https://riskofrain2.wiki.gg/images/Saut%C3%A9ed_Worms.png",
+    "dlc": "Alloyed Collective",
+    "name": "Sautéed Worms",
+    "shortDescription": "Chance on hit to summon a spectral wyrm that seeks out and damages enemies. Tastes like glass frogs and starseed.",
+    "description": "On hit, 10% chance to summon a spectral wyrm that seeks out and damages and ignites enemies for 500% (+500% per stack) TOTAL damage per second for 10 seconds.",
+    "itemRarity": "Meal",
+    "category": [
+      "Damage",
+      "On Hit Effect",
+      "Tracking Projectile"
+    ],
+    "stats": [
+      {
+        "stat": "Damage",
+        "value": "500%",
+        "stackType": "Linear",
+        "stackValue": "+500%"
+      }
+    ]
+  },
+  "Ultimate Meal": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ultimate_Meal",
+    "image": "https://riskofrain2.wiki.gg/images/Ultimate_Meal.png",
+    "dlc": "Alloyed Collective",
+    "name": "Ultimate Meal",
+    "shortDescription": "At full health, you become lucky. The pinnacle of culinary arts.",
+    "description": "At full health, all random effects are rolled +2 (+2 per stack) extra times for a better outcome.",
+    "itemRarity": "Meal",
+    "category": [
+      "Utility"
+    ],
+    "stats": [
+      {
+        "stat": "Luck",
+        "value": "+2",
+        "stackType": "Linear",
+        "stackValue": "+2"
+      }
+    ]
+  },
+  "Mycelium Cap": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Mycelium_Cap",
+    "image": "https://riskofrain2.wiki.gg/images/Mycelium_Cap.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Mycelium Cap",
+    "shortDescription": "Nullifies fall damage. Hitting the ground at a great enough speed creates a group of damaging spore clouds.",
+    "description": "Nullifies fall damage. Hitting the ground at a great enough speed creates 3 damaging spore clouds on impact that deal 1000% (+200% per stack) damage each over 10s.",
+    "itemRarity": "Boss",
+    "category": [
+      "Damage",
+      "AOE",
+      "Mobility",
+      "Utility"
+    ],
+    "dropsFrom": {
+      "source": "Shruum",
+      "url": "https://riskofrain2.wiki.gg/wiki/Shruum"
+    },
+    "stats": [
+      {
+        "stat": "Cloud Damage",
+        "value": "1000%",
+        "stackType": "Linear",
+        "stackValue": "+200%"
+      }
+    ]
+  },
+  "Peace Flower": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Peace_Flower",
+    "image": "https://riskofrain2.wiki.gg/images/Peace_Flower.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Peace Flower",
+    "shortDescription": "Bring this to a Soul Conduit to restore its health and release a surge of energy for 2000% damage.",
+    "description": "During The Wake, these flowers can be picked up and used to heal Soul Conduits, restoring 33% of their maximum health and damaging nearby foes within 50m for 2000% damage.",
+    "itemRarity": "Boss",
+    "category": [
+      "Utility",
+      "Healing",
+      "Damage",
+      "AOE"
+    ],
+    "dropsFrom": {
+      "source": "The Wake",
+      "url": "https://riskofrain2.wiki.gg/wiki/The_Wake"
+    },
+    "stats": []
+  },
+  "Whispering Fragment": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Whispering_Fragment",
+    "image": "https://riskofrain2.wiki.gg/images/Whispering_Fragment.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Whispering Fragment",
+    "shortDescription": "Every 5 kills, gain a temporary spirit that attacks enemies on hit.",
+    "description": "Every 5 kills, gain a temporary orbiting spirit that attacks with you up to 3 (+1 per stack) times, firing a projectile that explodes in a 8m radius for 360% base damage.",
+    "itemRarity": "Boss",
+    "category": [
+      "Damage",
+      "On Kill Effect",
+      "On Hit Effect",
+      "AOE"
+    ],
+    "dropsFrom": {
+      "source": "Lynx Totem",
+      "url": "https://riskofrain2.wiki.gg/wiki/Lynx_Totem"
+    },
+    "stats": [
+      {
+        "stat": "Spirit Attacks",
+        "value": "3",
+        "stackType": "Linear",
+        "stackValue": "+1"
+      }
+    ]
+  },
+  "Totem of Sacrifice": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Totem_of_Sacrifice",
+    "image": "https://riskofrain2.wiki.gg/images/Totem_of_Sacrifice.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Totem of Sacrifice",
+    "shortDescription": "Place down a totem that enables friendly fire and absorbs the souls of all characters slain within its radius. After 60s, it produces a reward based on the number of souls absorbed. Consumed on use.",
+    "description": "Spawn a temporary Altar of Sacrifice. Nearby allies receive friendly fire. After 60s, it distributes rewards that scale based on the number and strength of enemies and allies killed within its radius. Equipment is consumed on use.",
+    "itemRarity": "Lunar Equipment",
+    "category": [
+      "Utility",
+      "Misc"
+    ],
+    "stats": []
+  },
+  "N'kuhana's Rebirth": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/N%27kuhana%27s_Rebirth",
+    "image": "https://riskofrain2.wiki.gg/images/N%27kuhana%27s_Rebirth.png",
+    "dlc": "Hallowed Concepts",
+    "name": "N'kuhana's Rebirth",
+    "shortDescription": "Become an Aspect of Death.",
+    "description": "Become an Aspect of Death.",
+    "itemRarity": "Elite Equipment",
+    "category": [
+      "Misc"
+    ],
+    "stats": []
+  },
+  "Corpse Lily": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Corpse_Lily",
+    "image": "https://riskofrain2.wiki.gg/images/Corpse_Lily.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Corpse Lily",
+    "shortDescription": "Release an expanding cloud that periodically inflicts enemies with Blight during the Teleporter event and 'Holdout Zones' such as the void fields.",
+    "description": "Release an expanding cloud of noxious fumes during the Teleporter event that periodically inflicts stacking Blight for up to 180% (+60% per team's stack) damage per second, averaged among team members. The cloud expands as the event progresses, growing in size by 1% (+0.15% per stack) per 1% event charge.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Damage",
+      "AOE"
+    ],
+    "stats": [
+      {
+        "stat": "Blight Damage",
+        "value": "180%",
+        "stackType": "Linear",
+        "stackValue": "+60%"
+      },
+      {
+        "stat": "Expansion Rate",
+        "value": "1%",
+        "stackType": "Linear",
+        "stackValue": "+0.15%"
+      }
+    ]
+  },
+  "Dream Crucible": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Dream_Crucible",
+    "image": "https://riskofrain2.wiki.gg/images/Dream_Crucible.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Dream Crucible",
+    "shortDescription": "Chance for this item to take on another item's cooldown or consumption.",
+    "description": "When another item goes on cooldown or is consumed, 10% (+10% per stack) chance for this item to go on cooldown or be consumed instead. Dream Crucible cannot restore itself. At the start of each stage, it regenerates.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Utility",
+      "Cooldown"
+    ],
+    "stats": [
+      {
+        "stat": "Chance",
+        "value": "10%",
+        "stackType": "Special",
+        "stackValue": "+10%"
+      }
+    ]
+  },
+  "Earthbound Vessel": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Earthbound_Vessel",
+    "image": "https://riskofrain2.wiki.gg/images/Earthbound_Vessel.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Earthbound Vessel",
+    "shortDescription": "Gain 3 extra jumps that recharge over time while grounded. Increased armor while grounded.",
+    "description": "Gain 3 (+2 per stack) extra jumps that recharge after being grounded for 5 seconds (-25% per stack). Each unused jump increases armor by 5.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Mobility",
+      "Survivability",
+      "Utility"
+    ],
+    "stats": [
+      {
+        "stat": "Extra Jumps",
+        "value": "3",
+        "stackType": "Linear",
+        "stackValue": "+2"
+      },
+      {
+        "stat": "Recharge Time",
+        "value": "5s",
+        "stackType": "Reciprocal",
+        "stackValue": "-25%"
+      },
+      {
+        "stat": "Armor per Jump",
+        "value": "5",
+        "stackType": "None",
+        "stackValue": "-"
+      }
+    ]
+  },
+  "Infernal Mark": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Infernal_Mark",
+    "image": "https://riskofrain2.wiki.gg/images/Infernal_Mark.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Infernal Mark",
+    "shortDescription": "Consecutive hits from skills temporarily soul-brand enemies.",
+    "description": "After hitting an enemy with skills 10 times, stun and soul-brand that enemy for 5s (+5s per stack). Soul-branded enemies draw attention and have friendly fire enabled. Once soul-branding wears off, the target cannot be soul-branded again for 15 seconds.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Utility",
+      "On Hit Effect"
+    ],
+    "stats": [
+      {
+        "stat": "Duration",
+        "value": "5s",
+        "stackType": "Linear",
+        "stackValue": "+5s"
+      }
+    ]
+  },
+  "Nightmare Demon": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Nightmare_Demon",
+    "image": "https://riskofrain2.wiki.gg/images/Nightmare_Demon.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Nightmare Demon",
+    "shortDescription": "Chance on hit to haunt an enemy with a nightmare demon that explodes and activates all your 'on-kill' item effects when hit.",
+    "description": "20% chance on hit to haunt an enemy with a Nightmare Demon. Damaging a haunted enemy charges the demon. Upon reaching a charge of 1600% damage, hitting the demon with any skill causes it to explode for 600% (+600% per stack) base damage and activate all your On-kill effects.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Damage",
+      "On Hit Effect",
+      "On Kill Effect",
+      "AOE"
+    ],
+    "stats": [
+      {
+        "stat": "Explosion Damage",
+        "value": "600%",
+        "stackType": "Linear",
+        "stackValue": "+600%"
+      }
+    ]
+  },
+  "Ritual Helmet": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ritual_Helmet",
+    "image": "https://riskofrain2.wiki.gg/images/Ritual_Helmet.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Ritual Helmet",
+    "shortDescription": "Sprinting builds up charge. Once charged, damage enemies by sprinting into them.",
+    "description": "Sprinting grants a charge for every 10m (-10% per stack) traveled, up to a maximum of 10 charges. Once fully charged, move 10% faster and sprinting grants an additional 5% move speed per second, conjuring a phantasmal skull. When the skull collides with an enemy, it consumes a charge and deals 300% (+100% per stack) base damage, scaling with movement speed.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Damage",
+      "Mobility"
+    ],
+    "stats": [
+      {
+        "stat": "Charge Distance",
+        "value": "10m",
+        "stackType": "Reciprocal",
+        "stackValue": "-10%"
+      },
+      {
+        "stat": "Damage",
+        "value": "300%",
+        "stackType": "Linear",
+        "stackValue": "+100%"
+      }
+    ]
+  },
+  "Sanguine Chalice": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Sanguine_Chalice",
+    "image": "https://riskofrain2.wiki.gg/images/Sanguine_Chalice.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Sanguine Chalice",
+    "shortDescription": "Bleed damage heals you.",
+    "description": "10% chance to bleed an enemy. Your bleed damage heals you for 0.5% (+0.5% per stack) of your maximum health per tick.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Healing",
+      "On Hit Effect"
+    ],
+    "stats": [
+      {
+        "stat": "Heal per Tick",
+        "value": "0.5%",
+        "stackType": "Linear",
+        "stackValue": "+0.5%"
+      },
+      {
+        "stat": "Bleed Chance",
+        "value": "10%",
+        "stackType": "None",
+        "stackValue": "-"
+      }
+    ]
+  },
+  "Stained Scimitar": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Stained_Scimitar",
+    "image": "https://riskofrain2.wiki.gg/images/Stained_Scimitar.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Stained Scimitar",
+    "shortDescription": "Healing 10% of your maximum health or more spawns an orbiting ghost blade that damages enemies and inflicts bleed. Activating your Secondary skill fires the blades forward.",
+    "description": "Gain 1% (+1% per stack) lifesteal. Healing 10% of your maximum health spawns an orbiting ghost blade for 5s, up to a maximum of 6 (+6 per stack). Each blade deals 100% damage on impact, plus an additional 240% as bleed damage. Activating your Secondary skill fires all blades forward.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Damage",
+      "Healing"
+    ],
+    "stats": [
+      {
+        "stat": "Lifesteal",
+        "value": "1%",
+        "stackType": "Linear",
+        "stackValue": "+1%"
+      },
+      {
+        "stat": "Max Blades",
+        "value": "6",
+        "stackType": "Linear",
+        "stackValue": "+6"
+      }
+    ]
+  },
+  "Totem of Avarice": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Totem_of_Avarice",
+    "image": "https://riskofrain2.wiki.gg/images/Totem_of_Avarice.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Totem of Avarice",
+    "shortDescription": "High damage hits also turn nearby enemies into gold.",
+    "description": "Hits that deal more than 400% damage also turn enemies within 5m (+5m per stack) into gold for 5s. Enemies turned into gold are immobilized and drop +50% (+50% per stack) more gold in the form of treasures. Recharges every 10 seconds.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Utility",
+      "AOE",
+      "On Hit Effect"
+    ],
+    "stats": [
+      {
+        "stat": "Radius",
+        "value": "5m",
+        "stackType": "Linear",
+        "stackValue": "+5m"
+      },
+      {
+        "stat": "Bonus Gold",
+        "value": "50%",
+        "stackType": "Linear",
+        "stackValue": "+50%"
+      }
+    ]
+  },
+  "Vengeful Spirit": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Vengeful_Spirit",
+    "image": "https://riskofrain2.wiki.gg/images/Vengeful_Spirit.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Vengeful Spirit",
+    "shortDescription": "Gain a protective spirit that absorbs 50% of all damage taken. Ally deaths grant a burst of attack speed and reduced skill cooldowns once the spirit is killed.",
+    "description": "Gain 1 (+1 per stack) protective spirit that absorbs 50% of all damage taken. If the spirit is killed, become vengeful for the rest of the stage, gaining a 40% increased attack speed and 20% reduced skill cooldowns for 15s (+15s per stack) whenever an ally is killed.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Survivability",
+      "Minion",
+      "Attack Speed",
+      "Cooldown"
+    ],
+    "stats": [
+      {
+        "stat": "Spirits",
+        "value": "1",
+        "stackType": "Linear",
+        "stackValue": "+1"
+      },
+      {
+        "stat": "Buff Duration",
+        "value": "15s",
+        "stackType": "Linear",
+        "stackValue": "+15s"
+      }
+    ]
+  },
+  "Vile Censer": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Vile_Censer",
+    "image": "https://riskofrain2.wiki.gg/images/Vile_Censer.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Vile Censer",
+    "shortDescription": "Stunned targets are struck by tendrils of black smoke that chain to nearby enemies.",
+    "description": "Gain a 10% chance on hit to stun. Hitting a stunned target with a skill releases tendrils of black smoke, dealing 200% (+100% per stack) base damage and chaining to all other enemies within 14m (+4m per stack). This effect can repeat.",
+    "itemRarity": "Hallowed",
+    "category": [
+      "Damage",
+      "On Hit Effect",
+      "AOE"
+    ],
+    "stats": [
+      {
+        "stat": "Damage",
+        "value": "200%",
+        "stackType": "Linear",
+        "stackValue": "+100%"
+      },
+      {
+        "stat": "Chain Radius",
+        "value": "14m",
+        "stackType": "Linear",
+        "stackValue": "+4m"
+      }
+    ]
+  },
+  "Hex of Acceleration": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Acceleration",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Acceleration.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Acceleration",
+    "shortDescription": "Reduces your acceleration, causing all ground to be slippery. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "All ground becomes slippery, hindering movement. Your acceleration is reduced by 40% (+30% per stack). Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Mobility",
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Acceleration Reduction",
+        "value": "40%",
+        "stackType": "Hyperbolic",
+        "stackValue": "+30%"
+      }
+    ]
+  },
+  "Hex of Blindness": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Blindness",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Blindness.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Blindness",
+    "shortDescription": "Your vision is impaired. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Reduces your vision to 100m (-50% per stack). Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Vision Range",
+        "value": "100m",
+        "stackType": "Exponential",
+        "stackValue": "-50%"
+      }
+    ]
+  },
+  "Hex of Famine": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Famine",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Famine.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Famine",
+    "shortDescription": "Your healing is reduced. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "All healing is reduced by 40% (+40% per stack). Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Healing",
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Healing Reduction",
+        "value": "40%",
+        "stackType": "Hyperbolic",
+        "stackValue": "+40%"
+      }
+    ]
+  },
+  "Hex of Greed": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Greed",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Greed.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Greed",
+    "shortDescription": "Copies of your items are given to nearby enemies. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Every 18 seconds, share a copy of 1 (+1 per stack) random item from your inventory with 3 enemies. Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Items Shared",
+        "value": "1",
+        "stackType": "Linear",
+        "stackValue": "+1"
+      }
+    ]
+  },
+  "Hex of Haunting": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Haunting",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Haunting.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Haunting",
+    "shortDescription": "Some interactables are haunted. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Summons 2 (+1 per stack) Poltergeists every 30 seconds (-25% per stack) that haunts an interactable. Haunted interactables float and get thrown towards you, dealing damage. Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Poltergeists",
+        "value": "2",
+        "stackType": "Linear",
+        "stackValue": "+1"
+      },
+      {
+        "stat": "Interval",
+        "value": "30s",
+        "stackType": "Reciprocal",
+        "stackValue": "-25%"
+      }
+    ]
+  },
+  "Hex of Leaping": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Leaping",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Leaping.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Leaping",
+    "shortDescription": "Your jumping is impaired. Not jumping slowly restores your strength. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Jumping reduces your jump height by 25%. Your jump height returns gradually over 6s (+6 per stack). Additionally, reduces the amount of distance you can fall without taking fall damage. Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Mobility",
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Recovery Time",
+        "value": "6s",
+        "stackType": "Linear",
+        "stackValue": "+6s"
+      }
+    ]
+  },
+  "Hex of Loss": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Loss",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Loss.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Loss",
+    "shortDescription": "Every 30 seconds, 10% of the items in your inventory are disabled. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Every 30 seconds, 10% of the items in your inventory (+10% per stack) become disabled. Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Items Disabled",
+        "value": "10%",
+        "stackType": "Linear",
+        "stackValue": "+10%"
+      }
+    ]
+  },
+  "Hex of Mimicry": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Mimicry",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Mimicry.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Mimicry",
+    "shortDescription": "Chests are not always as they seem. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Summons a Mimic every 30 seconds (-10% per stack). The Mimic gains a 0% increase to ALL stats (+10% per stack). Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Interval",
+        "value": "30s",
+        "stackType": "Reciprocal",
+        "stackValue": "-10%"
+      },
+      {
+        "stat": "Mimic Stat Bonus",
+        "value": "0%",
+        "stackType": "Linear",
+        "stackValue": "+10%"
+      }
+    ]
+  },
+  "Hex of Misfortune": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Misfortune",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Misfortune.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Misfortune",
+    "shortDescription": "Activating an interactable has a chance to give a random debuff. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Activating an interactable has a 50% chance to give 1 (+1 per stack) random debuff. Shrines of Chance guarantee a random debuff on failure and none on success. Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Debuffs",
+        "value": "1",
+        "stackType": "Special",
+        "stackValue": "+1"
+      }
+    ]
+  },
+  "Hex of Ossification": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Ossification",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Ossification.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Ossification",
+    "shortDescription": "Killing an enemy grants temporary barrier to other nearby enemies. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Killing an enemy grants 100% (+100% per stack) of their maximum health as temporary barrier to all enemies within 30m (+15m per stack). Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Enemy Barrier",
+        "value": "100%",
+        "stackType": "Linear",
+        "stackValue": "+100%"
+      },
+      {
+        "stat": "Radius",
+        "value": "30m",
+        "stackType": "Linear",
+        "stackValue": "+15m"
+      }
+    ]
+  },
+  "Hex of Pain": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Pain",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Pain.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Pain",
+    "shortDescription": "Reduces your maximum health by 30%. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Reduces your maximum health by 30% (+30% per stack). Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Survivability",
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Health Reduction",
+        "value": "30%",
+        "stackType": "Hyperbolic",
+        "stackValue": "+30%"
+      }
+    ]
+  },
+  "Hex of Patience": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Patience",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Patience.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Patience",
+    "shortDescription": "Standing outside of the Teleporter's radius hurts you. This effect applies to allies as well. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Standing outside of the Teleporter's radius harms you by 1% of your maximum health. Every 10s spent outside of the Teleporter multiplies the damage by 12.5% (+12.5% per stack). This effect applies to your allies as well. Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Damage Multiplier",
+        "value": "12.5%",
+        "stackType": "Linear",
+        "stackValue": "+12.5%"
+      }
+    ]
+  },
+  "Hex of Rain": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Rain",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Rain.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Rain",
+    "shortDescription": "Petrichor V grows stronger. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "Increases Difficulty by 25% (+25% per stack). Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Difficulty Increase",
+        "value": "25%",
+        "stackType": "Special",
+        "stackValue": "+25%"
+      }
+    ]
+  },
+  "Hex of Strife": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hex_of_Strife",
+    "image": "https://riskofrain2.wiki.gg/images/Hex_of_Strife.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Hex of Strife",
+    "shortDescription": "Stronger encounters during the Teleporter event. Cleanse this Hex in a Hallowed Shrine.",
+    "description": "The Teleporter receives 1 (+1 per stack) Shrine of the Mountain effects, without the extra rewards. Can be cleansed at a Hallowed Shrine to reveal a Hallowed item.",
+    "itemRarity": "Hex",
+    "category": [
+      "Misc"
+    ],
+    "stats": [
+      {
+        "stat": "Mountain Effects",
+        "value": "1",
+        "stackType": "Linear",
+        "stackValue": "+1"
+      }
+    ]
+  },
+  "The N'tormat": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/The_N%27tormat",
+    "image": "https://ror2.nikurasu.org/img/cursedBook.jpg",
+    "dlc": "Hallowed Concepts",
+    "name": "The N'tormat",
+    "shortDescription": "Cast rituals using collected Pages of the N'tormat. Regenerates consumed pages each stage.",
+    "description": "Pressing 'activate key item' casts a ritual by consuming a Page of the N'tormat. Pressing 'change key item action' changes your currently equipped Page. Consumed Pages regenerate at the beginning of every stage. Acquiring a page curses the next Teleporter Event.",
+    "itemRarity": "Curio",
+    "category": [
+      "Utility",
+      "Misc"
+    ],
+    "stats": []
+  },
+  "Clarity": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Clarity",
+    "image": "https://riskofrain2.wiki.gg/images/Clarity.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Clarity",
+    "shortDescription": "Refresh and reduce your skill and equipment cooldowns.",
+    "description": "Unlocks the ritual Clarity within the N'tormat. Refreshes your skill and equipment cooldowns on use, and grants a 75% reduction for 10 seconds.",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Cooldown",
+      "Equipment Related",
+      "Utility"
+    ],
+    "stats": []
+  },
+  "Dark Alchemy": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Dark_Alchemy",
+    "image": "https://riskofrain2.wiki.gg/images/Dark_Alchemy.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Dark Alchemy",
+    "shortDescription": "Downgrades an item to a lesser tier, but creates copies.",
+    "description": "Unlocks the ritual Dark Alchemy within the N'tormat. Downgrades a targeted item to a lesser tier, while also dropping an extra copy.",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Utility",
+      "Misc"
+    ],
+    "stats": []
+  },
+  "Fanatic Summons": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Fanatic_Summons",
+    "image": "https://riskofrain2.wiki.gg/images/Fanatic_Summons.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Fanatic Summons",
+    "shortDescription": "Call a group of Lynx Pups to your aid.",
+    "description": "Unlocks the ritual Fanatic Summons within the N'tormat. Summons 10 Lynx Pups, who rapidly bite foes for 100% damage.",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Minion",
+      "Damage"
+    ],
+    "stats": []
+  },
+  "Purify": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Purify",
+    "image": "https://riskofrain2.wiki.gg/images/Purify.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Purify",
+    "shortDescription": "Reduce the max health of nearby enemies.",
+    "description": "Unlocks the ritual Purify within the N'tormat. Cut the max health of nearby enemies by 50%. Bosses and strong enemies resist this effect.",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Damage",
+      "AOE",
+      "Utility"
+    ],
+    "stats": []
+  },
+  "Reincarnation": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Reincarnation",
+    "image": "https://riskofrain2.wiki.gg/images/Reincarnation.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Reincarnation",
+    "shortDescription": "Kills you... but if brought to the right location, allows you to travel to other locations.",
+    "description": "Unlocks the ritual Reincarnation within the N'tormat. Kills you. If brought to the right location, allows you to travel to other locations.",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Misc",
+      "Utility"
+    ],
+    "stats": []
+  },
+  "Shadow Cloak": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shadow_Cloak",
+    "image": "https://riskofrain2.wiki.gg/images/Shadow_Cloak.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Shadow Cloak",
+    "shortDescription": "Cloak yourself and your allies in shadow for 30 seconds, turning them invisible, faster, and granting armor.",
+    "description": "Unlocks the ritual Shadow Cloak within the N'tormat. Cloak yourself and your allies in shadow for 30 seconds, becoming invisible, gaining 40% movement speed, and 100 armor.",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Utility",
+      "Mobility",
+      "Survivability"
+    ],
+    "stats": []
+  },
+  "Shredded Page": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shredded_Page",
+    "image": "https://riskofrain2.wiki.gg/images/Shredded_Page.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Shredded Page",
+    "shortDescription": "Perhaps some knowledge is better forgotten.",
+    "description": "Does nothing. What did you think would happen?",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Misc"
+    ],
+    "stats": []
+  },
+  "Warp Gate": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Warp_Gate",
+    "image": "https://riskofrain2.wiki.gg/images/Warp_Gate.png",
+    "dlc": "Hallowed Concepts",
+    "name": "Warp Gate",
+    "shortDescription": "Place down a warp gate. Interacting with the warp gate allows you to explosively teleport, dealing more damage the farther you travel. Applies Freeze to enemies you hit. Limited to 4 uses per stage.",
+    "description": "Unlocks the ritual Warp Gate within the N'tormat. Conjures a Warp Gate that can be used to explosively teleport to anywhere you can see. On arrival, spatial backlash damages enemies for 150% to 15000% based on distance traveled. Applies Freeze to enemies you hit. Limited to 4 uses per stage.",
+    "itemRarity": "N'tormat Page",
+    "category": [
+      "Mobility",
+      "Damage",
+      "AOE",
+      "Utility"
+    ],
     "stats": []
   }
 }

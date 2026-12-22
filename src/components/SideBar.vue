@@ -208,6 +208,26 @@ export default {
   --item-card-colour: #c78536;
   --item-card-colour-opaque: rgba(199, 133, 54, var(--background-opacity));
 }
+.item-colour-meal {
+  --item-card-colour: #d69e36;
+  --item-card-colour-opaque: rgba(214, 158, 54, var(--background-opacity));
+}
+.item-colour-hallowed {
+  --item-card-colour: #d96b94;
+  --item-card-colour-opaque: rgba(217, 107, 148, var(--background-opacity));
+}
+.item-colour-hex {
+  --item-card-colour: #9474c9;
+  --item-card-colour-opaque: rgba(148, 116, 201, var(--background-opacity));
+}
+.item-colour-curio {
+  --item-card-colour: #4ea891;
+  --item-card-colour-opaque: rgba(78, 168, 145, var(--background-opacity));
+}
+.item-colour-page {
+  --item-card-colour: #c7a26d;
+  --item-card-colour-opaque: rgba(199, 162, 109, var(--background-opacity));
+}
 
 .side-bar {
   width: var(--side-bar-width);
