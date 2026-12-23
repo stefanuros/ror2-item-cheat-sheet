@@ -1,7 +1,6 @@
 <template>
   <div class="home-page">
-    <TopBar :fixed="true" />
-    <TopBar :fixed="false" />
+    <TopBar />
     <div class="info-section">
       <div class="item-list-section">
         <ItemList style="flex: 1" :itemListType="SelectionType.ITEM" />
@@ -49,6 +48,8 @@ export default {
 }
 
 .info-section {
+  flex: 1;
+  min-height: 0;
   display: flex;
   flex-flow: row;
   justify-content: flex-end;

@@ -12,6 +12,7 @@
       :multiple="false"
       :close-on-select="true"
       :preselect-first="true"
+      :allow-empty="false"
       label="name"
       track-by="value"
     >
@@ -37,7 +38,7 @@ export default {
   components: { Multiselect },
   data() {
     return {
-      sortBy: null,
+      sortBy: sortOptions[0],
       sortOptions,
     };
   },
@@ -46,7 +47,9 @@ export default {
   },
   watch: {
     sortBy(sort) {
-      this.updateSortByState(SortType[sort.value]);
+      if (sort && SortType[sort.value]) {
+        this.updateSortByState(SortType[sort.value]);
+      }
     },
   },
 };
@@ -145,11 +148,11 @@ export default {
   margin-top: 15px;
   list-style: none;
   padding-inline-start: 0px;
+  z-index: 300;
 }
 
 .sort-by .multiselect__element {
   display: flex;
-  flex-grow: -1;
   margin-left: 20px;
 }
 
