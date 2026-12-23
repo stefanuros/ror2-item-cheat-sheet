@@ -1,4 +1,4 @@
-import { ItemRarity, SortType, ItemRaritySortValue as rarityValues, EquipmentItemRarities } from '../data/constants';
+import { SortType, ItemRaritySortValue as rarityValues, EquipmentItemRarities } from '../data/constants';
 
 /**
  * Sorts a list of item ids, given a sort type
@@ -17,7 +17,7 @@ const sortOperation = (itemIds, itemList, sortBy) => {
     if (sortBy === SortType.RARITY) {
       const aRarity = itemList[a].itemRarity;
       const bRarity = itemList[b].itemRarity;
-      // If theyre the same rarity, sort by ID
+      // If they're the same rarity, fall through to alphabetical tie-breaker
       if (aRarity !== bRarity) {
         return rarityValues[aRarity] - rarityValues[bRarity];
       }
@@ -25,12 +25,12 @@ const sortOperation = (itemIds, itemList, sortBy) => {
 
     // Sort by Name
     if (sortBy === SortType.NAME) {
-      return (itemList[a].name < itemList[b].name ? -1 : 1);
+      return itemList[a].name.localeCompare(itemList[b].name);
     }
 
     if (sortBy === SortType.ID) {
       if (!itemList[a].id && !itemList[b].id) {
-        return (itemList[a].name < itemList[b].name ? -1 : 1);
+        return itemList[a].name.localeCompare(itemList[b].name);
       }
       if (!itemList[a].id) {
         return 1;
@@ -42,8 +42,8 @@ const sortOperation = (itemIds, itemList, sortBy) => {
       return (Number(itemList[a].id) < Number(itemList[b].id) ? -1 : 1);
     }
 
-    // default
-    return a - b;
+    // default alphabetical tie-breaker (keys are item-name strings)
+    return itemList[a].name.localeCompare(itemList[b].name);
   });
 };
 

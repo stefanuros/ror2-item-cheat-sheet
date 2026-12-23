@@ -34,7 +34,7 @@ const rarities = [clear].concat(
       name: rarity,
       code: rarity,
     };
-  })
+  }),
 );
 
 export default {
@@ -47,14 +47,18 @@ export default {
     };
   },
   created() {
-    bus.$on("filterRarity", (filter) => {
+    this.handleFilterRarity = (filter) => {
       this.filterByRarity = [
         {
-          name: filter.description,
+          name: filter,
           code: filter,
         },
       ];
-    });
+    };
+    bus.$on("filterRarity", this.handleFilterRarity);
+  },
+  beforeDestroy() {
+    bus.$off("filterRarity", this.handleFilterRarity);
   },
   methods: {
     ...mapMutations(["setFilterByState"]),
@@ -107,7 +111,7 @@ export default {
 
   width: var(--rarity-filter-width);
   height: var(--rarity-filter-height);
-  font-size: var(--rarity-filter-text-size);
+  font-size: var(--rarity-filter-select-text-size);
   color: #757575;
 }
 
@@ -119,7 +123,7 @@ export default {
   position: relative;
   display: block;
 
-  font-size: var(--rarity-filter-text-size);
+  font-size: var(--rarity-filter-select-text-size);
   outline: none;
   border: none;
 }
@@ -136,6 +140,7 @@ export default {
   margin-left: 5px;
   margin-bottom: 5px;
   padding: 5px;
+  padding-right: 20px;
 
   border-radius: 5px;
   color: #fff;
@@ -145,16 +150,45 @@ export default {
   font-size: var(--rarity-pill-text-size);
 }
 
-.rarity-filter .multiselect__content {
+.rarity-filter .multiselect__tag-icon {
+  cursor: pointer;
+  margin-left: 4px;
   position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.rarity-filter .multiselect__tag-icon::after {
+  content: "\00d7";
+  color: #fff;
+}
+
+.rarity-filter .multiselect__tag-icon:hover::after {
+  color: #ddd;
+}
+
+.rarity-filter .multiselect__content-wrapper {
+  position: absolute;
+  z-index: 300;
+  max-height: 60vh;
+  overflow-y: auto;
+  overflow-x: hidden;
   margin-top: 15px;
+  background: transparent;
+}
+
+.rarity-filter .multiselect__content {
   list-style: none;
   padding-inline-start: 0px;
+  margin: 0px;
+  padding: 6px 10px 6px 10px;
 }
 
 .rarity-filter .multiselect__element {
   display: flex;
-  flex-grow: -1;
 }
 
 .rarity-filter .multiselect__tags-wrap {

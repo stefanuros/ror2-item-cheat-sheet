@@ -1,6 +1,6 @@
 {
   "Repulsion Armor Plate": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Repulsion_Armor_Plate",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Repulsion_Armor_Plate",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Repulsion Armor Plate",
     "shortDescription": "Receive flat damage reduction from all attacks.",
@@ -20,12 +20,12 @@
     ]
   },
   "Mocha": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Mocha",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Mocha",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Mocha",
     "shortDescription": "Slightly increase attack speed and movement speed.",
-    "description": "Increases attack speed by 7.5% (+7.5 per stack) and movement speed by 7% (+7% per stack).",
+    "description": "Increases attack speed by 7.5% (+7.5% per stack) and movement speed by 7% (+7% per stack).",
     "itemRarity": "Common",
     "category": [
       "Damage",
@@ -47,7 +47,7 @@
     ]
   },
   "Topaz Brooch": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Topaz_Brooch",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Topaz_Brooch",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/c5/Topaz_Brooch.png/revision/latest?cb=20200129193209",
     "name": "Topaz Brooch",
     "shortDescription": "Gain a temporary barrier on kill.",
@@ -56,7 +56,9 @@
     "category": [
       "Utility",
       "Healing",
-      "OnKillEffect"
+      "On Kill Effect",
+      "Shield",
+      "Survivability"
     ],
     "id": "84",
     "stats": [
@@ -69,20 +71,19 @@
     ]
   },
   "Tougher Times": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Tougher_Times",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Tougher_Times",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/39/Tougher_Times.png/revision/latest?cb=20200129193210",
     "name": "Tougher Times",
     "shortDescription": "Chance to block incoming damage.",
     "description": "15% (+15% per stack) chance to block incoming damage. Unaffected by luck.",
     "itemRarity": "Common",
     "category": [
-      "Utility",
-      "BrotherBlacklist"
+      "Utility"
     ],
     "unlock": {
       "name": "Learning Process",
-      "link": "https://riskofrain2.fandom.com/wiki/Learning_Process",
-      "description": "15% (+15% per stack) chance to block incoming damage. Unaffected by luck."
+      "description": "Die 5 times.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Learning_Process"
     },
     "corrupted": "Safer Spaces",
     "id": "1",
@@ -96,7 +97,7 @@
     ]
   },
   "Tri-Tip Dagger": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Tri-Tip_Dagger",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Tri-Tip_Dagger",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/1/17/Tri-Tip_Dagger.png/revision/latest?cb=20200129193212",
     "name": "Tri-Tip Dagger",
     "shortDescription": "Gain +10% chance to bleed enemies on hit.",
@@ -117,20 +118,19 @@
     ]
   },
   "Armor-Piercing Rounds": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Armor-Piercing_Rounds",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Armor-Piercing_Rounds",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f0/Armor-Piercing_Rounds.png/revision/latest?cb=20200129193018",
     "name": "Armor-Piercing Rounds",
     "shortDescription": "Deal extra damage to bosses.",
     "description": "Deal an additional 20% damage (+20% per stack) to bosses.",
     "itemRarity": "Common",
     "category": [
-      "Damage",
-      "AIBlacklist"
+      "Damage"
     ],
     "unlock": {
       "name": "Advancement",
-      "link": "https://riskofrain2.fandom.com/wiki/Advancement",
-      "description": "Deal an additional 20% damage (+20% per stack) to bosses."
+      "description": "Complete a Teleporter event.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Advancement"
     },
     "id": "61",
     "stats": [
@@ -143,14 +143,15 @@
     ]
   },
   "Lens-Maker's Glasses": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Lens-Maker%27s_Glasses",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Lens-Maker%27s_Glasses",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/23/Lens-Maker%27s_Glasses.png/revision/latest?cb=20200129193116",
     "name": "Lens-Maker's Glasses",
     "shortDescription": "Gain 10% chance for hits to 'Critically Strike', dealing double damage.",
     "description": "Your attacks have a 10% (+10% per stack) chance to 'Critically Strike', dealing double damage.",
     "itemRarity": "Common",
     "category": [
-      "Damage"
+      "Damage",
+      "Critical Strike"
     ],
     "corrupted": "Lost Seer's Lenses",
     "id": "7",
@@ -164,7 +165,7 @@
     ]
   },
   "Crowbar": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Crowbar",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Crowbar",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/c0/Crowbar.png/revision/latest?cb=20200129193046",
     "name": "Crowbar",
     "shortDescription": "Deal bonus damage to enemies above 90% health.",
@@ -175,8 +176,8 @@
     ],
     "unlock": {
       "name": "The Basics",
-      "link": "https://riskofrain2.fandom.com/wiki/The_Basics",
-      "description": "Deal +75% (+75% per stack) damage to enemies above 90% health."
+      "description": "Discover 10 unique white items.",
+      "link": "https://riskofrain2.wiki.gg/wiki/The_Basics"
     },
     "id": "17",
     "stats": [
@@ -216,7 +217,7 @@
     ]
   },
   "Bundle of Fireworks": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Bundle_of_Fireworks",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Bundle_of_Fireworks",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/3d/Bundle_of_Fireworks.png/revision/latest?cb=20200129193032",
     "name": "Bundle of Fireworks",
     "shortDescription": "Activating an interactable launches fireworks at nearby enemies.",
@@ -224,13 +225,12 @@
     "itemRarity": "Common",
     "category": [
       "Damage",
-      "AIBlacklist",
-      "InteractableRelated"
+      "Utility"
     ],
     "unlock": {
       "name": "...Maybe One More.",
-      "link": "https://riskofrain2.fandom.com/wiki/...Maybe_One_More.",
-      "description": "Activating an interactable launches 8 (+4 per stack) fireworks that deal 300% base damage."
+      "description": "Duplicate the same item 7 times in a row with a 3D Printer.",
+      "link": "https://riskofrain2.wiki.gg/wiki/...Maybe_One_More."
     },
     "id": "42",
     "stats": [
@@ -243,7 +243,7 @@
     ]
   },
   "Bison Steak": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Bison_Steak",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Bison_Steak",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/9f/Bison_Steak.png/revision/latest?cb=20210326093605",
     "name": "Bison Steak",
     "shortDescription": "Gain 25 max health.",
@@ -263,7 +263,7 @@
     ]
   },
   "Delicate Watch": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Delicate_Watch",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Delicate_Watch",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Delicate Watch",
@@ -272,7 +272,7 @@
     "itemRarity": "Common",
     "category": [
       "Damage",
-      "LowHealth"
+      "Survivability"
     ],
     "stats": [
       {
@@ -284,7 +284,7 @@
     ]
   },
   "Roll of Pennies": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Roll_of_Pennies",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Roll_of_Pennies",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Roll of Pennies",
@@ -292,8 +292,7 @@
     "description": "Gain 3 (+3 per stack) gold on taking damage from an enemy. Scales over time.",
     "itemRarity": "Common",
     "category": [
-      "Utility",
-      "AIBlacklist"
+      "Utility"
     ],
     "stats": [
       {
@@ -305,7 +304,7 @@
     ]
   },
   "Cautious Slug": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Cautious_Slug",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Cautious_Slug",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/c6/Cautious_Slug.png/revision/latest?cb=20210329070118",
     "name": "Cautious Slug",
     "shortDescription": "Rapidly heal outside of danger.",
@@ -325,7 +324,7 @@
     ]
   },
   "Power Elixir": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Power_Elixir",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Power_Elixir",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Power Elixir",
@@ -334,12 +333,11 @@
     "itemRarity": "Common",
     "category": [
       "Healing",
-      "LowHealth",
-      "AIBlacklist"
+      "Survivability"
     ]
   },
   "Paul's Goat Hoof": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Paul%27s_Goat_Hoof",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Paul%27s_Goat_Hoof",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/4/4a/Paul%27s_Goat_Hoof.png/revision/latest?cb=20210329070130",
     "name": "Paul's Goat Hoof",
     "shortDescription": "Increase movement speed.",
@@ -350,8 +348,8 @@
     ],
     "unlock": {
       "name": "\"Is This Bugged?\"",
-      "link": "https://riskofrain2.fandom.com/wiki/%22Is_This_Bugged%3F%22",
-      "description": "Increases movement speed by 14% (+14% per stack)."
+      "description": "Fail the Shrine of Chance 3 times in a row.",
+      "link": "https://riskofrain2.wiki.gg/wiki/%22Is_This_Bugged%3F%22"
     },
     "id": "8",
     "stats": [
@@ -364,7 +362,7 @@
     ]
   },
   "Gasoline": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Gasoline",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Gasoline",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6e/Gasoline.png/revision/latest?cb=20200129193059",
     "name": "Gasoline",
     "shortDescription": "Killing an enemy ignites other nearby enemies.",
@@ -372,7 +370,7 @@
     "itemRarity": "Common",
     "category": [
       "Damage",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "39",
     "stats": [
@@ -423,7 +421,7 @@
     "dlc": "Seekers of the Storm",
     "name": "Breaching Fin",
     "shortDescription": "Grounded enemies hit by any skill are launched and take bonus damage.",
-    "description": "Grounded enemies hit with any skill are launched and stunned. Enemies hit while airborne are launched again up to 2 times (+1 per stack). Launched enemies take increased damage by 10% from all sources per launch.",
+    "description": "Grounded enemies hit with any skill are launched and stunned. Enemies hit while airborne are launched again up to 2 times (+1 per stack). Launched enemies take increased damage by 10% from all sources per launch. Recharges after 10s.",
     "itemRarity": "Uncommon",
     "category": [
       "Damage",
@@ -435,6 +433,12 @@
         "value": "2",
         "stackType": "Linear",
         "stackValue": "+1"
+      },
+      {
+        "stat": "Cooldown",
+        "value": "10s",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },
@@ -467,7 +471,7 @@
     ]
   },
   "Medkit": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Medkit",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Medkit",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/0f/Medkit.png/revision/latest?cb=20200129193118",
     "name": "Medkit",
     "shortDescription": "Receive a delayed heal after taking damage.",
@@ -478,8 +482,8 @@
     ],
     "unlock": {
       "name": "Elite Slayer",
-      "link": "https://riskofrain2.fandom.com/wiki/Elite_Slayer",
-      "description": "2 seconds after getting hurt, heal for 20 plus an additional 5% (+5% per stack) of maximum health."
+      "description": "Defeat an Elite-type monster.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Elite_Slayer"
     },
     "id": "36",
     "stats": [
@@ -492,15 +496,14 @@
     ]
   },
   "Bustling Fungus": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Bustling_Fungus",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Bustling_Fungus",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/33/Bustling_Fungus.png/revision/latest?cb=20210329070041",
     "name": "Bustling Fungus",
     "shortDescription": "Heal all nearby allies after standing still for 1 second.",
     "description": "After standing still for 1 second, create a zone that heals for 4.5% (+2.25% per stack) of your health every second to all allies within 3m (+1.5m per stack).",
     "itemRarity": "Common",
     "category": [
-      "Healing",
-      "AIBlacklist"
+      "Healing"
     ],
     "corrupted": "Weeping Fungus",
     "id": "16",
@@ -520,7 +523,7 @@
     ]
   },
   "Focus Crystal": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Focus_Crystal",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Focus_Crystal",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/59/Focus_Crystal.png/revision/latest?cb=20200129235331",
     "name": "Focus Crystal",
     "shortDescription": "Deal bonus damage to nearby enemies.",
@@ -555,8 +558,8 @@
       {
         "stat": "Orb Frequency",
         "value": "10s",
-        "stackType": "Hyperbolic",
-        "stackValue": "-10%"
+        "stackType": "Special",
+        "stackValue": "-10% (2s min)"
       },
       {
         "stat": "Max Stacks",
@@ -567,7 +570,7 @@
     ]
   },
   "Oddly-shaped Opal": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Oddly-shaped_Opal",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Oddly-shaped_Opal",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Oddly-shaped Opal",
@@ -575,7 +578,9 @@
     "description": "Increase armor by 100 (+100 per stack) while out of danger.",
     "itemRarity": "Common",
     "category": [
-      "Utility"
+      "Utility",
+      "Shield",
+      "Survivability"
     ],
     "stats": [
       {
@@ -587,14 +592,16 @@
     ]
   },
   "Personal Shield Generator": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Personal_Shield_Generator",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Personal_Shield_Generator",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e0/Personal_Shield_Generator.png/revision/latest?cb=20200129193129",
     "name": "Personal Shield Generator",
     "shortDescription": "Gain a recharging shield.",
     "description": "Gain a shield equal to 8% (+8% per stack) of your maximum health. Recharges outside of danger.",
     "itemRarity": "Common",
     "category": [
-      "Utility"
+      "Utility",
+      "Shield",
+      "Survivability"
     ],
     "id": "29",
     "stats": [
@@ -607,19 +614,18 @@
     ]
   },
   "Item Scrap, White": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Item_Scrap,_White",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Item_Scrap,_White",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/99/Item_Scrap%2C_White.png/revision/latest?cb=20200811165018",
     "name": "Item Scrap, White",
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Common",
     "category": [
-      "WorldUnique",
-      "Scrap"
+      "Misc"
     ]
   },
   "Backup Magazine": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Backup_Magazine",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Backup_Magazine",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f3/Backup_Magazine.png/revision/latest?cb=20200129193022",
     "name": "Backup Magazine",
     "shortDescription": "Add an extra charge of your Secondary skill.",
@@ -630,8 +636,8 @@
     ],
     "unlock": {
       "name": "Flawless",
-      "link": "https://riskofrain2.fandom.com/wiki/Flawless",
-      "description": "Add +1 (+1 per stack) charge of your Secondary skill."
+      "description": "Fully charge a Teleporter without getting hit.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Flawless"
     },
     "id": "58",
     "stats": [
@@ -644,7 +650,7 @@
     ]
   },
   "Energy Drink": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Energy_Drink",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Energy_Drink",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/7e/Energy_Drink.png/revision/latest?cb=20200129193054",
     "name": "Energy Drink",
     "shortDescription": "Increase sprint speed by +25%.",
@@ -652,7 +658,7 @@
     "itemRarity": "Common",
     "category": [
       "Utility",
-      "SprintRelated"
+      "Mobility"
     ],
     "id": "57",
     "stats": [
@@ -665,7 +671,7 @@
     ]
   },
   "Sticky Bomb": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Sticky_Bomb",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Sticky_Bomb",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/74/Sticky_Bomb.png/revision/latest?cb=20200129193204",
     "name": "Sticky Bomb",
     "shortDescription": "Chance on hit to attach a bomb to enemies.",
@@ -685,15 +691,14 @@
     ]
   },
   "Stun Grenade": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Stun_Grenade",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Stun_Grenade",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/27/Stun_Grenade.png/revision/latest?cb=20200129193205",
     "name": "Stun Grenade",
     "shortDescription": "Chance to stun on hit.",
     "description": "5% (+5% on stack) chance on hit to stun enemies for 2 seconds.",
     "itemRarity": "Common",
     "category": [
-      "Utility",
-      "AIBlacklist"
+      "Utility"
     ],
     "id": "41",
     "stats": [
@@ -706,7 +711,7 @@
     ]
   },
   "Soldier's Syringe": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Soldier%27s_Syringe",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Soldier%27s_Syringe",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f2/Soldier%27s_Syringe.png/revision/latest?cb=20210329065946",
     "name": "Soldier's Syringe",
     "shortDescription": "Increase attack speed.",
@@ -726,7 +731,7 @@
     ]
   },
   "Monster Tooth": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Monster_Tooth",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Monster_Tooth",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/3b/Monster_Tooth.png/revision/latest?cb=20200129193120",
     "name": "Monster Tooth",
     "shortDescription": "Drop a healing orb on kill.",
@@ -734,7 +739,7 @@
     "itemRarity": "Common",
     "category": [
       "Healing",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "6",
     "stats": [
@@ -747,36 +752,32 @@
     ]
   },
   "Rusted Key": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Rusted_Key",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Rusted_Key",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/9b/Rusted_Key.png/revision/latest?cb=20210326082529",
     "name": "Rusted Key",
     "shortDescription": "Gain access to a Rusty Lockbox that contains a powerful item.",
     "description": "A hidden cache containing an item (80%/20%) will appear in a random location on each stage. Opening the cache consumes this item.",
     "itemRarity": "Common",
     "category": [
-      "Utility",
-      "AIBlacklist",
-      "OnStageBeginEffect"
+      "Utility"
     ],
     "unlock": {
       "name": "Keyed Up",
-      "link": "https://riskofrain2.fandom.com/wiki/Keyed_Up",
-      "description": "A hidden cache containing an item (80%/20%) will appear in a random location on each stage. Opening the cache consumes this item."
+      "description": "Defeat the Teleporter boss under 15 seconds.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Keyed_Up"
     },
     "corrupted": "Encrusted Key",
     "id": "60"
   },
   "Warbanner": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Warbanner",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Warbanner",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f0/Warbanner.png/revision/latest?cb=20200306005854",
     "name": "Warbanner",
     "shortDescription": "Drop a Warbanner on level up or starting the Teleporter event. Grants allies attack and movement speed.",
     "description": "On level up or starting the Teleporter event, drop a banner that strengthens all allies within 16m (+8m per stack). Raise attack and movement speed by 30%.",
     "itemRarity": "Common",
     "category": [
-      "Utility",
-      "AIBlacklist",
-      "TurretBlacklist"
+      "Utility"
     ],
     "id": "24",
     "stats": [
@@ -789,19 +790,21 @@
     ]
   },
   "Predatory Instincts": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Predatory_Instincts",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Predatory_Instincts",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/39/Predatory_Instincts.png/revision/latest?cb=20200129193131",
     "name": "Predatory Instincts",
     "shortDescription": "'Critical Strikes' increase attack speed. Stacks 3 times.",
     "description": "Gain 5% critical chance. Critical strikes increase attack speed by 12%. Maximum cap of 36% (+24% per stack) attack speed.",
     "itemRarity": "Uncommon",
     "category": [
-      "Damage"
+      "Damage",
+      "Critical Strike",
+      "Attack Speed"
     ],
     "unlock": {
       "name": "Rapidfire",
-      "link": "https://riskofrain2.fandom.com/wiki/Rapidfire",
-      "description": "Gain 5% critical chance. Critical strikes increase attack speed by 12%. Maximum cap of 36% (+24% per stack) attack speed."
+      "description": "Reach +200% attack speed.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Rapidfire"
     },
     "id": "19",
     "stats": [
@@ -815,12 +818,12 @@
         "stat": "Crit chance",
         "value": "5%",
         "stackType": "None",
-        "stackValue": ""
+        "stackValue": "-"
       }
     ]
   },
   "Bandolier": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Bandolier",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Bandolier",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/62/Bandolier.png/revision/latest?cb=20200129193024",
     "name": "Bandolier",
     "shortDescription": "Chance on kill to drop an ammo pack that resets all skill cooldowns.",
@@ -828,7 +831,7 @@
     "itemRarity": "Uncommon",
     "category": [
       "Utility",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "37",
     "stats": [
@@ -841,7 +844,7 @@
     ]
   },
   "Ghor's Tome": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Ghor%27s_Tome",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ghor%27s_Tome",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/9a/Ghor%27s_Tome.png/revision/latest?cb=20200129235334",
     "name": "Ghor's Tome",
     "shortDescription": "Chance on kill to drop a treasure.",
@@ -849,7 +852,7 @@
     "itemRarity": "Uncommon",
     "category": [
       "Utility",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "94",
     "stats": [
@@ -862,7 +865,7 @@
     ]
   },
   "Ukulele": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Ukulele",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ukulele",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/98/Ukulele.png/revision/latest?cb=20200129193213",
     "name": "Ukulele",
     "shortDescription": "...and his music was electric.",
@@ -889,7 +892,7 @@
     ]
   },
   "Death Mark": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Death_Mark",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Death_Mark",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Death Mark",
     "shortDescription": "Enemies with 4 or more debuffs are marked for death, taking bonus damage.",
@@ -909,7 +912,7 @@
     ]
   },
   "War Horn": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/War_Horn",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/War_Horn",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/9c/War_Horn.png/revision/latest?cb=20200129193217",
     "name": "War Horn",
     "shortDescription": "Activating your Equipment gives you a burst of attack speed.",
@@ -917,12 +920,12 @@
     "itemRarity": "Uncommon",
     "category": [
       "Damage",
-      "EquipmentRelated"
+      "Equipment Related"
     ],
     "unlock": {
       "name": "Warmonger",
-      "link": "https://riskofrain2.fandom.com/wiki/Warmonger",
-      "description": "Activating your Equipment gives you +70% attack speed for 8s (+4s per stack)."
+      "description": "Complete 3 Combat Shrines in a single stage.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Warmonger"
     },
     "id": "79",
     "stats": [
@@ -935,7 +938,7 @@
     ]
   },
   "Fuel Cell": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Fuel_Cell",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Fuel_Cell",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/4/4d/Fuel_Cell.png/revision/latest?cb=20200129193058",
     "name": "Fuel Cell",
     "shortDescription": "Hold an additional equipment charge. Reduce equipment cooldown.",
@@ -943,12 +946,12 @@
     "itemRarity": "Uncommon",
     "category": [
       "Utility",
-      "EquipmentRelated"
+      "Equipment Related"
     ],
     "unlock": {
       "name": "Experimenting",
-      "link": "https://riskofrain2.fandom.com/wiki/Experimenting",
-      "description": "Hold an additional equipment charge (+1 per stack). Reduce equipment cooldown by 15% (+15% per stack)."
+      "description": "Pick up 5 different types of Equipment.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Experimenting"
     },
     "corrupted": "Lysate Cell",
     "id": "30",
@@ -968,20 +971,19 @@
     ]
   },
   "Old Guillotine": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Old_Guillotine",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Old_Guillotine",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/8d/Old_Guillotine.png/revision/latest?cb=20200201131530",
     "name": "Old Guillotine",
     "shortDescription": "Instantly kill low health Elite monsters.",
     "description": "Instantly kill Elite monsters below 13% (+13% per stack) health.",
     "itemRarity": "Uncommon",
     "category": [
-      "Damage",
-      "AIBlacklist"
+      "Damage"
     ],
     "unlock": {
       "name": "Cut Down",
-      "link": "https://riskofrain2.fandom.com/wiki/Cut_Down",
-      "description": "Instantly kill Elite monsters below 13% (+13% per stack) health."
+      "description": "Defeat 500 elite monsters.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Cut_Down"
     },
     "id": "78",
     "stats": [
@@ -994,7 +996,7 @@
     ]
   },
   "Will-o'-the-wisp": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Will-o%27-the-wisp",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Will-o%27-the-wisp",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/c4/Will-o%27-the-wisp.png/revision/latest?cb=20200129193219",
     "name": "Will-o'-the-wisp",
     "shortDescription": "Detonate enemies on kill.",
@@ -1002,7 +1004,7 @@
     "itemRarity": "Uncommon",
     "category": [
       "Damage",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "corrupted": "Voidsent Flame",
     "id": "4",
@@ -1042,12 +1044,12 @@
     ]
   },
   "Prayer Beads": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Prayer_Beads",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Prayer_Beads",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Prayer Beads",
-    "shortDescription": "Item stores experience and gives stats on item removal.",
-    "description": "Grows in power by absorbing experience, storing 20% (+5% per item stack) of player stats per item level up. On removal, gain all stored stats.",
+    "shortDescription": "Gains experience alongside you. Upon removal, grants bonus stats.",
+    "description": "Grows by gaining experience, storing 20% (+5% per stack) bonus stats (health, regeneration, and damage). On removal, gain all stored stats.",
     "itemRarity": "Uncommon",
     "category": [
       "Utility"
@@ -1062,15 +1064,14 @@
     ]
   },
   "Hopoo Feather": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Hopoo_Feather",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hopoo_Feather",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/3a/Hopoo_Feather.png/revision/latest?cb=20200129193111",
     "name": "Hopoo Feather",
     "shortDescription": "Gain an extra jump.",
     "description": "Gain +1 (+1 per stack) maximum jump count.",
     "itemRarity": "Uncommon",
     "category": [
-      "Utility",
-      "AIBlacklist"
+      "Utility"
     ],
     "id": "9",
     "stats": [
@@ -1083,7 +1084,7 @@
     ]
   },
   "Kjaro's Band": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Kjaro%27s_Band",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Kjaro%27s_Band",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Kjaro's Band",
     "shortDescription": "High damage hits also blasts enemies with a runic flame tornado. Recharges over time.",
@@ -1094,8 +1095,8 @@
     ],
     "unlock": {
       "name": "Death Do Us Part",
-      "link": "https://riskofrain2.fandom.com/wiki/Death_Do_Us_Part",
-      "description": "Hits that deal more than 400% damage also blasts enemies with a runic flame tornado, dealing 300% (+300% per stack) TOTAL damage over time. Recharges every 10 seconds."
+      "description": "Discover the hidden chamber in the Abandoned Aqueduct.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Death_Do_Us_Part"
     },
     "corrupted": "Singularity Band",
     "id": "64",
@@ -1109,7 +1110,7 @@
     ]
   },
   "Shipping Request Form": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Shipping_Request_Form",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shipping_Request_Form",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Shipping Request Form",
@@ -1117,33 +1118,32 @@
     "description": "A delivery containing 2 items (79%/20%/1%) will appear in a random location on each stage. (Increases rarity chances of the items per stack).",
     "itemRarity": "Uncommon",
     "category": [
-      "Utility",
-      "AIBlacklist",
-      "OnStageBeginEffect"
+      "Utility"
     ],
     "stats": [
       {
         "stat": "Rarity",
-        "value": "",
+        "value": "79%/20%/1%",
         "stackType": "Special",
-        "stackValue": ""
+        "stackValue": "Higher Rarity"
       }
     ]
   },
   "Harvester's Scythe": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Harvester%27s_Scythe",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Harvester%27s_Scythe",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e1/Harvester%27s_Scythe.png/revision/latest?cb=20200129193108",
     "name": "Harvester's Scythe",
     "shortDescription": "'Critical Strikes' heal you.",
     "description": "Gain 5% critical chance. Critical strikes heal for 8 (+4 per stack) health.",
     "itemRarity": "Uncommon",
     "category": [
-      "Healing"
+      "Healing",
+      "Critical Strike"
     ],
     "unlock": {
       "name": "Prismatically Aligned",
-      "link": "https://riskofrain2.fandom.com/wiki/Prismatically_Aligned",
-      "description": "Gain 5% critical chance. Critical strikes heal for 8 (+4 per stack) health."
+      "description": "Complete a Prismatic Trial.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Prismatically_Aligned"
     },
     "id": "26",
     "stats": [
@@ -1157,12 +1157,12 @@
         "stat": "Crit chance",
         "value": "5%",
         "stackType": "None",
-        "stackValue": ""
+        "stackValue": "-"
       }
     ]
   },
   "Runald's Band": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Runald%27s_Band",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Runald%27s_Band",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/05/Runald%27s_Band.png/revision/latest?cb=20200129193147",
     "name": "Runald's Band",
     "shortDescription": "High damage hits also blasts enemies with runic ice. Recharges over time.",
@@ -1173,8 +1173,8 @@
     ],
     "unlock": {
       "name": "Death Do Us Part",
-      "link": "https://riskofrain2.fandom.com/wiki/Death_Do_Us_Part",
-      "description": "Hits that deal more than 400% damage also blasts enemies with a runic ice blast, slowing them by 80% for 3s (+3s per stack) and dealing 250% (+250% per stack) TOTAL damage. Recharges every 10 seconds."
+      "description": "Discover the hidden chamber in the Abandoned Aqueduct.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Death_Do_Us_Part"
     },
     "corrupted": "Singularity Band",
     "id": "63",
@@ -1218,11 +1218,17 @@
         "value": "5",
         "stackType": "Linear",
         "stackValue": "+1"
+      },
+      {
+        "stat": "Secondary Cooldown",
+        "value": "-20%",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },
   "Infusion": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Infusion",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Infusion",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/7d/Infusion.png/revision/latest?cb=20200129193113",
     "name": "Infusion",
     "shortDescription": "Killing an enemy permanently increases your maximum health, up to 100.",
@@ -1231,12 +1237,12 @@
     "category": [
       "Utility",
       "Healing",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "unlock": {
       "name": "Slaughter",
-      "link": "https://riskofrain2.fandom.com/wiki/Slaughter",
-      "description": "Killing an enemy increases your health permanently by 1 (+1 per stack), up to a maximum of 100 (+100 per stack) health."
+      "description": "Defeat 3000 enemies.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Slaughter"
     },
     "id": "33",
     "stats": [
@@ -1255,7 +1261,7 @@
     ]
   },
   "Wax Quail": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Wax_Quail",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Wax_Quail",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6c/Wax_Quail.png/revision/latest?cb=20200129193218",
     "name": "Wax Quail",
     "shortDescription": "Jumping while sprinting boosts you forward.",
@@ -1263,12 +1269,12 @@
     "itemRarity": "Uncommon",
     "category": [
       "Utility",
-      "SprintRelated"
+      "Mobility"
     ],
     "unlock": {
       "name": "Going Fast Recommended",
-      "link": "https://riskofrain2.fandom.com/wiki/Going_Fast_Recommended",
-      "description": "Jumping while sprinting boosts you forward by 10m (+10m per stack)."
+      "description": "Reach +300% movespeed (includes sprinting).",
+      "link": "https://riskofrain2.wiki.gg/wiki/Going_Fast_Recommended"
     },
     "id": "76",
     "stats": [
@@ -1281,7 +1287,7 @@
     ]
   },
   "Sale Star": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Sale_Star",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Sale_Star",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Seekers of the Storm",
     "name": "Sale Star",
@@ -1293,15 +1299,15 @@
     ],
     "stats": [
       {
-        "stat": "Extra Item Count",
-        "value": "+100%",
-        "stackType": "Linear",
-        "stackValue": "+5%"
+        "stat": "Extra Items",
+        "value": "+1",
+        "stackType": "Special",
+        "stackValue": "+5% Hyperbolic (3+ stacks, max 5)"
       }
     ]
   },
   "AtG Missile Mk. 1": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/AtG_Missile_Mk._1",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/AtG_Missile_Mk._1",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6a/AtG_Missile_Mk._1.png/revision/latest?cb=20200129193020",
     "name": "AtG Missile Mk. 1",
     "shortDescription": "Chance to fire a missile.",
@@ -1322,7 +1328,7 @@
     ]
   },
   "Hunter's Harpoon": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Hunter%27s_Harpoon",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hunter%27s_Harpoon",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Hunter's Harpoon",
@@ -1331,7 +1337,7 @@
     "itemRarity": "Uncommon",
     "category": [
       "Utility",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "stats": [
       {
@@ -1343,7 +1349,7 @@
     ]
   },
   "Old War Stealthkit": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Old_War_Stealthkit",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Old_War_Stealthkit",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/2c/Old_War_Stealthkit.png/revision/latest?cb=20200129193125",
     "name": "Old War Stealthkit",
     "shortDescription": "Turn invisible at low health.",
@@ -1351,7 +1357,7 @@
     "itemRarity": "Uncommon",
     "category": [
       "Utility",
-      "LowHealth"
+      "Survivability"
     ],
     "id": "25",
     "stats": [
@@ -1364,7 +1370,7 @@
     ]
   },
   "Shuriken": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Shuriken",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shuriken",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Shuriken",
@@ -1390,7 +1396,7 @@
     ]
   },
   "Regenerating Scrap": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Regenerating_Scrap",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Regenerating_Scrap",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Regenerating Scrap",
@@ -1398,24 +1404,22 @@
     "description": "Does nothing. Prioritized when used with Uncommon 3D Printers. At the start of each stage, it regenerates.",
     "itemRarity": "Uncommon",
     "category": [
-      "Utility",
-      "OnStageBeginEffect"
+      "Utility"
     ]
   },
   "Item Scrap, Green": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Item_Scrap,_Green",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Item_Scrap,_Green",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/01/Item_Scrap%2C_Green.png/revision/latest?cb=20200811165016",
     "name": "Item Scrap, Green",
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Uncommon",
     "category": [
-      "WorldUnique",
-      "Scrap"
+      "Misc"
     ]
   },
   "Leeching Seed": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Leeching_Seed",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Leeching_Seed",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/a0/Leeching_Seed.png/revision/latest?cb=20210329070001",
     "name": "Leeching Seed",
     "shortDescription": "Dealing damage heals you.",
@@ -1435,7 +1439,7 @@
     ]
   },
   "Chronobauble": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Chronobauble",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Chronobauble",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/38/Chronobauble.png/revision/latest?cb=20200129193040",
     "name": "Chronobauble",
     "shortDescription": "Slow enemies on hit.",
@@ -1456,7 +1460,7 @@
     ]
   },
   "Rose Buckler": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Rose_Buckler",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Rose_Buckler",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/2f/Rose_Buckler.png/revision/latest?cb=20200129193143",
     "name": "Rose Buckler",
     "shortDescription": "Reduce incoming damage while sprinting.",
@@ -1464,7 +1468,7 @@
     "itemRarity": "Uncommon",
     "category": [
       "Utility",
-      "SprintRelated"
+      "Mobility"
     ],
     "id": "62",
     "stats": [
@@ -1477,7 +1481,7 @@
     ]
   },
   "Red Whip": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Red_Whip",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Red_Whip",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/2a/Red_Whip.png/revision/latest?cb=20200201131611",
     "name": "Red Whip",
     "shortDescription": "Move fast out of combat.",
@@ -1497,7 +1501,7 @@
     ]
   },
   "Squid Polyp": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Squid_Polyp",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Squid_Polyp",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/de/Squid_Polyp.png/revision/latest?cb=20210329071113",
     "name": "Squid Polyp",
     "shortDescription": "Activating an interactable summons a Squid Turret nearby.",
@@ -1505,13 +1509,12 @@
     "itemRarity": "Uncommon",
     "category": [
       "Damage",
-      "AIBlacklist",
-      "InteractableRelated"
+      "Utility"
     ],
     "unlock": {
       "name": "Automation Activation",
-      "link": "https://riskofrain2.fandom.com/wiki/Automation_Activation",
-      "description": "Activating an interactable summons a Squid Turret that attacks nearby enemies at 100% (+100% per stack) attack speed. Lasts 30 seconds."
+      "description": "Activate 6 turrets in a single run.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Automation_Activation"
     },
     "id": "103",
     "stats": [
@@ -1524,7 +1527,7 @@
     ]
   },
   "Ignition Tank": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Ignition_Tank",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ignition_Tank",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Ignition Tank",
@@ -1544,7 +1547,7 @@
     ]
   },
   "Lepton Daisy": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Lepton_Daisy",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Lepton_Daisy",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/73/Lepton_Daisy.png/revision/latest?cb=20200129235338",
     "name": "Lepton Daisy",
     "shortDescription": "Periodically release a healing nova during the Teleporter event and 'Holdout Zones' such as the Void Fields.",
@@ -1552,9 +1555,7 @@
     "itemRarity": "Uncommon",
     "category": [
       "Healing",
-      "AIBlacklist",
-      "TurretBlacklist",
-      "HoldoutZoneRelated"
+      "Utility"
     ],
     "id": "86",
     "stats": [
@@ -1589,15 +1590,14 @@
     ]
   },
   "Razorwire": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Razorwire",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Razorwire",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/ac/Razorwire.png/revision/latest?cb=20200129235340",
     "name": "Razorwire",
     "shortDescription": "Retaliate in a burst of razors on taking damage.",
-    "description": "Getting hit causes you to explode in a burst of razors, dealing 160% damage. Hits up to 5 (+2 per stack) targets in a 25m (+10m per stack) radius",
+    "description": "Getting hit causes you to explode in a burst of razors, dealing 160% damage. Hits up to 5 (+2 per stack) targets in a 25m (+10m per stack) radius.",
     "itemRarity": "Uncommon",
     "category": [
-      "Damage",
-      "AIBlacklist"
+      "Damage"
     ],
     "id": "90",
     "stats": [
@@ -1650,7 +1650,7 @@
     ]
   },
   "Berzerker's Pauldron": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Berzerker%27s_Pauldron",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Berzerker%27s_Pauldron",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/a6/Berzerker%27s_Pauldron.png/revision/latest?cb=20200129193026",
     "name": "Berzerker's Pauldron",
     "shortDescription": "Enter a frenzy after killing 4 enemies in quick succession.",
@@ -1658,12 +1658,12 @@
     "itemRarity": "Uncommon",
     "category": [
       "Damage",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "unlock": {
       "name": "Glorious Battle",
-      "link": "https://riskofrain2.fandom.com/wiki/Glorious_Battle",
-      "description": "Killing 4 enemies within 1 second sends you into a frenzy for 6s (+4s per stack). Increases movement speed by 50% and attack speed by 100%."
+      "description": "Charge the Teleporter with less than 10% health.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Glorious_Battle"
     },
     "id": "46",
     "stats": [
@@ -1676,7 +1676,7 @@
     ]
   },
   "Alien Head": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Alien_Head",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Alien_Head",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/25/Alien_Head.png/revision/latest?cb=20200129193016",
     "name": "Alien Head",
     "shortDescription": "Reduces cooldowns for your skills.",
@@ -1696,7 +1696,7 @@
     ]
   },
   "Shattering Justice": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Shattering_Justice",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shattering_Justice",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/2d/Shattering_Justice.png/revision/latest?cb=20200129235342",
     "name": "Shattering Justice",
     "shortDescription": "Reduce the armor of enemies after repeatedly striking them.",
@@ -1716,7 +1716,7 @@
     ]
   },
   "Aegis": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Aegis",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Aegis",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e5/Aegis.png/revision/latest?cb=20200129193000",
     "name": "Aegis",
     "shortDescription": "Healing past full grants you a temporary barrier.",
@@ -1724,7 +1724,9 @@
     "itemRarity": "Legendary",
     "category": [
       "Utility",
-      "Healing"
+      "Healing",
+      "Shield",
+      "Survivability"
     ],
     "id": "80",
     "stats": [
@@ -1737,7 +1739,7 @@
     ]
   },
   "Brilliant Behemoth": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Brilliant_Behemoth",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Brilliant_Behemoth",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/fa/Brilliant_Behemoth.png/revision/latest?cb=20200129193029",
     "name": "Brilliant Behemoth",
     "shortDescription": "All your attacks explode!",
@@ -1785,7 +1787,7 @@
     ]
   },
   "Sentient Meat Hook": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Sentient_Meat_Hook",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Sentient_Meat_Hook",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e7/Sentient_Meat_Hook.png/revision/latest?cb=20200129193151",
     "name": "Sentient Meat Hook",
     "shortDescription": "Chance to hook all nearby enemies.",
@@ -1796,8 +1798,8 @@
     ],
     "unlock": {
       "name": "Deja Vu?",
-      "link": "https://riskofrain2.fandom.com/wiki/Deja_Vu%3F",
-      "description": "20% (+20% per stack) chance on hit to fire homing hooks at up to 10 (+5 per stack) enemies for 100% TOTAL damage."
+      "description": "Loop back to the first stage.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Deja_Vu%3F"
     },
     "id": "38",
     "stats": [
@@ -1816,7 +1818,7 @@
     ]
   },
   "Defensive Microbots": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Defensive_Microbots",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Defensive_Microbots",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/dd/Defensive_Microbots.png/revision/latest?cb=20200811174752",
     "name": "Defensive Microbots",
     "shortDescription": "Shoot down nearby projectiles. Recharge rate scales with attack speed.",
@@ -1824,7 +1826,7 @@
     "itemRarity": "Legendary",
     "category": [
       "Utility",
-      "WorldUnique"
+      "Misc"
     ],
     "stats": [
       {
@@ -1836,7 +1838,7 @@
     ]
   },
   "57 Leaf Clover": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/57_Leaf_Clover",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/57_Leaf_Clover",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e5/57_Leaf_Clover.png/revision/latest?cb=20200129192959",
     "name": "57 Leaf Clover",
     "shortDescription": "Luck is on your side.",
@@ -1847,8 +1849,8 @@
     ],
     "unlock": {
       "name": "The Long Road",
-      "link": "https://riskofrain2.fandom.com/wiki/The_Long_Road",
-      "description": "All random effects are rolled +1 (+1 per stack) times for a favorable outcome."
+      "description": "Complete 20 stages in a single run.",
+      "link": "https://riskofrain2.wiki.gg/wiki/The_Long_Road"
     },
     "corrupted": "Benthic Bloom",
     "id": "35",
@@ -1862,7 +1864,7 @@
     ]
   },
   "Laser Scope": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Laser_Scope",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Laser_Scope",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Laser Scope",
@@ -1870,7 +1872,8 @@
     "description": "Critical Strikes deal an additional 100% damage (+100% per stack).",
     "itemRarity": "Legendary",
     "category": [
-      "Damage"
+      "Damage",
+      "Critical Strike"
     ],
     "stats": [
       {
@@ -1882,7 +1885,7 @@
     ]
   },
   "Ceremonial Dagger": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Ceremonial_Dagger",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ceremonial_Dagger",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/76/Ceremonial_Dagger.png/revision/latest?cb=20200129193038",
     "name": "Ceremonial Dagger",
     "shortDescription": "Killing an enemy releases homing daggers.",
@@ -1890,8 +1893,7 @@
     "itemRarity": "Legendary",
     "category": [
       "Damage",
-      "OnKillEffect",
-      "AIBlacklist"
+      "On Kill Effect"
     ],
     "id": "5",
     "stats": [
@@ -1904,7 +1906,7 @@
     ]
   },
   "Spare Drone Parts": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Spare_Drone_Parts",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Spare_Drone_Parts",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Spare Drone Parts",
@@ -1912,10 +1914,7 @@
     "description": "Gain Col. Droneman. Drones gain +25% (+25% per stack) attack speed and cooldown reduction. Drones gain 10% chance to fire a missile on hit, dealing 150% TOTAL damage. Drones gain an automatic chain gun that deals 6x50% damage, bouncing to 2 enemies.",
     "itemRarity": "Legendary",
     "category": [
-      "Damage",
-      "AIBlacklist",
-      "TurretBlacklist",
-      "BrotherBlacklist"
+      "Damage"
     ],
     "stats": [
       {
@@ -1933,7 +1932,7 @@
     ]
   },
   "Dio's Best Friend": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Dio%27s_Best_Friend",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Dio%27s_Best_Friend",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/dc/Dio%27s_Best_Friend.png/revision/latest?cb=20200129193050",
     "name": "Dio's Best Friend",
     "shortDescription": "Cheat death. Consumed on use.",
@@ -1944,8 +1943,8 @@
     ],
     "unlock": {
       "name": "The Lone Survivor",
-      "link": "https://riskofrain2.fandom.com/wiki/The_Lone_Survivor",
-      "description": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability."
+      "description": "Stay alive for 30 consecutive minutes.",
+      "link": "https://riskofrain2.wiki.gg/wiki/The_Lone_Survivor"
     },
     "corrupted": "Pluripotent Larva",
     "id": "66",
@@ -1959,7 +1958,7 @@
     ]
   },
   "H3AD-5T v2": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/H3AD-5T_v2",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/H3AD-5T_v2",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/36/H3AD-5T_v2.png/revision/latest?cb=20200129193104",
     "name": "H3AD-5T v2",
     "shortDescription": "Increase jump height. Hold 'Interact' to slam down to the ground.",
@@ -1967,8 +1966,7 @@
     "itemRarity": "Legendary",
     "category": [
       "Damage",
-      "Utility",
-      "AIBlacklist"
+      "Utility"
     ],
     "id": "22",
     "stats": [
@@ -1981,7 +1979,7 @@
     ]
   },
   "Happiest Mask": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Happiest_Mask",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Happiest_Mask",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d4/Happiest_Mask.png/revision/latest?cb=20200129193106",
     "name": "Happiest Mask",
     "shortDescription": "Chance on killing an enemy to summon a ghost.",
@@ -1990,7 +1988,7 @@
     "category": [
       "Damage",
       "Utility",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "15",
     "stats": [
@@ -2031,7 +2029,7 @@
     ]
   },
   "Wake of Vultures": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Wake_of_Vultures",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Wake_of_Vultures",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f8/Wake_of_Vultures.png/revision/latest?cb=20200129193215",
     "name": "Wake of Vultures",
     "shortDescription": "Temporarily steal the power of slain elites.",
@@ -2040,8 +2038,7 @@
     "category": [
       "Damage",
       "Utility",
-      "AIBlacklist",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "69",
     "stats": [
@@ -2054,7 +2051,7 @@
     ]
   },
   "Frost Relic": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Frost_Relic",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Frost_Relic",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Frost Relic",
     "shortDescription": "Killing enemies surrounds you with an ice storm.",
@@ -2062,7 +2059,7 @@
     "itemRarity": "Legendary",
     "category": [
       "Damage",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "14",
     "stats": [
@@ -2075,7 +2072,7 @@
     ]
   },
   "Ben's Raincoat": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Ben%27s_Raincoat",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ben%27s_Raincoat",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Ben's Raincoat",
@@ -2084,7 +2081,9 @@
     "itemRarity": "Legendary",
     "category": [
       "Utility",
-      "Healing"
+      "Healing",
+      "Shield",
+      "Survivability"
     ],
     "stats": [
       {
@@ -2097,12 +2096,12 @@
         "stat": "Cooldown",
         "value": "5s",
         "stackType": "None",
-        "stackValue": ""
+        "stackValue": "-"
       }
     ]
   },
   "Rejuvenation Rack": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Rejuvenation_Rack",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Rejuvenation_Rack",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/0a/Rejuvenation_Rack.png/revision/latest?cb=20200129193141",
     "name": "Rejuvenation Rack",
     "shortDescription": "Double the strength of healing.",
@@ -2113,8 +2112,8 @@
     ],
     "unlock": {
       "name": "Naturopath",
-      "link": "https://riskofrain2.fandom.com/wiki/Naturopath",
-      "description": "Heal +100% (+100% per stack) more."
+      "description": "Without healing, reach and complete the 3rd Teleporter event.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Naturopath"
     },
     "id": "75",
     "stats": [
@@ -2127,7 +2126,7 @@
     ]
   },
   "Brainstalks": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Brainstalks",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Brainstalks",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/c0/Brainstalks.png/revision/latest?cb=20200129193028",
     "name": "Brainstalks",
     "shortDescription": "Skills have NO cooldowns for a short period after killing an elite.",
@@ -2135,13 +2134,12 @@
     "itemRarity": "Legendary",
     "category": [
       "Utility",
-      "AIBlacklist",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "unlock": {
       "name": "Deicide",
-      "link": "https://riskofrain2.fandom.com/wiki/Deicide",
-      "description": "Upon killing an elite monster, enter a frenzy for 4s (+4s per stack) where skills have 0.5s cooldowns."
+      "description": "Defeat an Elite boss on Monsoon difficulty.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Deicide"
     },
     "id": "70",
     "stats": [
@@ -2154,7 +2152,7 @@
     ]
   },
   "Resonance Disc": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Resonance_Disc",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Resonance_Disc",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/8d/Resonance_Disc.png/revision/latest?cb=20200129235341",
     "name": "Resonance Disc",
     "shortDescription": "Obtain a Resonance Disc charged by killing enemies. Fires automatically when fully charged.",
@@ -2162,7 +2160,7 @@
     "itemRarity": "Legendary",
     "category": [
       "Damage",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "95",
     "stats": [
@@ -2194,13 +2192,13 @@
     ],
     "stats": [
       {
-        "stat": "Chance",
+        "stat": "Chance (per 100% Dmg)",
         "value": "3%",
         "stackType": "Linear",
         "stackValue": "+3%"
       },
       {
-        "stat": "Bonus Damage",
+        "stat": "Damage (per 100% Dmg)",
         "value": "150%",
         "stackType": "Linear",
         "stackValue": "+50%"
@@ -2208,12 +2206,12 @@
     ]
   },
   "Pocket I.C.B.M.": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Pocket_I.C.B.M.",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Pocket_I.C.B.M.",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Pocket I.C.B.M.",
     "shortDescription": "All Missile items deal more damage and fire an additional two missiles.",
-    "description": "All missile items and equipment fire an additional 2 missiles. Increase missile damage by 0% (+50% per stack)",
+    "description": "All missile items and equipment fire an additional 2 missiles. Increase missile damage by 0% (+50% per stack).",
     "itemRarity": "Legendary",
     "category": [
       "Damage"
@@ -2229,37 +2227,49 @@
         "stat": "Extra missiles",
         "value": "2",
         "stackType": "None",
-        "stackValue": ""
+        "stackValue": "-"
       }
     ]
   },
   "N'kuhana's Opinion": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/N%27kuhana%27s_Opinion",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/N%27kuhana%27s_Opinion",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "N'kuhana's Opinion",
     "shortDescription": "Fire haunting skulls when healed.",
-    "description": "Store 100% (+100% per stack) of healing as Soul Energy. After your Soul Energy reaches 10% of your maximum health, fire a skull that deals 250% of your Soul Energy as damage.",
+    "description": "Store 100% (+100% per stack) of healing as Soul Energy (including passive health regeneration). After your Soul Energy reaches 10% of your maximum health, fire a skull that deals 250% (+250% per stack) damage plus an amount equal to 250% of your Soul Energy.",
     "itemRarity": "Legendary",
     "category": [
       "Damage"
     ],
     "unlock": {
       "name": "Her Concepts",
-      "link": "https://riskofrain2.fandom.com/wiki/Her_Concepts",
-      "description": "Store 100% (+100% per stack) of healing as Soul Energy. After your Soul Energy reaches 10% of your maximum health, fire a skull that deals 250% of your Soul Energy as damage."
+      "description": "Find the Altar to N'kuhana.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Her_Concepts"
     },
     "id": "31",
     "stats": [
       {
-        "stat": "Damage",
+        "stat": "Soul Energy",
         "value": "100%",
         "stackType": "Linear",
         "stackValue": "+100%"
+      },
+      {
+        "stat": "Base Damage",
+        "value": "250%",
+        "stackType": "Linear",
+        "stackValue": "+250%"
+      },
+      {
+        "stat": "Soul Energy Damage",
+        "value": "250%",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },
   "Symbiotic Scorpion": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Symbiotic_Scorpion",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Symbiotic_Scorpion",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Symbiotic Scorpion",
@@ -2279,28 +2289,28 @@
     ]
   },
   "Interstellar Desk Plant": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Interstellar_Desk_Plant",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Interstellar_Desk_Plant",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Interstellar Desk Plant",
     "shortDescription": "Plant a healing fruit on kill.",
-    "description": "On kill, plant a healing fruit seed that grows into a plant after 5 seconds.The plant heals for 5% of maximum health every 0.5 second to all allies within 10m (+5.0m per stack). Lasts 10 seconds.",
+    "description": "On kill, plant a healing fruit seed that grows into a plant after 5 seconds. The plant heals for 5% of maximum health every 0.5 second to all allies within 10m (+5.0m per stack). Lasts 10 seconds.",
     "itemRarity": "Legendary",
     "category": [
       "Healing",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "id": "105",
     "stats": [
       {
         "stat": "Radius",
-        "value": "5m",
+        "value": "10m",
         "stackType": "Linear",
         "stackValue": "+5m"
       }
     ]
   },
   "Bottled Chaos": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Bottled_Chaos",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Bottled_Chaos",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Bottled Chaos",
@@ -2309,7 +2319,7 @@
     "itemRarity": "Legendary",
     "category": [
       "Utility",
-      "EquipmentRelated"
+      "Equipment Related"
     ],
     "stats": [
       {
@@ -2341,19 +2351,18 @@
     ]
   },
   "Item Scrap, Red": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Item_Scrap,_Red",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Item_Scrap,_Red",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/4/48/Item_Scrap%2C_Red.png/revision/latest?cb=20200811165017",
     "name": "Item Scrap, Red",
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Legendary",
     "category": [
-      "WorldUnique",
-      "Scrap"
+      "Misc"
     ]
   },
   "Unstable Tesla Coil": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Unstable_Tesla_Coil",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Unstable_Tesla_Coil",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e4/Unstable_Tesla_Coil.png/revision/latest?cb=20200129193214",
     "name": "Unstable Tesla Coil",
     "shortDescription": "Shock all nearby enemies every 10 seconds.",
@@ -2364,8 +2373,8 @@
     ],
     "unlock": {
       "name": "Macho",
-      "link": "https://riskofrain2.fandom.com/wiki/Macho",
-      "description": "Fire out lightning that hits 3 (+2 per stack) enemies for 200% base damage every 0.5s. The Tesla Coil switches off every 10 seconds."
+      "description": "Deal 5000 damage in one shot.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Macho"
     },
     "id": "32",
     "stats": [
@@ -2395,11 +2404,17 @@
         "value": "120%",
         "stackType": "Linear",
         "stackValue": "+120%"
+      },
+      {
+        "stat": "Contact Tick Damage",
+        "value": "42%",
+        "stackType": "Linear",
+        "stackValue": "+42%"
       }
     ]
   },
   "Soulbound Catalyst": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Soulbound_Catalyst",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Soulbound_Catalyst",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f1/Soulbound_Catalyst.png/revision/latest?cb=20200129193159",
     "name": "Soulbound Catalyst",
     "shortDescription": "Kills reduce equipment cooldown.",
@@ -2407,13 +2422,13 @@
     "itemRarity": "Legendary",
     "category": [
       "Utility",
-      "OnKillEffect",
-      "EquipmentRelated"
+      "On Kill Effect",
+      "Equipment Related"
     ],
     "unlock": {
       "name": "Newtist",
-      "link": "https://riskofrain2.fandom.com/wiki/Newtist",
-      "description": "Kills reduce equipment cooldown by 4s (+2s per stack)."
+      "description": "Discover and activate 8 unique Newt Altars.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Newtist"
     },
     "id": "51",
     "stats": [
@@ -2426,7 +2441,7 @@
     ]
   },
   "Hardlight Afterburner": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Hardlight_Afterburner",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hardlight_Afterburner",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/20/Hardlight_Afterburner.png/revision/latest?cb=20200129193107",
     "name": "Hardlight Afterburner",
     "shortDescription": "Add 2 extra charges of your Utility skill. Reduce Utility skill cooldown.",
@@ -2442,39 +2457,45 @@
         "value": "2",
         "stackType": "Linear",
         "stackValue": "+2"
+      },
+      {
+        "stat": "Cooldown Reduction",
+        "value": "33%",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },
   "Artifact Key": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Artifact_Key",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Artifact_Key",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/1/17/Artifact_Key.png/revision/latest?cb=20200331153432",
     "name": "Artifact Key",
     "shortDescription": "A stone shard with immense power.",
     "description": "A stone shard with immense power.",
     "dropsFrom": {
       "source": "Bulwark's Ambry",
-      "url": "https://riskofrain2.fandom.com/wiki/Bulwark%27s_Ambry"
+      "url": "https://riskofrain2.wiki.gg/wiki/Bulwark%27s_Ambry"
     },
     "itemRarity": "Boss",
     "category": [
-      "WorldUnique"
+      "Misc",
+      "Utility"
     ],
     "id": "101"
   },
   "Queen's Gland": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Queen%27s_Gland",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Queen%27s_Gland",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/0b/Queen%27s_Gland.png/revision/latest?cb=20200129193137",
     "name": "Queen's Gland",
     "shortDescription": "Recruit a Beetle Guard.",
     "description": "Every 30 seconds, summon a Beetle Guard with bonus 300% damage and 100% health. Can have up to 1 (+1 per stack) Guards at a time.",
     "dropsFrom": {
       "source": "Beetle Queen",
-      "url": "https://riskofrain2.fandom.com/wiki/Beetle_Queen"
+      "url": "https://riskofrain2.wiki.gg/wiki/Beetle_Queen"
     },
     "itemRarity": "Boss",
     "category": [
-      "Utility",
-      "TurretBlacklist"
+      "Utility"
     ],
     "corrupted": "Newly Hatched Zoea",
     "id": "53",
@@ -2488,18 +2509,19 @@
     ]
   },
   "Shatterspleen": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Shatterspleen",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shatterspleen",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Shatterspleen",
     "shortDescription": "Critical strikes always bleed enemies. Bleeding enemies now explode.",
     "description": "Gain 5% critical chance. Critical Strikes bleed enemies for 240% base damage. Bleeding enemies explode on death for 400% (+400% per stack) damage, plus an additional 15% (+15% per stack) of their maximum health.",
     "dropsFrom": {
       "source": "Imp Overlord",
-      "url": "https://riskofrain2.fandom.com/wiki/Imp_Overlord"
+      "url": "https://riskofrain2.wiki.gg/wiki/Imp_Overlord"
     },
     "itemRarity": "Boss",
     "category": [
-      "Damage"
+      "Damage",
+      "Critical Strike"
     ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
@@ -2519,19 +2541,19 @@
         "stat": "Crit chance",
         "value": "5%",
         "stackType": "None",
-        "stackValue": ""
+        "stackValue": "-"
       }
     ]
   },
   "Molten Perforator": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Molten_Perforator",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Molten_Perforator",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Molten Perforator",
     "shortDescription": "Chance on hit to fire magma balls.",
     "description": "10% chance on hit to call forth 3 magma balls from an enemy, dealing 300% (+300% per stack) damage each.",
     "dropsFrom": {
       "source": "Magma Worm",
-      "url": "https://riskofrain2.fandom.com/wiki/Magma_Worm"
+      "url": "https://riskofrain2.wiki.gg/wiki/Magma_Worm"
     },
     "itemRarity": "Boss",
     "category": [
@@ -2548,14 +2570,14 @@
     ]
   },
   "Titanic Knurl": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Titanic_Knurl",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Titanic_Knurl",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/9/9f/Titanic_Knurl.png/revision/latest?cb=20200129193208",
     "name": "Titanic Knurl",
     "shortDescription": "Boosts health and regeneration.",
     "description": "Increase maximum health by 40 (+40 per stack) and base health regeneration by +1.6 hp/s (+1.6 hp/s per stack).",
     "dropsFrom": {
       "source": "Stone Titan",
-      "url": "https://riskofrain2.fandom.com/wiki/Stone_Titan"
+      "url": "https://riskofrain2.wiki.gg/wiki/Stone_Titan"
     },
     "itemRarity": "Boss",
     "category": [
@@ -2580,14 +2602,14 @@
     ]
   },
   "Charged Perforator": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Charged_Perforator",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Charged_Perforator",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/cc/Charged_Perforator.png/revision/latest?cb=20210326044120",
     "name": "Charged Perforator",
     "shortDescription": "Chance on hit to call down a lightning strike.",
     "description": "10% chance on hit to down a lightning strike, dealing 500% (+500% per stack) damage.",
     "dropsFrom": {
       "source": "Overloading Worm",
-      "url": "https://riskofrain2.fandom.com/wiki/Overloading_Worm"
+      "url": "https://riskofrain2.wiki.gg/wiki/Overloading_Worm"
     },
     "itemRarity": "Boss",
     "category": [
@@ -2604,7 +2626,7 @@
     ]
   },
   "Defense Nucleus": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Defense_Nucleus",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Defense_Nucleus",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Defense Nucleus",
@@ -2612,12 +2634,12 @@
     "description": "Killing elite monsters spawns an Alpha Construct with bonus 300% damage and 300% health. Limited to 4 (+4 per stack).",
     "dropsFrom": {
       "source": "Xi Construct",
-      "url": "https://riskofrain2.fandom.com/wiki/Xi_Construct"
+      "url": "https://riskofrain2.wiki.gg/wiki/Xi_Construct"
     },
     "itemRarity": "Boss",
     "category": [
       "Damage",
-      "OnKillEffect"
+      "On Kill Effect"
     ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
@@ -2630,19 +2652,19 @@
     ]
   },
   "Genesis Loop": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Genesis_Loop",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Genesis_Loop",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/c8/Genesis_Loop.png/revision/latest?cb=20200129235333",
     "name": "Genesis Loop",
     "shortDescription": "Fire an electric nova at low health.",
-    "description": "Falling below 25% health causes you to explode, dealing 6000% base damage. Recharges every 30 / (2 +1 per stack) seconds .",
+    "description": "Falling below 25% health causes you to explode, dealing 6000% base damage. Recharges every 30 / (2 + 1 per stack) seconds.",
     "dropsFrom": {
       "source": "Wandering Vagrant",
-      "url": "https://riskofrain2.fandom.com/wiki/Wandering_Vagrant"
+      "url": "https://riskofrain2.wiki.gg/wiki/Wandering_Vagrant"
     },
     "itemRarity": "Boss",
     "category": [
       "Damage",
-      "LowHealth"
+      "Survivability"
     ],
     "corrupted": "Newly Hatched Zoea",
     "id": "97",
@@ -2656,14 +2678,14 @@
     ]
   },
   "Planula": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Planula",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Planula",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/a9/Planula.png/revision/latest?cb=20210326044119",
     "name": "Planula",
     "shortDescription": "Receive flat healing when attacked.",
     "description": "Heal from incoming damage for 15 (+15 per stack).",
     "dropsFrom": {
       "source": "Grandparent",
-      "url": "https://riskofrain2.fandom.com/wiki/Grandparent"
+      "url": "https://riskofrain2.wiki.gg/wiki/Grandparent"
     },
     "itemRarity": "Boss",
     "category": [
@@ -2680,19 +2702,19 @@
     ]
   },
   "Pearl": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Pearl",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Pearl",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/73/Pearl.png/revision/latest?cb=20200129235340",
     "name": "Pearl",
     "shortDescription": "Increase your maximum health.",
     "description": "Increases maximum health by 10% (+10% per stack).",
     "dropsFrom": {
       "source": "Cleansing Pool",
-      "url": "https://riskofrain2.fandom.com/wiki/Cleansing_Pool"
+      "url": "https://riskofrain2.wiki.gg/wiki/Cleansing_Pool"
     },
     "itemRarity": "Boss",
     "category": [
       "Utility",
-      "WorldUnique"
+      "Misc"
     ],
     "corrupted": "Newly Hatched Zoea",
     "id": "92",
@@ -2706,19 +2728,18 @@
     ]
   },
   "Empathy Cores": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Empathy_Cores",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Empathy_Cores",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/51/Empathy_Cores.png/revision/latest?cb=20210326044118",
     "name": "Empathy Cores",
     "shortDescription": "Recruit a pair of Solus Probes that gain power with more allies.",
     "description": "Every 30 seconds, summon two Solus Probes that gain +100% (+100% per stack) damage per ally on your team.",
     "dropsFrom": {
       "source": "Solus Control Unit",
-      "url": "https://riskofrain2.fandom.com/wiki/Solus_Control_Unit"
+      "url": "https://riskofrain2.wiki.gg/wiki/Solus_Control_Unit"
     },
     "itemRarity": "Boss",
     "category": [
-      "Utility",
-      "TurretBlacklist"
+      "Utility"
     ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
@@ -2731,34 +2752,33 @@
     ]
   },
   "Item Scrap, Yellow": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Item_Scrap,_Yellow",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Item_Scrap,_Yellow",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/7f/Item_Scrap%2C_Yellow.png/revision/latest?cb=20200811165019",
     "name": "Item Scrap, Yellow",
     "shortDescription": "Does nothing. Prioritized when used with 3D Printers.",
     "description": "Does nothing. Prioritized when used with 3D Printers.",
     "itemRarity": "Boss",
     "category": [
-      "WorldUnique",
-      "Scrap"
+      "Misc"
     ],
     "corrupted": "Newly Hatched Zoea"
   },
   "Irradiant Pearl": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Irradiant_Pearl",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Irradiant_Pearl",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/ef/Irradiant_Pearl.png/revision/latest?cb=20200129235334",
     "name": "Irradiant Pearl",
     "shortDescription": "Increase ALL of your stats.",
     "description": "Increases ALL stats by 10% (+10% per stack).",
     "dropsFrom": {
       "source": "Cleansing Pool",
-      "url": "https://riskofrain2.fandom.com/wiki/Cleansing_Pool"
+      "url": "https://riskofrain2.wiki.gg/wiki/Cleansing_Pool"
     },
     "itemRarity": "Boss",
     "category": [
       "Damage",
       "Healing",
       "Utility",
-      "WorldUnique"
+      "Misc"
     ],
     "corrupted": "Newly Hatched Zoea",
     "id": "93",
@@ -2773,7 +2793,7 @@
         "stat": "Health Regen",
         "value": "+0.1",
         "stackType": "Linear",
-        "stackValue": "+0.02"
+        "stackValue": "+0.1"
       },
       {
         "stat": "Movement Speed",
@@ -2800,7 +2820,7 @@
         "stackValue": "+10%"
       },
       {
-        "stat": "Armor Multiplier",
+        "stat": "Base Armor Multiplier",
         "value": "10%",
         "stackType": "Linear",
         "stackValue": "+10%"
@@ -2808,19 +2828,18 @@
     ]
   },
   "Mired Urn": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Mired_Urn",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Mired_Urn",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Mired Urn",
     "shortDescription": "Siphon health from nearby enemies while in combat.",
     "description": "While in combat, the nearest 1 (+1 per stack) enemies to you within 13m will be 'tethered' to you, dealing 100% damage per second, applying tar, and healing you for 100% of the damage dealt.",
     "dropsFrom": {
       "source": "Clay Dunestrider",
-      "url": "https://riskofrain2.fandom.com/wiki/Clay_Dunestrider"
+      "url": "https://riskofrain2.wiki.gg/wiki/Clay_Dunestrider"
     },
     "itemRarity": "Boss",
     "category": [
-      "Healing",
-      "BrotherBlacklist"
+      "Healing"
     ],
     "corrupted": "Newly Hatched Zoea",
     "stats": [
@@ -2833,19 +2852,19 @@
     ]
   },
   "Little Disciple": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Little_Disciple",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Little_Disciple",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/08/Little_Disciple.png/revision/latest?cb=20200129193117",
     "name": "Little Disciple",
     "shortDescription": "Fire tracking wisps while sprinting.",
     "description": "Fire a tracking wisp for 300% (+300% per stack) damage. Fires every 1.6 seconds while sprinting. Fire rate increases with movement speed.",
     "dropsFrom": {
       "source": "Grovetender",
-      "url": "https://riskofrain2.fandom.com/wiki/Grovetender"
+      "url": "https://riskofrain2.wiki.gg/wiki/Grovetender"
     },
     "itemRarity": "Boss",
     "category": [
       "Damage",
-      "SprintRelated"
+      "Mobility"
     ],
     "corrupted": "Newly Hatched Zoea",
     "id": "83",
@@ -2859,22 +2878,19 @@
     ]
   },
   "Halcyon Seed": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Halcyon_Seed",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Halcyon_Seed",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e6/Halcyon_Seed.png/revision/latest?cb=20200129193105",
     "name": "Halcyon Seed",
     "shortDescription": "Summon Aurelionite during the Teleporter event.",
     "description": "Summon Aurelionite during the teleporter event. It has 100% (+50% per stack) damage and 100% (+100% per stack) health.",
     "dropsFrom": {
       "source": "Aurelionite",
-      "url": "https://riskofrain2.fandom.com/wiki/Aurelionite"
+      "url": "https://riskofrain2.wiki.gg/wiki/Aurelionite"
     },
     "itemRarity": "Boss",
     "category": [
       "Utility",
-      "WorldUnique",
-      "CannotSteal",
-      "TurretBlacklist",
-      "HoldoutZoneRelated"
+      "Misc"
     ],
     "corrupted": "Newly Hatched Zoea",
     "id": "82",
@@ -2894,28 +2910,27 @@
     ]
   },
   "Safer Spaces": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Safer_Spaces",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Safer_Spaces",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Safer Spaces",
     "shortDescription": "Block the next source of damage. Corrupts all Tougher Times.",
-    "description": "Blocks incoming damage once. Recharges after 15 seconds (-10% per stack) Corrupts all Tougher Times.",
+    "description": "Blocks incoming damage once. Recharges after 15 seconds (-10% per stack). Corrupts all Tougher Times.",
     "itemRarity": "Void",
     "category": [
-      "Utility",
-      "BrotherBlacklist"
+      "Utility"
     ],
     "stats": [
       {
         "stat": "Recharge",
-        "value": "15s",
+        "value": "13.5s",
         "stackType": "Exponential",
         "stackValue": "-10%"
       }
     ]
   },
   "Needletick": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Needletick",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Needletick",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Needletick",
@@ -2935,7 +2950,7 @@
     ]
   },
   "Lost Seer's Lenses": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Lost_Seer%27s_Lenses",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Lost_Seer%27s_Lenses",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Lost Seer's Lenses",
@@ -2943,7 +2958,8 @@
     "description": "Your attacks have a 0.5% (+0.5% per stack) chance to instantly kill a non-Boss enemy. Corrupts all Lens-Maker's Glasses.",
     "itemRarity": "Void",
     "category": [
-      "Damage"
+      "Damage",
+      "Critical Strike"
     ],
     "stats": [
       {
@@ -2955,7 +2971,7 @@
     ]
   },
   "Weeping Fungus": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Weeping_Fungus",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Weeping_Fungus",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Weeping Fungus",
@@ -2964,7 +2980,7 @@
     "itemRarity": "Void",
     "category": [
       "Healing",
-      "SprintRelated"
+      "Mobility"
     ],
     "stats": [
       {
@@ -2976,7 +2992,7 @@
     ]
   },
   "Encrusted Key": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Encrusted_Key",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Encrusted_Key",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Encrusted Key",
@@ -2984,13 +3000,11 @@
     "description": "A hidden cache containing an item (60%/30%/10%) will appear in a random location on each stage. Opening the cache consumes this item. Corrupts all Rusted Keys.",
     "itemRarity": "Void",
     "category": [
-      "Utility",
-      "AIBlacklist",
-      "OnStageBeginEffect"
+      "Utility"
     ]
   },
   "Polylute": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Polylute",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Polylute",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Polylute",
@@ -3010,7 +3024,7 @@
     ]
   },
   "Singularity Band": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Singularity_Band",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Singularity_Band",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Singularity Band",
@@ -3031,7 +3045,7 @@
     ]
   },
   "Lysate Cell": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Lysate_Cell",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Lysate_Cell",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Lysate Cell",
@@ -3047,11 +3061,17 @@
         "value": "1",
         "stackType": "Linear",
         "stackValue": "+1"
+      },
+      {
+        "stat": "Cooldown Reduction",
+        "value": "33%",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },
   "Voidsent Flame": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Voidsent_Flame",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Voidsent_Flame",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Voidsent Flame",
@@ -3077,7 +3097,7 @@
     ]
   },
   "Plasma Shrimp": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Plasma_Shrimp",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Plasma_Shrimp",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Plasma Shrimp",
@@ -3085,7 +3105,9 @@
     "description": "Gain a shield equal to 10% of your maximum health. While you have a shield, hitting an enemy fires a missile that deals 40% (+40% per stack) TOTAL damage. Corrupts all AtG Missile Mk. 1s.",
     "itemRarity": "Void",
     "category": [
-      "Damage"
+      "Damage",
+      "Shield",
+      "Tracking Projectile"
     ],
     "stats": [
       {
@@ -3097,7 +3119,7 @@
     ]
   },
   "Tentabauble": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Tentabauble",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Tentabauble",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Tentabauble",
@@ -3123,7 +3145,7 @@
     ]
   },
   "Benthic Bloom": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Benthic_Bloom",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Benthic_Bloom",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Benthic Bloom",
@@ -3132,7 +3154,7 @@
     "itemRarity": "Void",
     "category": [
       "Utility",
-      "OnStageBeginEffect"
+      "Transformation"
     ],
     "stats": [
       {
@@ -3144,7 +3166,7 @@
     ]
   },
   "Pluripotent Larva": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Pluripotent_Larva",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Pluripotent_Larva",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Pluripotent Larva",
@@ -3152,7 +3174,8 @@
     "description": "Upon death, this item will be consumed and you will return to life with 3 seconds of invulnerability, and all of your items that can be corrupted will be. Corrupts all Dio's Best Friends.",
     "itemRarity": "Void",
     "category": [
-      "Utility"
+      "Utility",
+      "Transformation"
     ],
     "stats": [
       {
@@ -3164,7 +3187,7 @@
     ]
   },
   "Newly Hatched Zoea": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Newly_Hatched_Zoea",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Newly_Hatched_Zoea",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Newly Hatched Zoea",
@@ -3172,8 +3195,7 @@
     "description": "Every 60 (-50% per stack) seconds, gain a random Void ally. Can have up to 1 (+1 per stack) allies at a time. Corrupts all yellow items.",
     "itemRarity": "Void",
     "category": [
-      "Damage",
-      "TurretBlacklist"
+      "Damage"
     ],
     "stats": [
       {
@@ -3191,7 +3213,7 @@
     ]
   },
   "Gesture of the Drowned": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Gesture_of_the_Drowned",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Gesture_of_the_Drowned",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/c9/Gesture_of_the_Drowned.png/revision/latest?cb=20200129193100",
     "name": "Gesture of the Drowned",
     "shortDescription": "Dramatically reduce Equipment cooldown... BUT it automatically activates.",
@@ -3199,12 +3221,12 @@
     "itemRarity": "Lunar",
     "category": [
       "Utility",
-      "EquipmentRelated"
+      "Equipment Related"
     ],
     "unlock": {
       "name": "The Demons And The Crabs",
-      "link": "https://riskofrain2.fandom.com/wiki/The_Demons_And_The_Crabs",
-      "description": "Reduce Equipment cooldown by 50% (+15% per stack). Forces your Equipment to activate whenever it is off cooldown."
+      "description": "Kill 20 Hermit Crabs by chasing them off the edge of the map.",
+      "link": "https://riskofrain2.wiki.gg/wiki/The_Demons_And_The_Crabs"
     },
     "id": "74",
     "stats": [
@@ -3212,27 +3234,24 @@
         "stat": "Cooldown Reduction",
         "value": "50%",
         "stackType": "Exponential",
-        "stackValue": "15%"
+        "stackValue": "+15%"
       }
     ]
   },
   "Focused Convergence": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Focused_Convergence",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Focused_Convergence",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Focused Convergence",
     "shortDescription": "Increase the speed of Teleporter charging... BUT reduce the size of the zone.",
-    "description": "Teleporters charge 30% (+30% per stack) faster, but the size of the Teleporter zone is 50% (-50% per stack) smaller.",
+    "description": "Teleporters charge 30% (+30% per stack) faster, but the size of the Teleporter zone is 50% (-50% per stack) smaller Stacks up to 3 times.",
     "itemRarity": "Lunar",
     "category": [
-      "Utility",
-      "AIBlacklist",
-      "TurretBlacklist",
-      "HoldoutZoneRelated"
+      "Utility"
     ],
     "unlock": {
       "name": "Never Back Down",
-      "link": "https://riskofrain2.fandom.com/wiki/Never_Back_Down",
-      "description": "Teleporters charge 30% (+30% per stack) faster, but the size of the Teleporter zone is 50% (-50% per stack) smaller."
+      "description": "In 4 consecutive stages don't leave the teleporter radius until it is fully charged.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Never_Back_Down"
     },
     "id": "107",
     "stats": [
@@ -3240,18 +3259,20 @@
         "stat": "Charge Speed",
         "value": "30%",
         "stackType": "Linear",
-        "stackValue": "+30%"
+        "stackValue": "+30%",
+        "effectiveMax": 3
       },
       {
         "stat": "Teleporter Zone",
-        "value": "100%",
+        "value": "50%",
         "stackType": "Reciprocal",
-        "stackValue": "+2"
+        "stackValue": "+2",
+        "effectiveMax": 3
       }
     ]
   },
   "Brittle Crown": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Brittle_Crown",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Brittle_Crown",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/ae/Brittle_Crown.png/revision/latest?cb=20200129193030",
     "name": "Brittle Crown",
     "shortDescription": "Gain gold on hit... BUT surrender gold on getting hit.",
@@ -3277,7 +3298,7 @@
     ]
   },
   "Light Flux Pauldron": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Light_Flux_Pauldron",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Light_Flux_Pauldron",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Light Flux Pauldron",
@@ -3296,14 +3317,14 @@
       },
       {
         "stat": "Attack Speed",
-        "value": "100%",
+        "value": "50%",
         "stackType": "Reciprocal",
         "stackValue": "+1"
       }
     ]
   },
   "Stone Flux Pauldron": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Stone_Flux_Pauldron",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Stone_Flux_Pauldron",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Stone Flux Pauldron",
@@ -3329,7 +3350,7 @@
     ]
   },
   "Purity": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Purity",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Purity",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Purity",
     "shortDescription": "Reduce your skill cooldowns by 2 seconds. You are unlucky.",
@@ -3340,8 +3361,8 @@
     ],
     "unlock": {
       "name": "The Calm",
-      "link": "https://riskofrain2.fandom.com/wiki/The_Calm",
-      "description": "All skill cooldowns are reduced by 2 (+1 per stack) seconds. All random effects are rolled +1 (+1 per stack) times for an unfavorable outcome."
+      "description": "Beat the game on Monsoon difficulty.",
+      "link": "https://riskofrain2.wiki.gg/wiki/The_Calm"
     },
     "stats": [
       {
@@ -3359,7 +3380,7 @@
     ]
   },
   "Shaped Glass": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Shaped_Glass",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shaped_Glass",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/ff/Shaped_Glass.png/revision/latest?cb=20200129193153",
     "name": "Shaped Glass",
     "shortDescription": "Double your damage... BUT halve your health.",
@@ -3385,21 +3406,20 @@
     ]
   },
   "Visions of Heresy": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Visions_of_Heresy",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Visions_of_Heresy",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/31/Visions_of_Heresy.png/revision/latest?cb=20200129235347",
     "name": "Visions of Heresy",
     "shortDescription": "Replace your Primary Skill with 'Hungering Gaze'.",
-    "description": "Replace your Primary Skill with Hungering Gaze.Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).",
+    "description": "Replace your Primary Skill with Hungering Gaze. Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack).",
     "itemRarity": "Lunar",
     "category": [
       "Damage",
-      "AIBlacklist",
-      "CannotSteal"
+      "Transformation"
     ],
     "unlock": {
       "name": "Blockade Breaker",
-      "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
-      "description": "Replace your Primary Skill with Hungering Gaze.Fire a flurry of tracking shards that detonate after a delay, dealing 120% base damage. Hold up to 12 charges (+12 per stack) that reload after 2 seconds (+2 per stack)."
+      "description": "Kill 15 boss monsters in a single run.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Blockade_Breaker"
     },
     "id": "96",
     "stats": [
@@ -3418,21 +3438,20 @@
     ]
   },
   "Hooks of Heresy": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Hooks_of_Heresy",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hooks_of_Heresy",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/66/Hooks_of_Heresy.png/revision/latest?cb=20210326043944",
     "name": "Hooks of Heresy",
     "shortDescription": "Replace your Secondary Skill with 'Slicing Maelstrom'.",
-    "description": "Replace your Secondary Skill  with Slicing Maelstrom.Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.",
+    "description": "Replace your Secondary Skill with Slicing Maelstrom. Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds.",
     "itemRarity": "Lunar",
     "category": [
       "Damage",
-      "AIBlacklist",
-      "CannotSteal"
+      "Transformation"
     ],
     "unlock": {
       "name": "Blockade Breaker",
-      "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
-      "description": "Replace your Secondary Skill  with Slicing Maelstrom.Charge up a projectile that deals 875% damage per second to nearby enemies, exploding after 3 seconds to deal 700% damage and root enemies for 3 (+3 per stack) seconds. Recharges after 5 (+5 per stack) seconds."
+      "description": "Kill 15 boss monsters in a single run.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Blockade_Breaker"
     },
     "stats": [
       {
@@ -3450,21 +3469,20 @@
     ]
   },
   "Essence of Heresy": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Essence_of_Heresy",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Essence_of_Heresy",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/3e/Essence_of_Heresy.png/revision/latest?cb=20210326043943",
     "name": "Essence of Heresy",
     "shortDescription": "Replace your Special Skill with 'Ruin'.",
-    "description": "Replace your Special Skill with Ruin.Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.",
+    "description": "Replace your Special Skill with Ruin. Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds.",
     "itemRarity": "Lunar",
     "category": [
       "Damage",
-      "AIBlacklist",
-      "CannotSteal"
+      "Transformation"
     ],
     "unlock": {
       "name": "Blockade Breaker",
-      "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
-      "description": "Replace your Special Skill with Ruin.Dealing damage adds a stack of Ruin for 10 (+10 per stack) seconds. Activating the skill detonates all Ruin stacks at unlimited range, dealing 300% damage plus 120% damage per stack of Ruin. Recharges after 8 (+8 per stack) seconds."
+      "description": "Kill 15 boss monsters in a single run.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Blockade_Breaker"
     },
     "stats": [
       {
@@ -3482,7 +3500,7 @@
     ]
   },
   "Egocentrism": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Egocentrism",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Egocentrism",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Egocentrism",
@@ -3491,7 +3509,8 @@
     "itemRarity": "Lunar",
     "category": [
       "Damage",
-      "Utility"
+      "Utility",
+      "Transformation"
     ],
     "stats": [
       {
@@ -3509,31 +3528,37 @@
     ]
   },
   "Beads of Fealty": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Beads_of_Fealty",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Beads_of_Fealty",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/07/Beads_of_Fealty.png/revision/latest?cb=20200129235330",
     "name": "Beads of Fealty",
     "shortDescription": "Seems to do nothing... but...",
     "description": "Seems to do nothing... but...",
     "itemRarity": "Lunar",
-    "category": [],
-    "id": "98"
+    "category": [
+      "Misc"
+    ],
+    "id": "98",
+    "unlock": {
+      "name": "True Respite",
+      "description": "Obliterate yourself at the Obelisk.",
+      "link": "https://riskofrain2.wiki.gg/wiki/True_Respite"
+    }
   },
   "Strides of Heresy": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Strides_of_Heresy",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Strides_of_Heresy",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/1/1a/Strides_of_Heresy.png/revision/latest?cb=20200129235345",
     "name": "Strides of Heresy",
     "shortDescription": "Replace your Utility Skill with 'Shadowfade'.",
-    "description": "Replace your Utility Skill with Shadowfade.Fade away, becoming intangible and gaining +30% movement speed. Heal for 18.2% (+18.2% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.",
+    "description": "Replace your Utility Skill with Shadowfade. Fade away, becoming intangible and gaining +30% movement speed. Heal for 18.2% (+18.2% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds.",
     "itemRarity": "Lunar",
     "category": [
       "Utility",
-      "AIBlacklist",
-      "CannotSteal"
+      "Transformation"
     ],
     "unlock": {
       "name": "Blockade Breaker",
-      "link": "https://riskofrain2.fandom.com/wiki/Blockade_Breaker",
-      "description": "Replace your Utility Skill with Shadowfade.Fade away, becoming intangible and gaining +30% movement speed. Heal for 18.2% (+18.2% per stack) of your maximum health. Lasts 3 (+3 per stack) seconds."
+      "description": "Kill 15 boss monsters in a single run.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Blockade_Breaker"
     },
     "id": "88",
     "stats": [
@@ -3552,15 +3577,14 @@
     ]
   },
   "Defiant Gouge": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Defiant_Gouge",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Defiant_Gouge",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Defiant Gouge",
     "shortDescription": "Using a Shrine summons enemies nearby.",
     "description": "Using a Shrine summons enemies (stronger per stack) nearby. Scales over time.",
     "itemRarity": "Lunar",
     "category": [
-      "Utility",
-      "AIBlacklist"
+      "Utility"
     ],
     "stats": [
       {
@@ -3577,7 +3601,7 @@
     "dlc": "Seekers of the Storm",
     "name": "Longstanding Solitude",
     "shortDescription": "Free purchases on level up... BUT gold converts to experience.",
-    "description": "On level up gain a free unlock for the next purchase (+1 per stack) but all gold is converted to experience. Anything that costs gold is increased by 50% (+50% per stack).",
+    "description": "On level up gain a free unlock for the next purchase (+1 per stack, up to 3 per level) but all gold is converted to experience. Anything that costs gold is increased by 50% (+50% per stack). Transforms into a Pearl above level 90.",
     "itemRarity": "Lunar",
     "category": [
       "Utility",
@@ -3588,7 +3612,8 @@
         "stat": "Free Purchases",
         "value": "1",
         "stackType": "Linear",
-        "stackValue": "+1"
+        "stackValue": "+1",
+        "effectiveMax": 3
       },
       {
         "stat": "Cost Increase",
@@ -3599,7 +3624,7 @@
     ]
   },
   "Mercurial Rachis": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Mercurial_Rachis",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Mercurial_Rachis",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Mercurial Rachis",
     "shortDescription": "Randomly create a Ward of Power. ALL characters deal bonus damage while in the Ward.",
@@ -3618,7 +3643,7 @@
     ]
   },
   "Eulogy Zero": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Eulogy_Zero",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Eulogy_Zero",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Eulogy Zero",
@@ -3627,7 +3652,7 @@
     "itemRarity": "Lunar",
     "category": [
       "Utility",
-      "BrotherBlacklist"
+      "Transformation"
     ],
     "stats": [
       {
@@ -3639,7 +3664,7 @@
     ]
   },
   "Corpsebloom": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Corpsebloom",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Corpsebloom",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/3/31/Corpsebloom.png/revision/latest?cb=20200129193042",
     "name": "Corpsebloom",
     "shortDescription": "Double your healing... BUT it's applied over time.",
@@ -3665,14 +3690,16 @@
     ]
   },
   "Transcendence": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Transcendence",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Transcendence",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/85/Transcendence.png/revision/latest?cb=20200129193211",
     "name": "Transcendence",
     "shortDescription": "Convert all your health into shield. Increase maximum health.",
     "description": "Convert all but 1 health into regenerating shields. Gain 50% (+25% per stack) maximum health.",
     "itemRarity": "Lunar",
     "category": [
-      "Utility"
+      "Utility",
+      "Shield",
+      "Survivability"
     ],
     "id": "49",
     "stats": [
@@ -3685,7 +3712,7 @@
     ]
   },
   "Helfire Tincture": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Helfire_Tincture",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Helfire_Tincture",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/4/4d/Helfire_Tincture.png/revision/latest?cb=20200129193109",
     "name": "Helfire Tincture",
     "shortDescription": "Burn everything nearby... including you and allies.",
@@ -3697,12 +3724,12 @@
     "cooldown": "45s",
     "unlock": {
       "name": "Multikill!",
-      "link": "https://riskofrain2.fandom.com/wiki/Multikill!",
-      "description": "Ignite ALL characters within 15m for 12s. Deal 5% of your maximum health/second as burning as damage. The burn is 0.5x stronger on yourself, 0.25x stronger on allies, and 24x stronger on enemies."
+      "description": "Kill 15 enemies simultaneously.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Multikill!"
     }
   },
   "Effigy of Grief": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Effigy_of_Grief",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Effigy_of_Grief",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/4/45/Effigy_of_Grief.png/revision/latest?cb=20200129193053",
     "name": "Effigy of Grief",
     "shortDescription": "Drop a permanent effigy that cripples ALL characters inside. Can place up to 5.",
@@ -3714,7 +3741,7 @@
     "cooldown": "15s"
   },
   "Glowing Meteorite": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Glowing_Meteorite",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Glowing_Meteorite",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f4/Glowing_Meteorite.png/revision/latest?cb=20200129193102",
     "name": "Glowing Meteorite",
     "shortDescription": "Rain meteors from the sky, hurting both enemies and allies.",
@@ -3727,16 +3754,16 @@
     "cooldown": "140s",
     "unlock": {
       "name": "Moon Worshipper",
-      "link": "https://riskofrain2.fandom.com/wiki/Moon_Worshipper",
-      "description": "Rain meteors from the sky, damaging ALL characters for 600% damage per blast. Lasts 20 seconds."
+      "description": "Carry 5 Lunar items in a single run.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Moon_Worshipper"
     }
   },
   "Spinel Tonic": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Spinel_Tonic",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Spinel_Tonic",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/29/Spinel_Tonic.png/revision/latest?cb=20200129193202",
     "name": "Spinel Tonic",
     "shortDescription": "Gain a massive boost to ALL stats. Chance to gain an affliction that reduces ALL stats.",
-    "description": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%.When the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).",
+    "description": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%. When the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack).",
     "itemRarity": "Lunar Equipment",
     "category": [
       "Utility"
@@ -3744,12 +3771,12 @@
     "cooldown": "60s",
     "unlock": {
       "name": "Cosmic Explorer",
-      "link": "https://riskofrain2.fandom.com/wiki/Cosmic_Explorer",
-      "description": "Drink the Tonic, gaining a boost for 20 seconds. Increases damage by +100%. Increases attack speed by +70%. Increases armor by +20. Increases maximum health by +50%. Increases passive health regeneration by +300%. Increases movespeed by +30%.When the Tonic wears off, you have a 20% chance to gain a Tonic Affliction, reducing all of your stats by -5% (-5% per stack)."
+      "description": "Discover and enter three unique portals.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Cosmic_Explorer"
     }
   },
   "Preon Accumulator": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Preon_Accumulator",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Preon_Accumulator",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/fe/Preon_Accumulator.png/revision/latest?cb=20200129193133",
     "name": "Preon Accumulator",
     "shortDescription": "Fire a ball of energy that electrocutes nearby enemies before detonating.",
@@ -3761,16 +3788,16 @@
     "cooldown": "140s",
     "unlock": {
       "name": "[REDACTED]",
-      "link": "https://riskofrain2.fandom.com/wiki/REDACTED",
-      "description": "Fires preon tendrils, zapping enemies within 35m for up to 600% damage/second. On contact, detonate in an enormous 20m explosion for 4000% damage."
+      "description": "Open the Timed Security Chest on Rallypoint Delta.",
+      "link": "https://riskofrain2.wiki.gg/wiki/REDACTED"
     }
   },
   "Primordial Cube": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Primordial_Cube",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Primordial_Cube",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d9/Primordial_Cube.png/revision/latest?cb=20200129193135",
     "name": "Primordial Cube",
     "shortDescription": "Fire a black hole that draws enemies in.",
-    "description": "Fire a black hole that draws enemies within 30m into its center. Lasts 10 seconds",
+    "description": "Fire a black hole that draws enemies within 30m into its center. Lasts 10 seconds.",
     "itemRarity": "Equipment",
     "category": [
       "Misc"
@@ -3778,7 +3805,7 @@
     "cooldown": "60s"
   },
   "Trophy Hunter's Tricorn": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Trophy_Hunter%27s_Tricorn",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Trophy_Hunter%27s_Tricorn",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Trophy Hunter's Tricorn",
@@ -3791,7 +3818,7 @@
     "cooldown": "0s"
   },
   "Blast Shower": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Blast_Shower",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Blast_Shower",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/4/4f/Blast_Shower.png/revision/latest?cb=20200129235330",
     "name": "Blast Shower",
     "shortDescription": "Cleanse all negative effects.",
@@ -3804,12 +3831,12 @@
     "cooldown": "20s",
     "unlock": {
       "name": "Warm For Life",
-      "link": "https://riskofrain2.fandom.com/wiki/Warm_For_Life",
-      "description": "Cleanse all negative effects. Includes debuffs, damage over time, and nearby projectiles."
+      "description": "Die three times while burning.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Warm_For_Life"
     }
   },
   "Disposable Missile Launcher": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Disposable_Missile_Launcher",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Disposable_Missile_Launcher",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/78/Disposable_Missile_Launcher.png/revision/latest?cb=20200129193051",
     "name": "Disposable Missile Launcher",
     "shortDescription": "Fire a swarm of missiles.",
@@ -3822,19 +3849,20 @@
     "cooldown": "45s"
   },
   "Ocular HUD": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Ocular_HUD",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ocular_HUD",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/68/Ocular_HUD.png/revision/latest?cb=20200129193123",
     "name": "Ocular HUD",
     "shortDescription": "Gain 100% Critical Strike Chance for 8 seconds.",
     "description": "Gain +100% Critical Strike Chance for 8 seconds.",
     "itemRarity": "Equipment",
     "category": [
-      "Attack Speed"
+      "Attack Speed",
+      "Critical Strike"
     ],
     "cooldown": "60s"
   },
   "Forgive Me Please": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Forgive_Me_Please",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Forgive_Me_Please",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Forgive Me Please",
     "shortDescription": "Throw a cursed doll that repeatedly triggers your 'On Kill' effects.",
@@ -3846,12 +3874,12 @@
     "cooldown": "45s",
     "unlock": {
       "name": "I Love Dying!",
-      "link": "https://riskofrain2.fandom.com/wiki/I_Love_Dying!",
-      "description": "Throw a cursed doll out that triggers any On-Kill effects you have every 1 second for 8 seconds."
+      "description": "Die 20 times.",
+      "link": "https://riskofrain2.wiki.gg/wiki/I_Love_Dying!"
     }
   },
   "The Back-up": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/The_Back-up",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/The_Back-up",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "The Back-up",
     "shortDescription": "Call drones for back up. Lasts 25 seconds.",
@@ -3863,12 +3891,12 @@
     "cooldown": "100s",
     "unlock": {
       "name": "Mechanic",
-      "link": "https://riskofrain2.fandom.com/wiki/Mechanic",
-      "description": "Call 4 Strike Drones to fight for you. Lasts 25 seconds."
+      "description": "Repair 30 drones or turrets.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Mechanic"
     }
   },
   "Volcanic Egg": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Volcanic_Egg",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Volcanic_Egg",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/2e/Volcanic_Egg.png/revision/latest?cb=20200129235350",
     "name": "Volcanic Egg",
     "shortDescription": "Transform into a speeding draconic fireball, dealing damage as you pass through enemies.",
@@ -3881,7 +3909,7 @@
     "cooldown": "30s"
   },
   "Foreign Fruit": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Foreign_Fruit",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Foreign_Fruit",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d0/Foreign_Fruit.png/revision/latest?cb=20200129193055",
     "name": "Foreign Fruit",
     "shortDescription": "Heal on use.",
@@ -3895,7 +3923,7 @@
     "id": "2"
   },
   "Jade Elephant": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Jade_Elephant",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Jade_Elephant",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/4/41/Jade_Elephant.png/revision/latest?cb=20200129235337",
     "name": "Jade Elephant",
     "shortDescription": "Gain massive armor for 5 seconds.",
@@ -3907,7 +3935,7 @@
     "cooldown": "45s"
   },
   "Eccentric Vase": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Eccentric_Vase",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Eccentric_Vase",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/c/ce/Eccentric_Vase.png/revision/latest?cb=20200129193052",
     "name": "Eccentric Vase",
     "shortDescription": "Create a quantum tunnel between two locations.",
@@ -3920,12 +3948,12 @@
     "cooldown": "45s",
     "unlock": {
       "name": "Blackout",
-      "link": "https://riskofrain2.fandom.com/wiki/Blackout",
-      "description": "Create a quantum tunnel of up to 1000m in length. Lasts 30 seconds."
+      "description": "Defeat the unique guardian of Gilded Coast without any beacons deactivating.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Blackout"
     }
   },
   "The Crowdfunder": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/The_Crowdfunder",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/The_Crowdfunder",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d4/The_Crowdfunder.png/revision/latest?cb=20200129193207",
     "name": "The Crowdfunder",
     "shortDescription": "Toggle to fire. Costs gold per bullet.",
@@ -3936,12 +3964,12 @@
     ],
     "unlock": {
       "name": "Funded!",
-      "link": "https://riskofrain2.fandom.com/wiki/Funded!",
-      "description": "Fires a continuous barrage that deals 100% damage per bullet. Costs $1 per bullet. Cost increases over time."
+      "description": "Collect $30,480 total gold.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Funded!"
     }
   },
   "Goobo Jr.": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Goobo_Jr.",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Goobo_Jr.",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Goobo Jr.",
@@ -3966,14 +3994,34 @@
       "Utility",
       "Misc"
     ],
-    "cooldown": "60s"
+    "cooldown": "60s",
+    "unlock": {
+      "name": "King of the Hill",
+      "description": "Journey to the Prime Meridian and defeat the False Son.",
+      "link": "https://riskofrain2.wiki.gg/wiki/King_of_the_Hill"
+    }
+  },
+  "Seed of Life (Consumed)": {
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Seed_of_Life_(Consumed)",
+    "image": "https://riskofrain2.wiki.gg/images/Seed_of_Life_%28Consumed%29.png",
+    "dlc": "Seekers of the Storm",
+    "name": "Seed of Life (Consumed)",
+    "shortDescription": "Plant a sprout that drops healing orbs.",
+    "description": "Plant a sprout at the target location which drops healing orbs that heal for 2% of maximum health each (10 orbs over 5s).",
+    "itemRarity": "Equipment",
+    "category": [
+      "Healing",
+      "Utility"
+    ],
+    "cooldown": "15s",
+    "stats": []
   },
   "Milky Chrysalis": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Milky_Chrysalis",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Milky_Chrysalis",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e3/Milky_Chrysalis.png/revision/latest?cb=20200129193119",
     "name": "Milky Chrysalis",
     "shortDescription": "Gain temporary flight.",
-    "description": "Sprout wings and fly for 15 seconds. Gain +20% movement speed for the duration.",
+    "description": "Sprout wings and fly for 15 seconds. Gain +20% movement speed for the duration. Pressing jump while flying gives a forward boost.",
     "itemRarity": "Equipment",
     "category": [
       "Mobility"
@@ -3981,7 +4029,7 @@
     "cooldown": "60s"
   },
   "Super Massive Leech": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Super_Massive_Leech",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Super_Massive_Leech",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Super Massive Leech",
     "shortDescription": "Heal for a percentage of the damage you deal for 8 seconds.",
@@ -3993,7 +4041,7 @@
     "cooldown": "60s"
   },
   "Royal Capacitor": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Royal_Capacitor",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Royal_Capacitor",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/ef/Royal_Capacitor.png/revision/latest?cb=20200129193145",
     "name": "Royal Capacitor",
     "shortDescription": "Call down a lightning strike on a targeted monster.",
@@ -4005,12 +4053,12 @@
     "cooldown": "20s",
     "unlock": {
       "name": "Ascendant",
-      "link": "https://riskofrain2.fandom.com/wiki/Ascendant",
-      "description": "Call down a lightning strike on a targeted monster, dealing 3000% damage and stunning nearby monsters."
+      "description": "Defeat the Teleporter bosses after activating 2 Shrines of the Mountain.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Ascendant"
     }
   },
   "Molotov (6-Pack)": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Molotov_(6-Pack)",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Molotov_(6-Pack)",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Molotov (6-Pack)",
@@ -4024,7 +4072,7 @@
     "cooldown": "45s"
   },
   "Executive Card": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Executive_Card",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Executive_Card",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Executive Card",
@@ -4038,7 +4086,7 @@
     "cooldown": "0.1s"
   },
   "Gnarled Woodsprite": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Gnarled_Woodsprite",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Gnarled_Woodsprite",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d8/Gnarled_Woodsprite.png/revision/latest?cb=20200129193103",
     "name": "Gnarled Woodsprite",
     "shortDescription": "Heal over time. Activate to send to an ally.",
@@ -4050,12 +4098,12 @@
     "cooldown": "15s",
     "unlock": {
       "name": "One with the Woods",
-      "link": "https://riskofrain2.fandom.com/wiki/One_with_the_Woods",
-      "description": "Gain a Woodsprite follower that heals for 1.5% of your maximum health/second. Can be sent to an ally to heal them for 10% of their maximum health."
+      "description": "Fully upgrade a Shrine of the Woods.",
+      "link": "https://riskofrain2.wiki.gg/wiki/One_with_the_Woods"
     }
   },
   "Recycler": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Recycler",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Recycler",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/67/Recycler.png/revision/latest?cb=20200331153330",
     "name": "Recycler",
     "shortDescription": "Transform an Item or Equipment into a different one. Can only recycle once.",
@@ -4067,12 +4115,12 @@
     "cooldown": "45s",
     "unlock": {
       "name": "Cleanup Duty",
-      "link": "https://riskofrain2.fandom.com/wiki/Cleanup_Duty",
-      "description": "Transform an Item or Equipment into a different one. Can only be converted into the same tier one time."
+      "description": "Destroy 20 flying rocks in Sky Meadow.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Cleanup_Duty"
     }
   },
   "Sawmerang": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Sawmerang",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Sawmerang",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Sawmerang",
     "shortDescription": "Throw a fan of buzzing saws that come back to you.",
@@ -4084,7 +4132,7 @@
     "cooldown": "45s"
   },
   "Radar Scanner": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Radar_Scanner",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Radar_Scanner",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/7f/Radar_Scanner.png/revision/latest?cb=20200129193139",
     "name": "Radar Scanner",
     "shortDescription": "Reveal all nearby interactables.",
@@ -4096,12 +4144,12 @@
     "cooldown": "45s",
     "unlock": {
       "name": "Bookworm",
-      "link": "https://riskofrain2.fandom.com/wiki/Bookworm",
-      "description": "Reveal all interactables within 500m for 10 seconds."
+      "description": "Collect 10 Monster or Environment Logs.",
+      "link": "https://riskofrain2.wiki.gg/wiki/Bookworm"
     }
   },
   "Gorag's Opus": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Gorag%27s_Opus",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Gorag%27s_Opus",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Gorag's Opus",
     "shortDescription": "You and all your allies enter a frenzy.",
@@ -4114,7 +4162,7 @@
     "cooldown": "45s"
   },
   "Remote Caffeinator": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Remote_Caffeinator",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Remote_Caffeinator",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "Remote Caffeinator",
@@ -4127,81 +4175,107 @@
     "cooldown": "60s"
   },
   "Ifrit's Distinction": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Ifrit%27s_Distinction",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ifrit%27s_Distinction",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Ifrit's Distinction",
     "shortDescription": "Become an aspect of fire.",
     "description": "Become an aspect of fire.",
     "itemRarity": "Elite Equipment",
-    "category": []
+    "category": [
+      "Damage",
+      "Utility"
+    ]
   },
   "His Reassurance": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/His_Reassurance",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/His_Reassurance",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "dlc": "Survivors of the Void",
     "name": "His Reassurance",
     "shortDescription": "Become an aspect of earth.",
     "description": "Become an aspect of earth.",
     "itemRarity": "Elite Equipment",
-    "category": []
+    "category": [
+      "Healing",
+      "Utility"
+    ]
   },
   "Silence Between Two Strikes": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Silence_Between_Two_Strikes",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Silence_Between_Two_Strikes",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Silence Between Two Strikes",
     "shortDescription": "Become an aspect of lightning.",
     "description": "Become an aspect of lightning.",
     "itemRarity": "Elite Equipment",
-    "category": [],
+    "category": [
+      "Damage",
+      "Shield",
+      "Utility"
+    ],
     "id": "6"
   },
   "Her Biting Embrace": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Her_Biting_Embrace",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Her_Biting_Embrace",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Her Biting Embrace",
     "shortDescription": "Become an aspect of ice.",
     "description": "Become an aspect of ice.",
     "itemRarity": "Elite Equipment",
-    "category": []
+    "category": [
+      "Damage",
+      "AOE",
+      "Utility"
+    ]
   },
   "N'kuhana's Retort": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/N%27kuhana%27s_Retort",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/N%27kuhana%27s_Retort",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "N'kuhana's Retort",
     "shortDescription": "Become an aspect of corruption.",
     "description": "Become an aspect of corruption.",
     "itemRarity": "Elite Equipment",
-    "category": []
+    "category": [
+      "Damage",
+      "Utility"
+    ]
   },
   "Spectral Circlet": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Spectral_Circlet",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Spectral_Circlet",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Spectral Circlet",
     "shortDescription": "Become an aspect of incorporeality.",
     "description": "Become an aspect of incorporeality.",
     "itemRarity": "Elite Equipment",
-    "category": []
+    "category": [
+      "Utility",
+      "Survivability"
+    ]
   },
   "Shared Design": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Shared_Design",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Shared_Design",
     "image": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
     "name": "Shared Design",
     "shortDescription": "Become an aspect of perfection.",
     "description": "Become an aspect of perfection.",
     "itemRarity": "Elite Equipment",
-    "category": []
+    "category": [
+      "Damage",
+      "Shield",
+      "Survivability"
+    ]
   },
   "Fuel Array": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Fuel_Array",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Fuel_Array",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/fe/Fuel_Array.png/revision/latest?cb=20200129193057",
     "name": "Fuel Array",
     "shortDescription": "Looks like it could power something. EXTREMELY unstable...",
     "description": "Looks like it could power something. EXTREMELY unstable...",
     "itemRarity": "Equipment",
-    "category": []
+    "category": [
+      "Misc"
+    ]
   },
   "Eclipse Lite": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Eclipse_Lite",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Eclipse_Lite",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/0c/Eclipse_Lite.png/revision/latest?cb=20251122204244",
     "dlc": "Alloyed Collective",
     "name": "Eclipse Lite",
@@ -4209,7 +4283,9 @@
     "description": "When a skill comes off cooldown, gain a temporary barrier for 1% (+0.25% per stack) of your maximum health per second of the skill's base cooldown.",
     "itemRarity": "Common",
     "category": [
-      "Utility"
+      "Utility",
+      "Shield",
+      "Survivability"
     ],
     "stats": [
       {
@@ -4221,7 +4297,7 @@
     ]
   },
   "Hiker's Boots": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Hiker%27s_Boots",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hiker%27s_Boots",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/7a/Hiker%27s_Boots.png/revision/latest?cb=20251123013936",
     "dlc": "Alloyed Collective",
     "name": "Hiker's Boots",
@@ -4229,7 +4305,8 @@
     "description": "Striking enemies from a higher elevation grants +1% (+1% per stack) critical strike chance and critical strike damage, up to 10 times. Lasts 10 seconds.",
     "itemRarity": "Common",
     "category": [
-      "Damage"
+      "Damage",
+      "Critical Strike"
     ],
     "stats": [
       {
@@ -4237,11 +4314,17 @@
         "value": "1%",
         "stackType": "Linear",
         "stackValue": "+1%"
+      },
+      {
+        "stat": "Critical Damage",
+        "value": "1%",
+        "stackType": "Linear",
+        "stackValue": "+1%"
       }
     ]
   },
   "Box of Dynamite": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Box_of_Dynamite",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Box_of_Dynamite",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/f/f1/Box_of_Dynamite.png/revision/latest?cb=20251122210247",
     "dlc": "Alloyed Collective",
     "name": "Box of Dynamite",
@@ -4261,7 +4344,7 @@
     ]
   },
   "Collector's Compulsion": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Collector%27s_Compulsion",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Collector%27s_Compulsion",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/b/b7/Collector%27s_Compulsion.png/revision/latest?cb=20251122205203",
     "dlc": "Alloyed Collective",
     "name": "Collector's Compulsion",
@@ -4273,15 +4356,21 @@
     ],
     "stats": [
       {
-        "stat": "All Stats Increase",
-        "value": "3%",
+        "stat": "All Stats per Stack",
+        "value": "+3%",
+        "stackType": "None",
+        "stackValue": "-"
+      },
+      {
+        "stat": "Max Buff Stacks",
+        "value": "3",
         "stackType": "Linear",
-        "stackValue": "+3%"
+        "stackValue": "+2"
       }
     ]
   },
   "Faraday Spur": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Faraday_Spur",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Faraday_Spur",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/2/23/Faraday_Spur.png/revision/latest?cb=20251122211140",
     "dlc": "Alloyed Collective",
     "name": "Faraday Spur",
@@ -4294,21 +4383,33 @@
     ],
     "stats": [
       {
+        "stat": "Movement Speed",
+        "value": "Up to +160%",
+        "stackType": "None",
+        "stackValue": "-"
+      },
+      {
+        "stat": "Jump Height",
+        "value": "Up to +200%",
+        "stackType": "None",
+        "stackValue": "-"
+      },
+      {
         "stat": "Damage",
         "value": "400%",
         "stackType": "Linear",
         "stackValue": "+280%"
       },
       {
-        "stat": "Movement Speed",
-        "value": "160%",
+        "stat": "Explosion Radius",
+        "value": "5m to 32.3m",
         "stackType": "Linear",
-        "stackValue": "0%"
+        "stackValue": "+7.5m"
       }
     ]
   },
   "Kinetic Dampener": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Kinetic_Dampener",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Kinetic_Dampener",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/5/57/Kinetic_Dampener.png/revision/latest?cb=20251122212647",
     "dlc": "Alloyed Collective",
     "name": "Kinetic Dampener",
@@ -4316,7 +4417,9 @@
     "description": "Increases armor by 30 (+30 per stack) while you have a shield. When shield breaks, release a stunning pulse for 100% damage plus an amount equal to 100% (+10% per stack) of your max shield. Grants a shield for 4% of your max health.",
     "itemRarity": "Uncommon",
     "category": [
-      "Utility"
+      "Utility",
+      "Shield",
+      "Survivability"
     ],
     "stats": [
       {
@@ -4324,11 +4427,23 @@
         "value": "30",
         "stackType": "Linear",
         "stackValue": "+30"
+      },
+      {
+        "stat": "Shield Break Damage",
+        "value": "100% + 100% shield",
+        "stackType": "Linear",
+        "stackValue": "+10% shield"
+      },
+      {
+        "stat": "Shield",
+        "value": "4%",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },
   "Networked Suffering": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Networked_Suffering",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Networked_Suffering",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/d/d6/Networked_Suffering.png/revision/latest?cb=20251122214739",
     "dlc": "Alloyed Collective",
     "name": "Networked Suffering",
@@ -4348,7 +4463,7 @@
     ]
   },
   "Orphaned Core": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Orphaned_Core",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Orphaned_Core",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/7/7f/Orphaned_Core.png/revision/latest?cb=20251122214757",
     "dlc": "Alloyed Collective",
     "name": "Orphaned Core",
@@ -4368,12 +4483,12 @@
     ]
   },
   "Substandard Duplicator": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Substandard_Duplicator",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Substandard_Duplicator",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/6f/Substandard_Duplicator.png/revision/latest?cb=20251122214816",
     "dlc": "Alloyed Collective",
     "name": "Substandard Duplicator",
     "shortDescription": "Picking up items grants temporary copies.",
-    "description": "Picking up an item gives you a temporary copy of itself. Temporary items last an additional 10 (+10 per stack) seconds.",
+    "description": "Picking up an item gives you a temporary copy of itself. Temporary items last an additional 10 (+10 per stack) seconds. Does not work with printers.",
     "itemRarity": "Legendary",
     "category": [
       "Utility"
@@ -4388,7 +4503,7 @@
     ]
   },
   "Encrypted Cerebellum": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Encrypted_Cerebellum",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Encrypted_Cerebellum",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/09/Encrypted_Cerebellum.png/revision/latest?cb=20251122223003",
     "dlc": "Alloyed Collective",
     "name": "Encrypted Cerebellum",
@@ -4398,10 +4513,14 @@
     "category": [
       "Misc"
     ],
-    "stats": []
+    "stats": [],
+    "dropsFrom": {
+      "source": "Solus Wing",
+      "url": "https://riskofrain2.wiki.gg/wiki/Solus_Wing"
+    }
   },
   "Exposed Cerebellum": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Exposed_Cerebellum",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Exposed_Cerebellum",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/61/Exposed_Cerebellum.png/revision/latest?cb=20251122223017",
     "dlc": "Alloyed Collective",
     "name": "Exposed Cerebellum",
@@ -4411,10 +4530,14 @@
     "category": [
       "Misc"
     ],
-    "stats": []
+    "stats": [],
+    "dropsFrom": {
+      "source": "Wandering CHEF",
+      "url": "https://riskofrain2.wiki.gg/wiki/Wandering_CHEF"
+    }
   },
   "Faulty Conductor": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Faulty_Conductor",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Faulty_Conductor",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/1/16/Faulty_Conductor.png/revision/latest?cb=20251122223034",
     "dlc": "Alloyed Collective",
     "name": "Faulty Conductor",
@@ -4422,19 +4545,32 @@
     "description": "Every 15 (-20% per stack) seconds, release a wave of electricity that energizes nearby allies for 7 seconds. Energized allies gain +30% attack and movement speed, and ALWAYS land critical strikes with electric items and attacks.",
     "itemRarity": "Boss",
     "category": [
-      "Utility"
+      "Utility",
+      "Critical Strike",
+      "Attack Speed",
+      "Mobility"
     ],
     "stats": [
       {
         "stat": "Cooldown",
         "value": "15s",
-        "stackType": "Linear",
+        "stackType": "Exponential",
         "stackValue": "-20%"
+      },
+      {
+        "stat": "Attack & Move Speed",
+        "value": "+30%",
+        "stackType": "None",
+        "stackValue": "-"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Alloy Hunter",
+      "url": "https://riskofrain2.wiki.gg/wiki/Alloy_Hunter"
+    }
   },
   "Functional Coupler": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Functional_Coupler",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Functional_Coupler",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/0/07/Functional_Coupler.png/revision/latest?cb=20251122222946",
     "dlc": "Alloyed Collective",
     "name": "Functional Coupler",
@@ -4451,10 +4587,15 @@
         "stackType": "Linear",
         "stackValue": "+1"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Solus Amalgamator",
+      "url": "https://riskofrain2.wiki.gg/wiki/Solus_Amalgamator"
+    },
+    "corrupted": "Newly Hatched Zoea"
   },
   "Prison Matrix": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Prison_Matrix",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Prison_Matrix",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/6/63/Prison_Matrix.png/revision/latest?cb=20251122223651",
     "dlc": "Alloyed Collective",
     "name": "Prison Matrix",
@@ -4468,13 +4609,17 @@
       {
         "stat": "Armor",
         "value": "50%",
-        "stackType": "Linear",
-        "stackValue": "0%"
+        "stackType": "None",
+        "stackValue": "-"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Solutional Haunt",
+      "url": "https://riskofrain2.wiki.gg/wiki/Solutional_Haunt"
+    }
   },
   "Sentry Key": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Sentry_Key",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Sentry_Key",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/e/e9/Sentry_Key.png/revision/latest?cb=20251122223707",
     "dlc": "Alloyed Collective",
     "name": "Sentry Key",
@@ -4488,13 +4633,17 @@
       {
         "stat": "Movement Speed",
         "value": "15%",
-        "stackType": "Linear",
-        "stackValue": "0%"
+        "stackType": "None",
+        "stackValue": "-"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Conduit Canyon",
+      "url": "https://riskofrain2.wiki.gg/wiki/Conduit_Canyon"
+    }
   },
   "Neutronium Weight": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Neutronium_Weight",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Neutronium_Weight",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/a/a2/Neutronium_Weight.png/revision/latest?cb=20251122224850",
     "dlc": "Alloyed Collective",
     "name": "Neutronium Weight",
@@ -4506,15 +4655,33 @@
     ],
     "stats": [
       {
-        "stat": "Damage Reduction",
-        "value": "30%",
+        "stat": "Attack Damage",
+        "value": "-30%",
         "stackType": "Exponential",
-        "stackValue": "+10%"
+        "stackValue": "-10%"
+      },
+      {
+        "stat": "Attack Speed",
+        "value": "-30%",
+        "stackType": "Exponential",
+        "stackValue": "-10%"
+      },
+      {
+        "stat": "Movement Speed",
+        "value": "-30%",
+        "stackType": "Exponential",
+        "stackValue": "-10%"
+      },
+      {
+        "stat": "Armor",
+        "value": "-35",
+        "stackType": "Linear",
+        "stackValue": "-15"
       }
     ]
   },
   "Deus Ex Machina": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Deus_Ex_Machina",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Deus_Ex_Machina",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/b/b7/Deus_Ex_Machina.png/revision/latest?cb=20251122230018",
     "dlc": "Alloyed Collective",
     "name": "Deus Ex Machina",
@@ -4524,10 +4691,11 @@
     "category": [
       "Utility"
     ],
-    "stats": []
+    "stats": [],
+    "cooldown": "60s"
   },
   "Of One Mind": {
-    "wikiLink": "https://riskofrain2.fandom.com/wiki/Of_One_Mind",
+    "wikiLink": "https://riskofrain2.wiki.gg/wiki/Of_One_Mind",
     "image": "https://static.wikia.nocookie.net/riskofrain2_gamepedia_en/images/8/8b/Of_One_Mind.png/revision/latest?cb=20251123010036",
     "dlc": "Alloyed Collective",
     "name": "Of One Mind",
@@ -4551,7 +4719,8 @@
       "Utility",
       "Damage"
     ],
-    "stats": []
+    "stats": [],
+    "cooldown": "25s"
   },
   "His Spiteful Boon": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/His_Spiteful_Boon",
@@ -4592,7 +4761,11 @@
         "stackType": "Linear",
         "stackValue": "+5%"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Wandering CHEF",
+      "url": "https://riskofrain2.wiki.gg/wiki/Wandering_CHEF"
+    }
   },
   "Quick Fix": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Quick_Fix",
@@ -4614,7 +4787,11 @@
         "stackType": "Linear",
         "stackValue": "+15%"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Wandering CHEF",
+      "url": "https://riskofrain2.wiki.gg/wiki/Wandering_CHEF"
+    }
   },
   "Hearty Stew": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Hearty_Stew",
@@ -4635,7 +4812,11 @@
         "stackType": "Linear",
         "stackValue": "+2.5"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Wandering CHEF",
+      "url": "https://riskofrain2.wiki.gg/wiki/Wandering_CHEF"
+    }
   },
   "Sautéed Worms": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Saut%C3%A9ed_Worms",
@@ -4657,7 +4838,11 @@
         "stackType": "Linear",
         "stackValue": "+500%"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Wandering CHEF",
+      "url": "https://riskofrain2.wiki.gg/wiki/Wandering_CHEF"
+    }
   },
   "Ultimate Meal": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Ultimate_Meal",
@@ -4677,7 +4862,11 @@
         "stackType": "Linear",
         "stackValue": "+2"
       }
-    ]
+    ],
+    "dropsFrom": {
+      "source": "Wandering CHEF",
+      "url": "https://riskofrain2.wiki.gg/wiki/Wandering_CHEF"
+    }
   },
   "Mycelium Cap": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Mycelium_Cap",
@@ -4704,7 +4893,8 @@
         "stackType": "Linear",
         "stackValue": "+200%"
       }
-    ]
+    ],
+    "corrupted": "Newly Hatched Zoea"
   },
   "Peace Flower": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Peace_Flower",
@@ -4712,7 +4902,7 @@
     "dlc": "Hallowed Concepts",
     "name": "Peace Flower",
     "shortDescription": "Bring this to a Soul Conduit to restore its health and release a surge of energy for 2000% damage.",
-    "description": "During The Wake, these flowers can be picked up and used to heal Soul Conduits, restoring 33% of their maximum health and damaging nearby foes within 50m for 2000% damage.",
+    "description": "During The Wake, these flowers can be picked up and used to heal Soul Conduits, restoring 33% of their maximum health and damaging nearby foes within 50m for 1200% damage (tooltip lists 2000%).",
     "itemRarity": "Boss",
     "category": [
       "Utility",
@@ -4724,7 +4914,26 @@
       "source": "The Wake",
       "url": "https://riskofrain2.wiki.gg/wiki/The_Wake"
     },
-    "stats": []
+    "stats": [
+      {
+        "stat": "Conduit Heal",
+        "value": "33%",
+        "stackType": "None",
+        "stackValue": "-"
+      },
+      {
+        "stat": "Surge Damage",
+        "value": "1200%",
+        "stackType": "None",
+        "stackValue": "-"
+      },
+      {
+        "stat": "Surge Radius",
+        "value": "50m",
+        "stackType": "None",
+        "stackValue": "-"
+      }
+    ]
   },
   "Whispering Fragment": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Whispering_Fragment",
@@ -4751,7 +4960,8 @@
         "stackType": "Linear",
         "stackValue": "+1"
       }
-    ]
+    ],
+    "corrupted": "Newly Hatched Zoea"
   },
   "Totem of Sacrifice": {
     "wikiLink": "https://riskofrain2.wiki.gg/wiki/Totem_of_Sacrifice",
@@ -4802,8 +5012,8 @@
       {
         "stat": "Expansion Rate",
         "value": "1%",
-        "stackType": "Linear",
-        "stackValue": "+0.15%"
+        "stackType": "Special",
+        "stackValue": "1/(110 - 10n)"
       }
     ]
   },
@@ -4921,7 +5131,7 @@
     "stats": [
       {
         "stat": "Charge Distance",
-        "value": "10m",
+        "value": "9.09m",
         "stackType": "Reciprocal",
         "stackValue": "-10%"
       },
@@ -4930,6 +5140,12 @@
         "value": "300%",
         "stackType": "Linear",
         "stackValue": "+100%"
+      },
+      {
+        "stat": "Max Sprint Speed Bonus",
+        "value": "+150%",
+        "stackType": "Linear",
+        "stackValue": "+150%"
       }
     ]
   },
@@ -4993,7 +5209,7 @@
     "dlc": "Hallowed Concepts",
     "name": "Totem of Avarice",
     "shortDescription": "High damage hits also turn nearby enemies into gold.",
-    "description": "Hits that deal more than 400% damage also turn enemies within 5m (+5m per stack) into gold for 5s. Enemies turned into gold are immobilized and drop +50% (+50% per stack) more gold in the form of treasures. Recharges every 10 seconds.",
+    "description": "Hits that deal more than 400% damage also turn enemies within 10m (+10m per stack; tooltip lists 5m) into gold for 5s. Enemies turned into gold are immobilized and drop +50% (+50% per stack) more gold in the form of treasures. Recharges every 10 seconds.",
     "itemRarity": "Hallowed",
     "category": [
       "Utility",
@@ -5003,9 +5219,9 @@
     "stats": [
       {
         "stat": "Radius",
-        "value": "5m",
+        "value": "10m",
         "stackType": "Linear",
-        "stackValue": "+5m"
+        "stackValue": "+10m"
       },
       {
         "stat": "Bonus Gold",
@@ -5041,6 +5257,12 @@
         "value": "15s",
         "stackType": "Linear",
         "stackValue": "+15s"
+      },
+      {
+        "stat": "Damage Absorbed",
+        "value": "50%",
+        "stackType": "None",
+        "stackValue": "-"
       }
     ]
   },

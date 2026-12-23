@@ -34,7 +34,7 @@ const rarities = [clear].concat(
       name: category,
       code: category,
     };
-  })
+  }),
 );
 
 export default {
@@ -47,14 +47,18 @@ export default {
     };
   },
   created() {
-    bus.$on("filterCategory", (filter) => {
+    this.handleFilterCategory = (filter) => {
       this.filterByCategory = [
         {
-          name: filter.description,
+          name: filter,
           code: filter,
         },
       ];
-    });
+    };
+    bus.$on("filterCategory", this.handleFilterCategory);
+  },
+  beforeDestroy() {
+    bus.$off("filterCategory", this.handleFilterCategory);
   },
   methods: {
     ...mapMutations(["setFilterByState"]),
@@ -105,7 +109,7 @@ export default {
   width: var(--category-filter-width);
   height: var(--category-filter-height);
 
-  font-size: var(--category-filter-text-size);
+  font-size: var(--category-filter-select-text-size);
   color: #757575;
 
   display: inline;
@@ -120,7 +124,7 @@ export default {
   position: relative;
   outline: none;
   border: none;
-  font-size: var(--category-filter-text-size);
+  font-size: var(--category-filter-select-text-size);
 }
 
 .category-filter .multiselect__input:focus::-webkit-input-placeholder {
@@ -134,6 +138,7 @@ export default {
   display: inline-block;
 
   padding: 5px;
+  padding-right: 20px;
   border-radius: 5px;
   margin-left: 5px;
   margin-bottom: 5px;
@@ -146,20 +151,49 @@ export default {
   font-size: var(--category-pill-text-size);
 }
 
+.category-filter .multiselect__tag-icon {
+  cursor: pointer;
+  margin-left: 4px;
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.category-filter .multiselect__tag-icon::after {
+  content: "\00d7";
+  color: #fff;
+}
+
+.category-filter .multiselect__tag-icon:hover::after {
+  color: #ddd;
+}
+
 .category-filter .multiselect--active .multiselect__tags-wrap {
   display: none;
 }
 
-.category-filter .multiselect__content {
+.category-filter .multiselect__content-wrapper {
   position: absolute;
+  z-index: 300;
+  max-height: 60vh;
+  overflow-y: auto;
+  overflow-x: hidden;
   margin-top: 15px;
+  background: transparent;
+}
+
+.category-filter .multiselect__content {
   list-style: none;
   padding-inline-start: 0px;
+  margin: 0px;
+  padding: 6px 10px 6px 10px;
 }
 
 .category-filter .multiselect__element {
   display: flex;
-  flex-grow: -1;
 }
 
 .category-filter .multiselect__option {

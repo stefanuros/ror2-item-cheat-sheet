@@ -32,9 +32,7 @@ export default {
   name: "ItemCard",
   props: ["itemId", "itemType"],
   data() {
-    return {
-      publicPath: process.env.BASE_URL,
-    };
+    return {};
   },
   computed: {
     ...mapState(["cardSize"]),
@@ -57,7 +55,7 @@ export default {
     },
     itemImageUrl() {
       if (itemImages[this.itemId]) {
-        return `items/${itemImages[this.itemId]}`;
+        return `items/${encodeURIComponent(itemImages[this.itemId])}`;
       }
       return "";
     },
@@ -203,18 +201,17 @@ export default {
 .item-name {
   font-size: var(--item-name-text-size);
   margin: 3px 3px 1px 5px;
+  padding-right: 20px;
 
   position: relative;
 }
 
 .item-effective-max {
-  position: absolute;
-  top: 0;
-  right: 0;
+  margin-left: 6px;
+  font-weight: normal;
 
   font-size: var(--sub-text-size);
   color: var(--sub-text-colour);
-  /* float: right; */
 
   user-select: none;
   -moz-user-select: none;

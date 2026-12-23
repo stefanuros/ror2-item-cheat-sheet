@@ -2,7 +2,12 @@
   <div class="side-bar-wrapper">
     <div class="side-bar" v-if="selectedItem != null" v-bind:class="[this.rarityClass]">
       <div class="top-section">
-        <a class="wiki-link" v-bind:href="itemData.wikiLink" target="_blank">
+        <a
+          class="wiki-link"
+          v-bind:href="itemData.wikiLink"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <font-awesome-icon class="item-link-icon" icon="external-link-alt" />
         </a>
         <p class="item-id" v-if="this.itemData.id">#{{ this.itemData.id }}</p>
@@ -12,10 +17,10 @@
       <div class="item-info-section">
         <hr style="margin-top: 0px" />
         <h3 class="item-name">{{ itemData.name }}</h3>
-        <span class="dlc-title">
-          <img class="dlc-icon" v-if="itemData.dlc" v-bind:src="this.dlcIconUrl" />
-          <p class="item-short-description item-dlc" v-if="itemData.dlc">{{ itemData.dlc }}</p>
-        </span>
+        <div class="dlc-title" v-if="itemData.dlc">
+          <img class="dlc-icon" v-bind:src="this.dlcIconUrl" />
+          <p class="item-short-description item-dlc">{{ itemData.dlc }}</p>
+        </div>
         <hr />
         <img class="item-icon" :src="this.itemImageUrl" />
         <p class="item-short-description">{{ itemData.shortDescription }}</p>
@@ -30,6 +35,7 @@
             v-if="itemData.dropsFrom.url"
             v-bind:href="itemData.dropsFrom.url"
             target="_blank"
+            rel="noopener noreferrer"
             class="drops-from-link"
           >
             <font-awesome-icon class="fa-icon" icon="external-link-alt" />
@@ -46,7 +52,13 @@
       <div class="unlock-info-section" v-if="itemData.unlock">
         <h4 class="unlock-name">Complete "{{ itemData.unlock.name }}" to Unlock</h4>
         <p class="unlock-description">{{ itemData.unlock.description }}</p>
-        <a v-bind:href="itemData.unlock.link" target="_blank" class="unlock-link">
+        <a
+          v-if="itemData.unlock.link"
+          v-bind:href="itemData.unlock.link"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="unlock-link"
+        >
           <font-awesome-icon class="fa-icon" icon="external-link-alt" />
           More Info
         </a>
@@ -133,7 +145,7 @@ export default {
     },
     itemImageUrl() {
       if (itemImages[this.selectedItem.id]) {
-        return `items/${itemImages[this.selectedItem.id]}`;
+        return `items/${encodeURIComponent(itemImages[this.selectedItem.id])}`;
       }
       return "";
     },

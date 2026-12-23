@@ -1,6 +1,6 @@
 <template>
   <div class="top-bar-wrapper">
-    <div class="top-bar" :class="{ 'top-bar-fixed': fixed }">
+    <div class="top-bar">
       <div class="nav-bar">
         <SearchBar />
         <SortBySelector />
@@ -19,7 +19,6 @@ import RarityFilter from "./NavBar/RarityFilter.vue";
 
 export default {
   name: "TopBar",
-  props: ["fixed"],
   components: {
     SearchBar,
     SortBySelector,
@@ -33,6 +32,9 @@ export default {
 .top-bar-wrapper {
   --top-bar-height: 60px;
   --top-bar-background-colour: #333333;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 200;
 }
 
 .top-bar {
@@ -43,17 +45,6 @@ export default {
   flex-flow: row wrap;
 
   width: 100%;
-  top: 0;
-  left: 0;
-  z-index: 200;
-}
-
-.top-bar-wrapper .top-bar-fixed {
-  position: fixed;
-}
-
-.top-bar-wrapper > :not(.top-bar-fixed) {
-  visibility: hidden;
 }
 
 .nav-bar {

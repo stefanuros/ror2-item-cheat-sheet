@@ -7,6 +7,7 @@ export const StackType = {
   LINEAR: "Linear",
   HYPERBOLIC: "Hyperbolic",
   EXPONENTIAL: "Exponential",
+  RECIPROCAL: "Reciprocal",
   SPECIAL: "Special",
   NONE: "None",
 };
